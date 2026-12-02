@@ -337,6 +337,8 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 - [ChEMBL Web Services](https://www.ebi.ac.uk/chembl/ws) — REST API for bioactive molecules, targets, and bioassays.
 - [Open Targets Platform API](https://platform.opentargets.org/api) — API for target–disease associations integrating genetics, genomics, and drug data.
 - [ClinicalTrials.gov API](https://clinicaltrials.gov/api/gui) — API for querying clinical trial metadata and results.
+- [clinicaltrials-gov-biotech-studies-mcp](https://github.com/theluckystrike/clinicaltrials-gov-biotech-studies-mcp) — Open-source MCP server for querying ClinicalTrials.gov v2 biotech and clinical study protocols, interventions, and outcomes.
+- [fda-drug-device-recalls-openfda-mcp](https://github.com/theluckystrike/fda-drug-device-recalls-openfda-mcp) — Open-source MCP server for querying openFDA drug and medical device recalls and enforcement reports.
 
 ---
 
