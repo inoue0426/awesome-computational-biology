@@ -26,6 +26,17 @@ resources:
     organism: []
     api: true
 
+  - id: clinicaltrials_gov_biotech_studies_mcp
+    name: "clinicaltrials-gov-biotech-studies-mcp"
+    type: api
+    url: https://github.com/theluckystrike/clinicaltrials-gov-biotech-studies-mcp
+    description: "Open-source MCP server for querying ClinicalTrials.gov v2 biotech and clinical study protocols, interventions, and outcomes."
+    tags: [api]
+    tasks: []
+    modalities: []
+    organism: []
+    api: true
+
   - id: clinicaltrials_gov_api
     name: "ClinicalTrials.gov API"
     type: api
@@ -42,6 +53,17 @@ resources:
     type: api
     url: https://rest.ensembl.org/
     description: "API for genomic annotations, variants, genes, and comparative genomics."
+    tags: [api]
+    tasks: []
+    modalities: []
+    organism: []
+    api: true
+
+  - id: fda_drug_device_recalls_openfda_mcp
+    name: "fda-drug-device-recalls-openfda-mcp"
+    type: api
+    url: https://github.com/theluckystrike/fda-drug-device-recalls-openfda-mcp
+    description: "Open-source MCP server for querying openFDA drug and medical device recalls and enforcement reports."
     tags: [api]
     tasks: []
     modalities: []
