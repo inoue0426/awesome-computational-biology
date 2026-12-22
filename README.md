@@ -386,6 +386,8 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 
 ### Drug Discovery
 
+- [ParetoMol](https://paretomol.com) — Browser-based multi-objective Pareto analysis of drug-like molecules, with client-side RDKit.js and ADMET predictions. Paper: [Digital Discovery 2026](https://openalex.org/works/W7154939688).
+
 #### Drug Response Prediction
 
 - [drGAT](https://github.com/inoue0426/drGAT) — Attention-based model for drug response prediction with gene explainability.

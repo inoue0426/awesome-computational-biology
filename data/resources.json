@@ -8016,6 +8016,24 @@
     }
   },
   {
+    "id": "paretomol",
+    "name": "ParetoMol",
+    "type": "model",
+    "url": "https://paretomol.com",
+    "description": "Browser-based multi-objective Pareto analysis of drug-like molecules, with client-side RDKit.js and ADMET predictions. Paper: [Digital Discovery 2026](https://openalex.org/works/W7154939688).",
+    "tags": [
+      "drug-discovery"
+    ],
+    "tasks": [
+      "Drug Discovery"
+    ],
+    "modalities": [
+      "Small Molecule"
+    ],
+    "organism": [],
+    "api": false
+  },
+  {
     "id": "paso",
     "name": "PASO",
     "type": "model",
