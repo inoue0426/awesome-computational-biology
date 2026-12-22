@@ -1371,6 +1371,20 @@
     "api": false
   },
   {
+    "id": "paretoadmet_tdc_22_endpoint_test_predictions",
+    "name": "ParetoADMET TDC 22-Endpoint Test Predictions",
+    "type": "benchmark",
+    "url": "https://huggingface.co/datasets/ilkhamfy/paretoadmet-predictions",
+    "description": "ParetoADMET model predictions (not experimental values) on the official scaffold test splits of the 22 TDC ADMET endpoints, five seeds, 81,895 rows, as Parquet files under the MIT license.",
+    "tags": [
+      "molecular-protein-and-drug-discovery"
+    ],
+    "tasks": [],
+    "modalities": [],
+    "organism": [],
+    "api": false
+  },
+  {
     "id": "pdx_atlas",
     "name": "PDX-Atlas",
     "type": "benchmark",
@@ -8014,6 +8028,24 @@
       "human_in_loop": true,
       "open_source": true
     }
+  },
+  {
+    "id": "paretomol",
+    "name": "ParetoMol",
+    "type": "model",
+    "url": "https://paretomol.com",
+    "description": "Browser-based multi-objective Pareto analysis of drug-like molecules, with client-side RDKit.js and ADMET predictions. Paper: [Digital Discovery 2026](https://doi.org/10.1039/d6dd00366d).",
+    "tags": [
+      "drug-discovery"
+    ],
+    "tasks": [
+      "Drug Discovery"
+    ],
+    "modalities": [
+      "Small Molecule"
+    ],
+    "organism": [],
+    "api": false
   },
   {
     "id": "paso",
