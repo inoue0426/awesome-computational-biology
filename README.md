@@ -303,7 +303,6 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 - [GuacaMol](https://github.com/BenevolentAI/guacamol) — Benchmark suite for generative molecular design models.
 - [MoleculeNet](http://moleculenet.ai/) — Benchmark datasets for molecular machine learning.
 - [MOSES](https://github.com/molecularsets/moses) — Benchmarking platform for molecular generation models.
-- [ParetoADMET TDC 22-Endpoint Test Predictions](https://huggingface.co/datasets/ilkhamfy/paretoadmet-predictions) — ParetoADMET model predictions (not experimental values) on the official scaffold test splits of the 22 TDC ADMET endpoints, five seeds, 81,895 rows, as Parquet files under the MIT license.
 - [PK-DB](https://pk-db.com/) — Open database of experimental pharmacokinetics (PK) and ADME data from clinical and preclinical studies.
 - [ProteinGym](https://github.com/OATML-Markslab/ProteinGym) — Large-scale benchmark of deep mutational scanning assays for evaluating protein fitness landscape models.
 - [QM9](https://figshare.com/collections/Quantum_chemistry_structures_and_properties_of_134_kilo_molecules/978904) — Quantum chemistry properties for 134K stable small organic molecules computed at DFT level.
@@ -387,7 +386,7 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 
 ### Drug Discovery
 
-- [ParetoMol](https://paretomol.com) — Browser-based multi-objective Pareto analysis of drug-like molecules, with client-side RDKit.js and ADMET predictions. Paper: [Digital Discovery 2026](https://doi.org/10.1039/d6dd00366d).
+- [ParetoMol](https://paretomol.com) — Browser-based multi-objective Pareto analysis of drug-like molecules, with client-side RDKit.js and ADMET predictions. Paper: [Digital Discovery 2026](https://openalex.org/works/W7154939688).
 
 #### Drug Response Prediction
 
