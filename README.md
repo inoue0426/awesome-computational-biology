@@ -101,6 +101,7 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 ### scRNA
 
 - [CZ CELLxGENE](https://cellxgene.cziscience.com/) — Single-cell dataset repository and interactive explorer from the Chan Zuckerberg Initiative.
+- [scBaseCount](https://github.com/ArcInstitute/arc-virtual-cell-atlas) — AI agent-curated, uniformly processed single-cell RNA-seq repository from Arc Institute, continually expanding from public SRA data (500M+ cells).
 - [Gene Expression Omnibus](https://www.ncbi.nlm.nih.gov/geo/) — Public functional genomics database.
 - [Human Cell Atlas](https://www.humancellatlas.org/) — Open global atlas of all cells in the human body.
 - [Single Cell PORTAL](https://singlecell.broadinstitute.org/single_cell) — Public database for single-cell RNA.
@@ -505,6 +506,7 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 #### Paper & Workflow Agents
 
 - [Paper2Agent](https://github.com/jmiao24/Paper2Agent) — Multi-agent system that transforms research papers and associated code into interactive, testable scientific agents and MCP tools.
+- [PaperDoctor](https://github.com/QinghongLin/paperdoctor) — Evidence-grounded verification agent that checks a manuscript's claims against its code, math, references, and experiments, with actionable revision suggestions.
 
 ### Foundation Models
 
@@ -526,6 +528,7 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 - [CancerFoundation](https://github.com/BoevaLab/CancerFoundation) — Single-cell RNA-seq foundation model trained exclusively on a curated dataset of malignant cells to learn cancer-specific embeddings.
 - [CellFM](https://github.com/biomed-AI/CellFM) — 800M-parameter single-cell foundation model pretrained on transcriptomics from 100 million human cells for annotation, integration, gene-function, and perturbation tasks.
 - [scPRINT-2](https://github.com/cantinilab/scPRINT-2) — Next-generation single-cell foundation model pretrained on 350M+ cells across 22K+ datasets and 16 species for embeddings, denoising, annotation, gene-network inference, and cross-species transfer.
+- [Stack](https://github.com/ArcInstitute/stack) — Single-cell foundation model pretrained on ~150M cells from scBaseCount with tabular attention, enabling in-context learning and zero-shot perturbation generation without fine-tuning.
 
 ##### Spatial Foundation Models
 
