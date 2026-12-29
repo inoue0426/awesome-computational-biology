@@ -2193,6 +2193,17 @@ resources:
     organism: []
     api: false
 
+  - id: cellgemma
+    name: "CellGemma"
+    type: model
+    url: https://doi.org/10.64898/2026.12.02.770332
+    description: "Autoregressive language model for transcriptional response prediction across small-molecule, genetic, cytokine, and clinical perturbations, trained on 564M+ single-cell profiles."
+    tags: [drug-discovery, drug-perturbation]
+    tasks: [Drug Discovery, Drug Perturbation]
+    modalities: [Small Molecule]
+    organism: []
+    api: false
+
   - id: cellot
     name: "CellOT"
     type: model
@@ -2223,6 +2234,17 @@ resources:
     tags: [agentic-ai-for-biology, bioinformatics-and-omics-agents]
     tasks: []
     modalities: []
+    organism: []
+    api: false
+
+  - id: cellxpert
+    name: "CellxPert"
+    type: model
+    url: https://arxiv.org/abs/2605.00930
+    description: "Multi-omics single-cell foundation model with inference-time MCMC steering for in-silico perturbation prediction."
+    tags: [drug-discovery, drug-perturbation]
+    tasks: [Drug Discovery, Drug Perturbation]
+    modalities: [Small Molecule]
     organism: []
     api: false
 
@@ -3991,6 +4013,17 @@ resources:
     type: model
     url: https://github.com/GSanShui/XPert
     description: "Knowledge-informed dual-branch Transformer for drug-induced transcriptional perturbation prediction across dose, time, and cellular context."
+    tags: [drug-discovery, drug-perturbation]
+    tasks: [Drug Discovery, Drug Perturbation]
+    modalities: [Small Molecule]
+    organism: []
+    api: false
+
+  - id: zo_1
+    name: "Zo-1"
+    type: model
+    url: https://arxiv.org/abs/2612.04139
+    description: "Retrieval-and-rescaling perturbation response model with no pretraining corpus (0.52M parameters), reporting state-of-the-art unseen-perturbation and cross-context transfer."
     tags: [drug-discovery, drug-perturbation]
     tasks: [Drug Discovery, Drug Perturbation]
     modalities: [Small Molecule]
