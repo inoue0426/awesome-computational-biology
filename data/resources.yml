@@ -1643,6 +1643,17 @@ resources:
     organism: []
     api: false
 
+  - id: scbasecount
+    name: "scBaseCount"
+    type: database
+    url: https://github.com/ArcInstitute/arc-virtual-cell-atlas
+    description: "AI agent-curated, uniformly processed single-cell RNA-seq repository from Arc Institute, continually expanding from public SRA data (500M+ cells)."
+    tags: [scrna]
+    tasks: []
+    modalities: [Single Cell]
+    organism: []
+    api: false
+
   - id: signor_2_0
     name: "SIGNOR 2.0"
     type: database
@@ -3249,6 +3260,17 @@ resources:
     organism: []
     api: false
 
+  - id: paperdoctor
+    name: "PaperDoctor"
+    type: model
+    url: https://github.com/QinghongLin/paperdoctor
+    description: "Evidence-grounded verification agent that checks a manuscript's claims against its code, math, references, and experiments, with actionable revision suggestions."
+    tags: [agentic-ai-for-biology, paper-and-workflow-agents]
+    tasks: []
+    modalities: []
+    organism: []
+    api: false
+
   - id: paso
     name: "PASO"
     type: model
@@ -3664,6 +3686,17 @@ resources:
     tags: [foundation-models, multi-omics-foundation-models, single-cell-foundation-models]
     tasks: [Foundation Model]
     modalities: [Multi-Omics, Single Cell]
+    organism: []
+    api: false
+
+  - id: stack
+    name: "Stack"
+    type: model
+    url: https://github.com/ArcInstitute/stack
+    description: "Single-cell foundation model pretrained on ~150M cells from scBaseCount with tabular attention, enabling in-context learning and zero-shot perturbation generation without fine-tuning."
+    tags: [foundation-models, single-cell-foundation-models, transcriptomics-foundation-models]
+    tasks: [Foundation Model]
+    modalities: [Single Cell, Transcriptomics]
     organism: []
     api: false
 
