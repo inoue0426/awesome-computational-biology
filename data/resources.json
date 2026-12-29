@@ -5702,6 +5702,26 @@
     "api": false
   },
   {
+    "id": "cytowave",
+    "name": "CytoWave",
+    "type": "model",
+    "url": "https://arxiv.org/abs/2611.02311",
+    "description": "Perturbation-centric two-stage pretraining for single-cell genetic perturbation response prediction on a 24.7M-cell cross-species corpus (NeurIPS 2026).",
+    "tags": [
+      "drug-discovery",
+      "drug-perturbation"
+    ],
+    "tasks": [
+      "Drug Discovery",
+      "Drug Perturbation"
+    ],
+    "modalities": [
+      "Small Molecule"
+    ],
+    "organism": [],
+    "api": false
+  },
+  {
     "id": "deepaeg",
     "name": "DeepAEG",
     "type": "model",
