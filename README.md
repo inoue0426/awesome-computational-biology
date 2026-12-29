@@ -421,6 +421,9 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 - [State](https://github.com/ArcInstitute/state) — Transition model for predicting cellular perturbation responses across diverse contexts and sets of cells.
 - [TxPert](https://github.com/valence-labs/TxPert) — Knowledge-graph-informed latent-transfer model for transcriptomic perturbation prediction across unseen single perturbations, combinations, and cross-context settings.
 - [LPM](https://github.com/perturblib/perturblib) — Large perturbation model that jointly learns heterogeneous perturbation experiments by disentangling perturbation, readout, and context representations.
+- [CellGemma](https://doi.org/10.64898/2026.12.02.770332) — Autoregressive language model for transcriptional response prediction across small-molecule, genetic, cytokine, and clinical perturbations, trained on 564M+ single-cell profiles.
+- [Zo-1](https://arxiv.org/abs/2612.04139) — Retrieval-and-rescaling perturbation response model with no pretraining corpus (0.52M parameters), reporting state-of-the-art unseen-perturbation and cross-context transfer.
+- [CellxPert](https://arxiv.org/abs/2605.00930) — Multi-omics single-cell foundation model with inference-time MCMC steering for in-silico perturbation prediction.
 
 #### Drug Repurposing
 
