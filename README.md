@@ -424,6 +424,7 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 - [CellGemma](https://doi.org/10.64898/2026.12.02.770332) — Autoregressive language model for transcriptional response prediction across small-molecule, genetic, cytokine, and clinical perturbations, trained on 564M+ single-cell profiles.
 - [Zo-1](https://arxiv.org/abs/2612.04139) — Retrieval-and-rescaling perturbation response model with no pretraining corpus (0.52M parameters), reporting state-of-the-art unseen-perturbation and cross-context transfer.
 - [CellxPert](https://arxiv.org/abs/2605.00930) — Multi-omics single-cell foundation model with inference-time MCMC steering for in-silico perturbation prediction.
+- [CytoWave](https://arxiv.org/abs/2611.02311) — Perturbation-centric two-stage pretraining for single-cell genetic perturbation response prediction on a 24.7M-cell cross-species corpus (NeurIPS 2026).
 
 #### Drug Repurposing
 
