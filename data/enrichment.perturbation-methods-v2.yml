@@ -1,0 +1,112 @@
+# Source-backed perturbation method and toolkit metadata.
+resources:
+  scgen:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [perturbation-prediction]
+    methods: [variational-autoencoder]
+    github: https://github.com/theislab/scgen
+    year: 2019
+    last_checked: 2026-12-30
+    metadata_sources: [https://github.com/theislab/scgen]
+    method_profile:
+      task_family: drug-perturbation
+      year: 2019
+      input: single-cell expression
+      drug_representation: learned perturbation shift
+      context_representation: basal latent cell state
+      output: transcriptomic response
+      unseen_drug: false
+      unseen_context: yes
+      dose: false
+      time: false
+      patient_transfer: false
+      code: true
+  cpa:
+    entities: [cell, gene, compound]
+    modalities: [single-cell-rna-seq]
+    tasks: [perturbation-prediction]
+    methods: [autoencoder]
+    github: https://github.com/theislab/cpa
+    year: 2023
+    last_checked: 2026-12-30
+    metadata_sources: [https://github.com/theislab/cpa]
+    method_profile:
+      task_family: drug-perturbation
+      year: 2023
+      input: single-cell expression + perturbation labels and covariates
+      drug_representation: compositional perturbation embeddings
+      context_representation: basal state + covariate embeddings
+      output: transcriptomic response
+      unseen_drug: limited
+      unseen_context: yes
+      dose: true
+      time: limited
+      patient_transfer: false
+      code: true
+  scdisinfact:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [batch-correction, perturbation-prediction]
+    github: https://github.com/ZhangLabGT/scDisInFact
+    year: 2024
+    last_checked: 2026-12-30
+    metadata_sources: [https://github.com/ZhangLabGT/scDisInFact]
+    method_profile:
+      task_family: drug-perturbation
+      year: 2024
+      input: multi-batch multi-condition expression
+      drug_representation: condition-specific latent factors
+      context_representation: shared biological latent factors
+      output: condition-specific expression
+      unseen_drug: false
+      unseen_context: limited
+      dose: false
+      time: false
+      patient_transfer: false
+      code: true
+  crest:
+    entities: [cell, gene, compound]
+    modalities: [transcriptomics, single-cell-rna-seq, chemical-structure]
+    tasks: [perturbation-prediction, representation-learning]
+    methods: [contrastive-learning]
+    paper: https://arxiv.org/abs/2612.38195
+    year: 2026
+    last_checked: 2026-12-30
+    metadata_sources: [https://arxiv.org/abs/2612.38195]
+  scgenept:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [perturbation-prediction]
+    github: https://github.com/czi-ai/scGenePT
+    year: 2024
+    last_checked: 2026-12-30
+    metadata_sources: [https://github.com/czi-ai/scGenePT, https://virtualcellmodels.cziscience.com/model/scgenept]
+  sclambda:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [perturbation-prediction]
+    methods: [generative-model]
+    github: https://github.com/gefeiwang/scLAMBDA
+    paper: https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/
+    year: 2024
+    last_checked: 2026-12-30
+    metadata_sources: [https://github.com/gefeiwang/scLAMBDA, https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/]
+  pertpy:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: []
+    github: https://github.com/scverse/pertpy
+    paper: https://doi.org/10.1038/s41592-025-02909-7
+    year: 2025
+    last_checked: 2026-12-30
+    metadata_sources: [https://github.com/scverse/pertpy, https://www.nature.com/articles/s41592-025-02909-7]
+  scarchon:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [perturbation-prediction]
+    github: https://github.com/hdsu-bioquant/scArchon
+    paper: https://doi.org/10.1186/s13059-026-04104-z
+    year: 2026
+    last_checked: 2026-12-30
+    metadata_sources: [https://github.com/hdsu-bioquant/scArchon, https://link.springer.com/article/10.1186/s13059-026-04104-z]

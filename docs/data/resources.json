@@ -267,6 +267,61 @@
     }
   },
   {
+    "id": "arc_virtual_cell_atlas",
+    "name": "Arc Virtual Cell Atlas",
+    "type": "benchmark",
+    "url": "https://arcinstitute.org/tools/virtualcellatlas",
+    "description": "Umbrella collection of observational and perturbational single-cell resources, including scBaseCount, Tahoe-100M, and Virtual Cell Challenge data, spanning more than 600 million cells.",
+    "tags": [
+      "single-cell-and-spatial"
+    ],
+    "tasks": [
+      "foundation-model-pretraining",
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "compound",
+      "gene"
+    ],
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://arcinstitute.org/tools/virtualcellatlas"
+    ],
+    "dataset_profile": {
+      "year": 2026,
+      "view_scope": "umbrella-collection",
+      "species": [
+        "human"
+      ],
+      "sample_type": "mixed",
+      "biological_context": "virtual-cell-modeling",
+      "perturbation_type": [
+        "chemical",
+        "genetic"
+      ],
+      "readout": "single-cell-rna",
+      "n_profiles": ">600 million observational and perturbational cells",
+      "n_contexts": "component resources including scBaseCount, Tahoe-100M, and Virtual Cell Challenge",
+      "gene_panel": "varies-by-component",
+      "paired": true,
+      "pre_post": false,
+      "longitudinal": false,
+      "drug_identity": "partial",
+      "dose": true,
+      "time": true,
+      "smiles": "partial",
+      "clinical_outcome": false,
+      "n_cells": ">600 million",
+      "access": "open"
+    }
+  },
+  {
     "id": "bace",
     "name": "BACE",
     "type": "benchmark",
@@ -567,6 +622,65 @@
     "modalities": [],
     "organism": [],
     "api": false
+  },
+  {
+    "id": "cz_cellxgene_census",
+    "name": "CZ CELLxGENE Census",
+    "type": "benchmark",
+    "url": "https://chanzuckerberg.github.io/cellxgene-census/cellxgene_census_docsite_data_release_info.html",
+    "description": "Versioned, programmatic single-cell corpus; the 2025-11-08 LTS release contains 1,845 datasets and about 125 million unique cells across five species.",
+    "tags": [
+      "single-cell-and-spatial"
+    ],
+    "tasks": [
+      "foundation-model-pretraining",
+      "representation-learning"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene",
+      "organism",
+      "tissue"
+    ],
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://chanzuckerberg.github.io/cellxgene-census/cellxgene_census_docsite_data_release_info.html"
+    ],
+    "dataset_profile": {
+      "year": 2025,
+      "view_scope": "versioned-corpus",
+      "species": [
+        "human",
+        "mouse",
+        "rhesus-macaque",
+        "marmoset",
+        "chimpanzee"
+      ],
+      "sample_type": "mixed",
+      "biological_context": "single-cell-atlas-corpus",
+      "perturbation_type": [
+        "observational"
+      ],
+      "readout": "single-cell-rna",
+      "n_profiles": "217,768,036 total cells; 125,463,259 unique cells in 2025-11-08 LTS",
+      "n_contexts": "1,845 datasets",
+      "gene_panel": "transcriptome-wide",
+      "paired": false,
+      "pre_post": false,
+      "longitudinal": false,
+      "drug_identity": false,
+      "dose": false,
+      "time": false,
+      "smiles": false,
+      "clinical_outcome": false,
+      "n_cells": 125463259,
+      "access": "open"
+    }
   },
   {
     "id": "datlinger_et_al_2017_crop_seq",
@@ -1175,6 +1289,66 @@
     }
   },
   {
+    "id": "joung_et_al_2023_transcription_factor_atlas",
+    "name": "Joung et al. 2023 Transcription Factor Atlas",
+    "type": "benchmark",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217460",
+    "description": "Pooled ORF overexpression atlas of more than 3,500 human transcription-factor isoforms in embryonic stem cells with single-cell transcriptomic readout.",
+    "tags": [
+      "genetic-perturbation-and-perturb-seq"
+    ],
+    "tasks": [
+      "perturbation-prediction",
+      "gene-regulatory-network-inference"
+    ],
+    "modalities": [
+      "single-cell-rna-seq",
+      "epigenomics"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene"
+    ],
+    "paper": "https://doi.org/10.1016/j.cell.2022.11.026",
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217460",
+      "https://doi.org/10.1016/j.cell.2022.11.026"
+    ],
+    "dataset_profile": {
+      "year": 2023,
+      "view_scope": "full-study",
+      "species": [
+        "human"
+      ],
+      "sample_type": "embryonic-stem-cell",
+      "biological_context": "directed-differentiation",
+      "perturbation_type": [
+        "genetic"
+      ],
+      "genetic_modes": [
+        "orf-overexpression"
+      ],
+      "readout": "single-cell-rna",
+      "n_profiles": "671,453 cells in the published atlas subset",
+      "n_perturbations": ">3,500 transcription-factor isoforms",
+      "n_contexts": "human embryonic stem cells",
+      "gene_panel": "transcriptome-wide",
+      "paired": true,
+      "pre_post": false,
+      "longitudinal": false,
+      "drug_identity": false,
+      "dose": false,
+      "time": true,
+      "smiles": false,
+      "clinical_outcome": false,
+      "n_cells": 671453,
+      "access": "open"
+    }
+  },
+  {
     "id": "jump_cell_painting_datasets",
     "name": "JUMP Cell Painting Datasets",
     "type": "benchmark",
@@ -1187,6 +1361,120 @@
     "modalities": [],
     "organism": [],
     "api": false
+  },
+  {
+    "id": "kang_et_al_2018_ifn_pbmc_stimulation",
+    "name": "Kang et al. 2018 IFN-β PBMC Stimulation",
+    "type": "benchmark",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96583",
+    "description": "Multiplexed single-cell RNA-seq of PBMCs from eight donors with and without six-hour interferon-β stimulation.",
+    "tags": [
+      "drug-response-and-perturbation"
+    ],
+    "tasks": [
+      "perturbation-prediction",
+      "representation-learning"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene"
+    ],
+    "paper": "https://doi.org/10.1038/nbt.4042",
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96583",
+      "https://doi.org/10.1038/nbt.4042"
+    ],
+    "dataset_profile": {
+      "year": 2018,
+      "view_scope": "full-study",
+      "species": [
+        "human"
+      ],
+      "sample_type": "primary-pbmc",
+      "biological_context": "interferon-stimulation",
+      "perturbation_type": [
+        "cytokine"
+      ],
+      "readout": "single-cell-rna",
+      "n_perturbations": 1,
+      "n_contexts": "8 donors; resting and 6-hour IFN-beta-stimulated PBMCs",
+      "gene_panel": "transcriptome-wide",
+      "paired": true,
+      "pre_post": false,
+      "longitudinal": false,
+      "drug_identity": false,
+      "dose": false,
+      "time": true,
+      "smiles": false,
+      "clinical_outcome": false,
+      "n_samples": "16 donor-condition samples",
+      "access": "open"
+    }
+  },
+  {
+    "id": "kolf2_1j_perturbation_cell_atlas",
+    "name": "KOLF2.1J Perturbation Cell Atlas",
+    "type": "benchmark",
+    "url": "https://y-doctor.github.io/KOLF2.1J_Perturbation_Cell_Atlas/",
+    "description": "Genome-scale CRISPRi Perturb-seq atlas in KOLF2.1J human iPSCs, mapping 11,692 perturbed genes across more than 2.5 million cells.",
+    "tags": [
+      "genetic-perturbation-and-perturb-seq"
+    ],
+    "tasks": [
+      "foundation-model-pretraining",
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene"
+    ],
+    "paper": "https://doi.org/10.1038/s41587-026-03199-w",
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://y-doctor.github.io/KOLF2.1J_Perturbation_Cell_Atlas/",
+      "https://doi.org/10.1038/s41587-026-03199-w"
+    ],
+    "dataset_profile": {
+      "year": 2026,
+      "view_scope": "full-resource",
+      "species": [
+        "human"
+      ],
+      "sample_type": "ipsc",
+      "biological_context": "pluripotency",
+      "perturbation_type": [
+        "genetic"
+      ],
+      "genetic_modes": [
+        "crispri"
+      ],
+      "readout": "single-cell-rna",
+      "n_profiles": ">2.5 million cells",
+      "n_perturbations": 11692,
+      "n_contexts": "KOLF2.1J human iPSCs",
+      "gene_panel": "transcriptome-wide",
+      "paired": true,
+      "pre_post": false,
+      "longitudinal": false,
+      "drug_identity": false,
+      "dose": false,
+      "time": false,
+      "smiles": false,
+      "clinical_outcome": false,
+      "n_cells": ">2.5 million",
+      "access": "open"
+    }
   },
   {
     "id": "lincs_l1000",
@@ -1599,8 +1887,8 @@
     "id": "op3",
     "name": "OP3",
     "type": "benchmark",
-    "url": "https://github.com/theislab/Chem-PerturBridge",
-    "description": "Chemical perturbation dataset used by Chem-PerturBridge and the Bison unseen-compound benchmark; the Bison benchmark view contains 1,813 profiles, 138 molecules, and 4 cellular contexts.",
+    "url": "https://openproblems.bio/benchmarks/perturbation_prediction/",
+    "description": "Single-cell chemical perturbation benchmark profiling 146 compounds in PBMCs from three donors across T, B, NK, and myeloid cell populations.",
     "tags": [
       "drug-response-and-perturbation"
     ],
@@ -1610,35 +1898,35 @@
     "api": false,
     "dataset_profile": {
       "year": 2024,
-      "view_scope": "bison-benchmark-view",
-      "readout": "bulk-rna",
-      "n_profiles": 1813,
-      "n_compounds": 138,
-      "n_contexts": 4,
-      "gene_panel": "5,198 full / 2,000 HVG",
+      "view_scope": "full-resource",
+      "readout": "single-cell-rna",
+      "n_compounds": 146,
+      "n_contexts": "3 donors; T, B, NK, and myeloid populations",
+      "gene_panel": "transcriptome-wide",
       "time": true,
       "species": [
         "human"
       ],
-      "sample_type": "cell-line",
-      "biological_context": "perturbation-screen",
+      "sample_type": "primary-pbmc",
+      "biological_context": "chemical-perturbation-benchmark",
       "perturbation_type": [
         "chemical"
       ],
-      "paired": false,
+      "paired": true,
       "pre_post": false,
       "longitudinal": false,
       "drug_identity": true,
       "dose": true,
-      "smiles": true,
+      "smiles": "partial",
       "clinical_outcome": false,
-      "n_samples": "1,813 profiles; 138 molecules; 4 contexts",
+      "n_samples": "PBMCs from 3 donors",
       "n_cells": null,
       "access": "open"
     },
-    "last_checked": "2026-10-02",
+    "last_checked": "2026-12-30",
     "metadata_sources": [
-      "https://github.com/theislab/Chem-PerturBridge"
+      "https://openproblems.bio/benchmarks/perturbation_prediction/",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279945"
     ]
   },
   {
@@ -1654,6 +1942,68 @@
     "modalities": [],
     "organism": [],
     "api": false
+  },
+  {
+    "id": "papalexi_et_al_2021_eccite_seq",
+    "name": "Papalexi et al. 2021 ECCITE-seq",
+    "type": "benchmark",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153056",
+    "description": "Multimodal pooled CRISPR screen in stimulated THP-1 cells measuring transcriptomes, surface proteins, guide identity, and cell hashing in the same cells.",
+    "tags": [
+      "genetic-perturbation-and-perturb-seq"
+    ],
+    "tasks": [
+      "perturbation-prediction",
+      "representation-learning"
+    ],
+    "modalities": [
+      "single-cell-rna-seq",
+      "proteomics"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene",
+      "protein"
+    ],
+    "paper": "https://doi.org/10.1038/s41588-021-00778-2",
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153056",
+      "https://doi.org/10.1038/s41588-021-00778-2"
+    ],
+    "dataset_profile": {
+      "year": 2021,
+      "view_scope": "full-study",
+      "species": [
+        "human"
+      ],
+      "sample_type": "cell-line",
+      "biological_context": "immune-checkpoint-regulation",
+      "perturbation_type": [
+        "genetic",
+        "immune-stimulus"
+      ],
+      "genetic_modes": [
+        "crispr-knockout"
+      ],
+      "readout": "single-cell-rna+surface-protein+guide",
+      "n_profiles": 20729,
+      "n_perturbations": "111-guide library targeting immune-checkpoint regulators",
+      "n_contexts": "stimulated THP-1 cells",
+      "gene_panel": "transcriptome-wide",
+      "paired": true,
+      "pre_post": false,
+      "longitudinal": false,
+      "drug_identity": false,
+      "dose": false,
+      "time": false,
+      "smiles": false,
+      "clinical_outcome": false,
+      "n_cells": 20729,
+      "access": "open"
+    }
   },
   {
     "id": "parse_10m_pbmc_cytokine_screen",
@@ -1756,6 +2106,127 @@
     "metadata_sources": [
       "https://muralportal.pdxatlas.org/"
     ]
+  },
+  {
+    "id": "periscope",
+    "name": "PERISCOPE",
+    "type": "benchmark",
+    "url": "https://broadinstitute.github.io/cellpainting-gallery/complete_datasets.html",
+    "description": "Genome-wide pooled CRISPR knockout Cell Painting atlas profiling more than 20,000 single-gene knockouts in over 30 million A549 and HeLa cells.",
+    "tags": [
+      "drug-response-and-perturbation"
+    ],
+    "tasks": [
+      "perturbation-prediction",
+      "representation-learning"
+    ],
+    "modalities": [
+      "cell-painting",
+      "imaging"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene",
+      "phenotype"
+    ],
+    "paper": "https://doi.org/10.1038/s41592-024-02537-7",
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://broadinstitute.github.io/cellpainting-gallery/complete_datasets.html",
+      "https://doi.org/10.1038/s41592-024-02537-7"
+    ],
+    "dataset_profile": {
+      "year": 2025,
+      "view_scope": "full-resource",
+      "species": [
+        "human"
+      ],
+      "sample_type": "cell-line",
+      "biological_context": "genome-wide-morphology-screen",
+      "perturbation_type": [
+        "genetic"
+      ],
+      "genetic_modes": [
+        "crispr-knockout"
+      ],
+      "readout": "cell-painting-images",
+      "n_profiles": ">30 million cells",
+      "n_perturbations": ">20,000 single-gene knockouts",
+      "n_contexts": "A549 and HeLa cells in two growth media",
+      "gene_panel": "not-applicable",
+      "paired": true,
+      "pre_post": false,
+      "longitudinal": false,
+      "drug_identity": false,
+      "dose": false,
+      "time": false,
+      "smiles": false,
+      "clinical_outcome": false,
+      "n_cells": ">30 million",
+      "access": "open"
+    }
+  },
+  {
+    "id": "perturbase",
+    "name": "PerturBase",
+    "type": "benchmark",
+    "url": "http://www.perturbase.cn/",
+    "description": "Database of 122 single-cell perturbation datasets from 46 studies, spanning about 5 million cells and genetic, chemical, and multimodal perturbations.",
+    "tags": [
+      "drug-response-and-perturbation"
+    ],
+    "tasks": [
+      "perturbation-prediction",
+      "representation-learning"
+    ],
+    "modalities": [
+      "single-cell-rna-seq",
+      "multi-omics"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "compound",
+      "gene"
+    ],
+    "paper": "https://doi.org/10.1093/nar/gkae858",
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "http://www.perturbase.cn/",
+      "https://doi.org/10.1093/nar/gkae858"
+    ],
+    "dataset_profile": {
+      "year": 2025,
+      "view_scope": "database-collection",
+      "species": [
+        "human",
+        "mouse"
+      ],
+      "sample_type": "mixed",
+      "biological_context": "perturbation-database",
+      "perturbation_type": [
+        "genetic",
+        "chemical"
+      ],
+      "readout": "single-cell-multi-omics",
+      "n_profiles": "~5 million cells",
+      "n_perturbations": "24,254 genetic and 230 chemical perturbations",
+      "n_contexts": "122 datasets from 46 studies",
+      "gene_panel": "varies-by-dataset",
+      "paired": true,
+      "pre_post": false,
+      "longitudinal": false,
+      "drug_identity": "partial",
+      "dose": true,
+      "time": true,
+      "smiles": "partial",
+      "clinical_outcome": false,
+      "n_cells": "~5 million",
+      "access": "open"
+    }
   },
   {
     "id": "pharmgkb",
@@ -2099,7 +2570,7 @@
     "name": "sci-Plex",
     "type": "benchmark",
     "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139944",
-    "description": "Single-cell chemical perturbation screen of ~650,000 transcriptomes across three cancer cell lines, 188 compounds, and four doses.",
+    "description": "sciPlex3 large single-cell chemical perturbation screen of about 650,000 transcriptomes across A549, MCF7, and K562 cells exposed to 188 compounds at four doses.",
     "tags": [
       "drug-response-and-perturbation"
     ],
@@ -2141,6 +2612,61 @@
       "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139944",
       "https://pubmed.ncbi.nlm.nih.gov/31806696/"
     ]
+  },
+  {
+    "id": "sci_plex_4_hdaci_phenocopy_rescue",
+    "name": "sci-Plex 4 HDACi Phenocopy Rescue",
+    "type": "benchmark",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM4150379",
+    "description": "Combinatorial chemical perturbation screen testing whether HDAC inhibitor combinations phenocopy or rescue one another.",
+    "tags": [
+      "drug-response-and-perturbation"
+    ],
+    "tasks": [
+      "drug-response-prediction",
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "compound",
+      "gene"
+    ],
+    "paper": "https://doi.org/10.1126/science.aax6234",
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM4150379",
+      "https://github.com/cole-trapnell-lab/sci-plex"
+    ],
+    "dataset_profile": {
+      "year": 2020,
+      "view_scope": "study-component",
+      "species": [
+        "human"
+      ],
+      "sample_type": "cell-line",
+      "biological_context": "combinatorial-chemical-perturbation",
+      "perturbation_type": [
+        "chemical-combination"
+      ],
+      "readout": "single-cell-rna",
+      "n_perturbations": "HDAC inhibitor single agents and combinations",
+      "n_contexts": "cancer cell-line chemical screen",
+      "gene_panel": "transcriptome-wide",
+      "paired": true,
+      "pre_post": false,
+      "longitudinal": false,
+      "drug_identity": true,
+      "dose": true,
+      "time": true,
+      "smiles": "partial",
+      "clinical_outcome": false,
+      "access": "open"
+    }
   },
   {
     "id": "scib_single_cell_integration_benchmarks",
@@ -2493,6 +3019,64 @@
     "api": false
   },
   {
+    "id": "tian_et_al_2021_crispri_a_ipsc_derived_neurons",
+    "name": "Tian et al. 2021 CRISPRi/a iPSC-Derived Neurons",
+    "type": "benchmark",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152988",
+    "description": "Genome-wide CRISPRi and CRISPRa screens in human iPSC-derived neurons, with focused CROP-seq transcriptomic profiling of hit genes.",
+    "tags": [
+      "genetic-perturbation-and-perturb-seq"
+    ],
+    "tasks": [
+      "perturbation-prediction",
+      "representation-learning"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene"
+    ],
+    "paper": "https://doi.org/10.1038/s41593-021-00862-0",
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152988",
+      "https://doi.org/10.1038/s41593-021-00862-0"
+    ],
+    "dataset_profile": {
+      "year": 2021,
+      "view_scope": "full-study",
+      "species": [
+        "human"
+      ],
+      "sample_type": "ipsc-derived-neuron",
+      "biological_context": "neurodegeneration-and-oxidative-stress",
+      "perturbation_type": [
+        "genetic"
+      ],
+      "genetic_modes": [
+        "crispri",
+        "crispra"
+      ],
+      "readout": "pooled-screen+crop-seq",
+      "n_perturbations": "genome-wide screens; 184 CRISPRi and 100 CRISPRa CROP-seq targets",
+      "n_contexts": "human iPSC-derived glutamatergic neurons",
+      "gene_panel": "transcriptome-wide",
+      "paired": true,
+      "pre_post": false,
+      "longitudinal": false,
+      "drug_identity": false,
+      "dose": false,
+      "time": true,
+      "smiles": false,
+      "clinical_outcome": false,
+      "access": "open"
+    }
+  },
+  {
     "id": "tisch2",
     "name": "TISCH2",
     "type": "benchmark",
@@ -2724,6 +3308,63 @@
     }
   },
   {
+    "id": "weinreb_et_al_2020_larry_cytokine_perturbation",
+    "name": "Weinreb et al. 2020 LARRY Cytokine Perturbation",
+    "type": "benchmark",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140802",
+    "description": "Lineage-barcoded single-cell RNA-seq of mouse hematopoietic differentiation under cytokine perturbations across time.",
+    "tags": [
+      "drug-response-and-perturbation"
+    ],
+    "tasks": [
+      "perturbation-prediction",
+      "trajectory-inference"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene",
+      "organism"
+    ],
+    "paper": "https://doi.org/10.1126/science.aaw3381",
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140802",
+      "https://doi.org/10.1126/science.aaw3381"
+    ],
+    "dataset_profile": {
+      "year": 2020,
+      "view_scope": "full-study",
+      "species": [
+        "mouse"
+      ],
+      "sample_type": "hematopoietic-progenitor",
+      "biological_context": "differentiation",
+      "perturbation_type": [
+        "cytokine"
+      ],
+      "readout": "single-cell-rna+lineage-barcode",
+      "n_profiles": 130887,
+      "n_perturbations": "cytokine-condition perturbations",
+      "n_contexts": "in vitro and in vivo hematopoietic differentiation",
+      "gene_panel": "transcriptome-wide",
+      "paired": true,
+      "pre_post": false,
+      "longitudinal": true,
+      "drug_identity": false,
+      "dose": false,
+      "time": true,
+      "smiles": false,
+      "clinical_outcome": false,
+      "n_cells": 130887,
+      "access": "open"
+    }
+  },
+  {
     "id": "x_atlas_orion",
     "name": "X-Atlas/Orion",
     "type": "benchmark",
@@ -2844,6 +3485,127 @@
     }
   },
   {
+    "id": "zebrahub",
+    "name": "Zebrahub",
+    "type": "benchmark",
+    "url": "https://zebrahub.sf.czbiohub.org/transcriptomics",
+    "description": "Multimodal zebrafish developmental atlas combining single-embryo scRNA-seq from 40 embryos and about 120,000 cells across ten stages with light-sheet lineage imaging.",
+    "tags": [
+      "single-cell-and-spatial"
+    ],
+    "tasks": [
+      "representation-learning",
+      "trajectory-inference"
+    ],
+    "modalities": [
+      "single-cell-rna-seq",
+      "imaging"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene",
+      "organism",
+      "tissue"
+    ],
+    "paper": "https://doi.org/10.1016/j.cell.2024.09.047",
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://zebrahub.sf.czbiohub.org/transcriptomics",
+      "https://doi.org/10.1016/j.cell.2024.09.047"
+    ],
+    "dataset_profile": {
+      "year": 2024,
+      "view_scope": "full-resource",
+      "species": [
+        "zebrafish"
+      ],
+      "sample_type": "whole-embryo-and-larva",
+      "biological_context": "embryonic-development",
+      "perturbation_type": [
+        "observational"
+      ],
+      "readout": "single-cell-rna+light-sheet-imaging",
+      "n_profiles": 120444,
+      "n_contexts": "10 developmental stages; 40 individual embryos",
+      "gene_panel": "transcriptome-wide",
+      "paired": false,
+      "pre_post": false,
+      "longitudinal": true,
+      "drug_identity": false,
+      "dose": false,
+      "time": true,
+      "smiles": false,
+      "clinical_outcome": false,
+      "n_samples": "40 embryos, four per stage",
+      "n_cells": 120444,
+      "access": "open"
+    }
+  },
+  {
+    "id": "zebrahub_multiome",
+    "name": "Zebrahub-Multiome",
+    "type": "benchmark",
+    "url": "https://zebrahub.sf.czbiohub.org/epigenomics",
+    "description": "Time-resolved zebrafish embryogenesis atlas with paired single-cell RNA and chromatin-accessibility profiles from 94,562 cells across six stages from 10 to 24 hours post-fertilization.",
+    "tags": [
+      "single-cell-and-spatial"
+    ],
+    "tasks": [
+      "gene-regulatory-network-inference",
+      "representation-learning",
+      "trajectory-inference"
+    ],
+    "modalities": [
+      "single-cell-rna-seq",
+      "epigenomics",
+      "multi-omics"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene",
+      "organism",
+      "regulatory-element",
+      "tissue"
+    ],
+    "paper": "https://doi.org/10.1101/2024.10.18.618987",
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://zebrahub.sf.czbiohub.org/epigenomics",
+      "https://doi.org/10.1101/2024.10.18.618987"
+    ],
+    "dataset_profile": {
+      "year": 2024,
+      "view_scope": "full-resource",
+      "species": [
+        "zebrafish"
+      ],
+      "sample_type": "whole-embryo",
+      "biological_context": "embryonic-development",
+      "perturbation_type": [
+        "observational",
+        "in-silico"
+      ],
+      "readout": "single-cell-rna+chromatin-accessibility",
+      "n_profiles": 94562,
+      "n_contexts": "six stages from 10 to 24 hours post-fertilization",
+      "gene_panel": "transcriptome-wide",
+      "paired": true,
+      "pre_post": false,
+      "longitudinal": true,
+      "drug_identity": false,
+      "dose": false,
+      "time": true,
+      "smiles": false,
+      "clinical_outcome": false,
+      "n_cells": 94562,
+      "access": "open"
+    }
+  },
+  {
     "id": "zhu_et_al_2026_primary_human_cd4_t_cell_perturb_seq",
     "name": "Zhu et al. 2026 Primary Human CD4+ T Cell Perturb-seq",
     "type": "benchmark",
@@ -2899,6 +3661,66 @@
       "clinical_outcome": false,
       "n_samples": "primary human CD4+ T cells from four donors",
       "n_cells": "~22 million",
+      "access": "open"
+    }
+  },
+  {
+    "id": "zscape",
+    "name": "ZSCAPE",
+    "type": "benchmark",
+    "url": "https://cole-trapnell-lab.github.io/zscape/",
+    "description": "Zebrafish embryo single-cell atlas spanning 19 developmental timepoints and 23 genetic perturbations, with reference, genetic-perturbation, and temperature-perturbation collections totaling about 3.2 million cells.",
+    "tags": [
+      "genetic-perturbation-and-perturb-seq"
+    ],
+    "tasks": [
+      "perturbation-prediction",
+      "trajectory-inference"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene",
+      "organism",
+      "tissue"
+    ],
+    "paper": "https://doi.org/10.1038/s41586-023-06720-2",
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://cole-trapnell-lab.github.io/zscape/",
+      "https://doi.org/10.1038/s41586-023-06720-2"
+    ],
+    "dataset_profile": {
+      "year": 2023,
+      "view_scope": "full-resource",
+      "species": [
+        "zebrafish"
+      ],
+      "sample_type": "whole-embryo",
+      "biological_context": "embryonic-development",
+      "perturbation_type": [
+        "genetic",
+        "temperature"
+      ],
+      "readout": "single-cell-rna",
+      "n_profiles": "~3.2 million cells",
+      "n_perturbations": "23 genetic perturbations plus temperature conditions",
+      "n_contexts": "19 developmental timepoints; individually barcoded embryos",
+      "gene_panel": "transcriptome-wide",
+      "paired": true,
+      "pre_post": false,
+      "longitudinal": true,
+      "drug_identity": false,
+      "dose": false,
+      "time": true,
+      "smiles": false,
+      "clinical_outcome": false,
+      "n_samples": "1,812 individually resolved embryos in the reference and genetic-perturbation collections",
+      "n_cells": "~3.2 million",
       "access": "open"
     }
   },
@@ -3738,6 +4560,67 @@
     ],
     "organism": [],
     "api": false
+  },
+  {
+    "id": "hagai_et_al_2018_cross_species_innate_immune_stimulation",
+    "name": "Hagai et al. 2018 Cross-Species Innate Immune Stimulation",
+    "type": "database",
+    "url": "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6754",
+    "description": "Single-cell RNA-seq of mononuclear phagocytes from mouse, rat, rabbit, and pig under LPS stimulation, with related fibroblast immune-stimulation data.",
+    "tags": [
+      "drug-cell-line-response",
+      "interaction"
+    ],
+    "tasks": [
+      "perturbation-prediction",
+      "representation-learning"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene",
+      "organism"
+    ],
+    "paper": "https://doi.org/10.1038/s41586-018-0657-2",
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6754",
+      "https://doi.org/10.1038/s41586-018-0657-2"
+    ],
+    "dataset_profile": {
+      "year": 2018,
+      "view_scope": "full-study",
+      "species": [
+        "mouse",
+        "rat",
+        "rabbit",
+        "pig",
+        "human",
+        "macaque"
+      ],
+      "sample_type": "primary-immune-and-fibroblast",
+      "biological_context": "innate-immune-stimulation",
+      "perturbation_type": [
+        "immune-stimulus"
+      ],
+      "readout": "single-cell-rna",
+      "n_perturbations": "LPS, poly(I:C), interferon-beta, and controls across study components",
+      "n_contexts": "multiple species and primary cell types",
+      "gene_panel": "transcriptome-wide",
+      "paired": true,
+      "pre_post": false,
+      "longitudinal": false,
+      "drug_identity": false,
+      "dose": false,
+      "time": true,
+      "smiles": false,
+      "clinical_outcome": false,
+      "access": "open"
+    }
   },
   {
     "id": "hetionet",
@@ -4712,8 +5595,7 @@
     "description": "Autoencoder for spatial transcriptomics representation learning using topology and histology image knowledge.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
-      "spatial-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "representation-learning"
@@ -4777,12 +5659,15 @@
     "url": "https://huggingface.co/AI4Chem/ChemLLM-7B-Chat",
     "description": "LLM for chemical & molecular science.",
     "tags": [
-      "llm-for-biology"
+      "biomedical-language-and-multimodal-models",
+      "foundation-models"
     ],
     "tasks": [
+      "Foundation Model",
       "Language Modeling"
     ],
     "modalities": [
+      "Multi-Modal",
       "Text"
     ],
     "organism": [],
@@ -4795,8 +5680,7 @@
     "url": "https://github.com/google-deepmind/alphafold3",
     "description": "Predicts structures of proteins, nucleic acids, small molecules, and their complexes.",
     "tags": [
-      "foundation-models",
-      "protein-foundation-models",
+      "protein-models",
       "protein-structure-prediction-and-design"
     ],
     "tasks": [
@@ -4830,7 +5714,7 @@
     "description": "Long-context DNA model predicting multimodal regulatory outputs including expression, splicing, chromatin features, and contact maps at near base-pair resolution.",
     "tags": [
       "foundation-models",
-      "genomics-foundation-models"
+      "genomics-rna-and-cancer-genome-foundation-models"
     ],
     "tasks": [
       "regression",
@@ -4884,12 +5768,12 @@
     "url": "https://github.com/agemagician/Ankh",
     "description": "Efficient protein language model optimized for downstream prediction tasks including secondary structure, localization, and function annotation.",
     "tags": [
-      "foundation-models",
-      "pre-trained-embedding",
-      "protein-foundation-models"
+      "protein-models",
+      "protein-representation-and-property-prediction"
     ],
     "tasks": [
-      "Foundation Model"
+      "Protein Property Prediction",
+      "Representation Learning"
     ],
     "modalities": [
       "Protein"
@@ -4904,13 +5788,15 @@
     "url": "https://doi.org/10.1101/2025.11.03.685753",
     "description": "Transformer foundation model for scATAC-seq that learns embeddings of cis-regulatory elements for clustering, annotation, and reference mapping.",
     "tags": [
-      "foundation-models",
-      "single-cell-epigenomics-foundation-models"
+      "epigenomics-and-chromatin-foundation-models",
+      "foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
-    "modalities": [],
+    "modalities": [
+      "Epigenomics"
+    ],
     "organism": [],
     "api": false,
     "foundation_profile": {
@@ -4971,15 +5857,14 @@
     "description": "Cross-modality translation model enabling prediction between scRNA-seq and scATAC-seq profiles without requiring paired single-cell measurements.",
     "tags": [
       "foundation-models",
-      "multi-omics-foundation-models",
-      "single-cell-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
     "modalities": [
-      "Multi-Omics",
-      "Single Cell"
+      "Multi-Omics"
     ],
     "organism": [],
     "api": false
@@ -4992,13 +5877,14 @@
     "description": "Sequential regulatory activity prediction from DNA sequences.",
     "tags": [
       "foundation-models",
-      "genomics-foundation-models"
+      "genomics-rna-and-cancer-genome-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
     "modalities": [
-      "Genomics"
+      "Genomics",
+      "RNA"
     ],
     "organism": [],
     "api": false
@@ -5075,12 +5961,15 @@
     "url": "https://github.com/microsoft/BioGPT",
     "description": "LLM for biomedical text generation.",
     "tags": [
-      "llm-for-biology"
+      "biomedical-language-and-multimodal-models",
+      "foundation-models"
     ],
     "tasks": [
+      "Foundation Model",
       "Language Modeling"
     ],
     "modalities": [
+      "Multi-Modal",
       "Text"
     ],
     "organism": [],
@@ -5093,15 +5982,14 @@
     "url": "https://github.com/nitzanlab/biolord",
     "description": "Deep generative model that disentangles known and unknown attributes for conditional generation of single-cell states.",
     "tags": [
-      "drug-discovery",
-      "drug-perturbation"
+      "general-and-combinatorial-perturbation-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
-      "Drug Perturbation"
+      "Perturbation Prediction"
     ],
     "modalities": [
-      "Small Molecule"
+      "Single Cell"
     ],
     "organism": [],
     "api": false,
@@ -5193,14 +6081,16 @@
     "url": "https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_g_14",
     "description": "CLIP-based vision-language foundation model for biomedical images and text trained on PubMed figure–caption pairs.",
     "tags": [
-      "foundation-models",
-      "multi-modal-foundation-models"
+      "biomedical-language-and-multimodal-models",
+      "foundation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Language Modeling"
     ],
     "modalities": [
-      "Multi-Modal"
+      "Multi-Modal",
+      "Text"
     ],
     "organism": [],
     "api": false
@@ -5212,12 +6102,15 @@
     "url": "https://huggingface.co/stanford-crfm/BioMedLM",
     "description": "2.7B parameter GPT-2-style language model trained exclusively on biomedical literature from PubMed for biomedical question answering and text generation.",
     "tags": [
-      "llm-for-biology"
+      "biomedical-language-and-multimodal-models",
+      "foundation-models"
     ],
     "tasks": [
+      "Foundation Model",
       "Language Modeling"
     ],
     "modalities": [
+      "Multi-Modal",
       "Text"
     ],
     "organism": [],
@@ -5264,14 +6157,14 @@
     "url": "https://arxiv.org/abs/2609.32467",
     "description": "Cross-dataset model for globally unseen-compound response prediction using a shared gene representation, discrete diffusion models, and matched drug-contrast supervision.",
     "tags": [
-      "drug-discovery",
-      "drug-perturbation"
+      "chemical-perturbation-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
-      "Drug Perturbation"
+      "Chemical Perturbation Prediction"
     ],
     "modalities": [
+      "Single Cell",
       "Small Molecule"
     ],
     "organism": [],
@@ -5298,12 +6191,10 @@
     "url": "https://github.com/jwohlwend/boltz",
     "description": "Open-source all-atom biomolecular structure prediction model for proteins, nucleic acids, small molecules, and their complexes achieving AlphaFold3-level accuracy.",
     "tags": [
-      "foundation-models",
-      "protein-foundation-models",
+      "protein-models",
       "protein-structure-prediction-and-design"
     ],
     "tasks": [
-      "Foundation Model",
       "Protein Structure Prediction"
     ],
     "modalities": [
@@ -5319,8 +6210,7 @@
     "url": "https://github.com/jwohlwend/boltz",
     "description": "Biomolecular foundation model jointly predicting complex structures and binding affinities for protein–ligand interaction modeling and virtual screening.",
     "tags": [
-      "foundation-models",
-      "protein-foundation-models",
+      "protein-models",
       "protein-structure-prediction-and-design"
     ],
     "tasks": [
@@ -5378,13 +6268,14 @@
     "description": "Extended successor to Enformer for predicting RNA-seq coverage from long genomic sequence windows (524 kb) with improved resolution.",
     "tags": [
       "foundation-models",
-      "genomics-foundation-models"
+      "genomics-rna-and-cancer-genome-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
     "modalities": [
-      "Genomics"
+      "Genomics",
+      "RNA"
     ],
     "organism": [],
     "api": false
@@ -5430,7 +6321,6 @@
     "description": "Foundation model for bulk RNA-seq data; learns general transcriptomic representations.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
       "transcriptomics-foundation-models"
     ],
     "tasks": [
@@ -5467,13 +6357,14 @@
     "description": "Bidirectional equivariant long-range DNA sequence model based on Mamba.",
     "tags": [
       "foundation-models",
-      "genomics-foundation-models"
+      "genomics-rna-and-cancer-genome-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
     "modalities": [
-      "Genomics"
+      "Genomics",
+      "RNA"
     ],
     "organism": [],
     "api": false,
@@ -5502,7 +6393,6 @@
     "description": "Single-cell RNA-seq foundation model trained exclusively on a curated dataset of malignant cells to learn cancer-specific embeddings.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
       "transcriptomics-foundation-models"
     ],
     "tasks": [
@@ -5539,12 +6429,15 @@
     "description": "Multimodal foundation model pretrained on co-assayed single-cell RNA and protein for joint representation learning and cross-modal downstream tasks.",
     "tags": [
       "foundation-models",
-      "other-omics-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
-    "modalities": [],
+    "modalities": [
+      "Multi-Omics"
+    ],
     "organism": [],
     "api": false,
     "foundation_profile": {
@@ -5574,12 +6467,15 @@
     "description": "Tandem mass-spectrometry proteomics foundation model that reuses a pretrained Casanovo spectrum encoder for spectrum quality, chimericity, and post-translational-modification prediction.",
     "tags": [
       "foundation-models",
-      "other-omics-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
-    "modalities": [],
+    "modalities": [
+      "Multi-Omics"
+    ],
     "organism": [],
     "api": false,
     "foundation_profile": {
@@ -5640,7 +6536,6 @@
     "description": "Single-cell language-model family representing gene-expression profiles as cell sentences for cellular interpretation, generation, and question answering.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
       "transcriptomics-foundation-models"
     ],
     "tasks": [],
@@ -5677,15 +6572,14 @@
     "url": "https://github.com/theislab/CellFlow",
     "description": "Conditional flow-matching framework for modeling and predicting cellular phenotypes under chemical, genetic, and other perturbations.",
     "tags": [
-      "drug-discovery",
-      "drug-perturbation"
+      "general-and-combinatorial-perturbation-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
-      "Drug Perturbation"
+      "Perturbation Prediction"
     ],
     "modalities": [
-      "Small Molecule"
+      "Single Cell"
     ],
     "organism": [],
     "api": false,
@@ -5712,7 +6606,6 @@
     "description": "800M-parameter single-cell foundation model pretrained on transcriptomics from 100 million human cells for annotation, integration, gene-function, and perturbation tasks.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
       "transcriptomics-foundation-models"
     ],
     "tasks": [
@@ -5769,15 +6662,15 @@
     "url": "https://doi.org/10.64898/2026.12.02.770332",
     "description": "Autoregressive language model for transcriptional response prediction across small-molecule, genetic, cytokine, and clinical perturbations, trained on 564M+ single-cell profiles.",
     "tags": [
-      "drug-discovery",
-      "drug-perturbation"
+      "perturbation-and-treatment-response",
+      "perturbation-foundation-models"
     ],
     "tasks": [
-      "Drug Discovery",
-      "Drug Perturbation"
+      "Foundation Model",
+      "Perturbation Prediction"
     ],
     "modalities": [
-      "Small Molecule"
+      "Single Cell"
     ],
     "organism": [],
     "api": false
@@ -5789,15 +6682,14 @@
     "url": "https://github.com/bunnech/cellot",
     "description": "Neural optimal transport framework for predicting single-cell responses to drug and genetic perturbations.",
     "tags": [
-      "drug-discovery",
-      "drug-perturbation"
+      "general-and-combinatorial-perturbation-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
-      "Drug Perturbation"
+      "Perturbation Prediction"
     ],
     "modalities": [
-      "Small Molecule"
+      "Single Cell"
     ],
     "organism": [],
     "api": false
@@ -5810,7 +6702,6 @@
     "description": "Cell pre-trained language model with inter-cell transformer architecture for diverse single-cell analysis tasks.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
       "transcriptomics-foundation-models"
     ],
     "tasks": [
@@ -5900,15 +6791,15 @@
     "url": "https://arxiv.org/abs/2605.00930",
     "description": "Multi-omics single-cell foundation model with inference-time MCMC steering for in-silico perturbation prediction.",
     "tags": [
-      "drug-discovery",
-      "drug-perturbation"
+      "perturbation-and-treatment-response",
+      "perturbation-foundation-models"
     ],
     "tasks": [
-      "Drug Discovery",
-      "Drug Perturbation"
+      "Foundation Model",
+      "Perturbation Prediction"
     ],
     "modalities": [
-      "Small Molecule"
+      "Single Cell"
     ],
     "organism": [],
     "api": false
@@ -5920,12 +6811,10 @@
     "url": "https://github.com/chaidiscovery/chai-lab",
     "description": "Unified molecular structure prediction model covering proteins, nucleic acids, small molecules, and complexes.",
     "tags": [
-      "foundation-models",
-      "protein-foundation-models",
+      "protein-models",
       "protein-structure-prediction-and-design"
     ],
     "tasks": [
-      "Foundation Model",
       "Protein Structure Prediction"
     ],
     "modalities": [
@@ -5941,12 +6830,15 @@
     "url": "https://github.com/chao1224/ChatDrug",
     "description": "LLM-based conversational pipeline for drug discovery, using natural language prompts for iterative drug editing and optimization.",
     "tags": [
-      "llm-for-biology"
+      "biomedical-language-and-multimodal-models",
+      "foundation-models"
     ],
     "tasks": [
+      "Foundation Model",
       "Language Modeling"
     ],
     "modalities": [
+      "Multi-Modal",
       "Text"
     ],
     "organism": [],
@@ -5959,7 +6851,6 @@
     "url": "https://github.com/seyonechithrananda/bert-loves-chemistry",
     "description": "RoBERTa-based molecular language model pretrained on SMILES for small-molecule representation learning.",
     "tags": [
-      "compound-embedding",
       "compound-foundation-models",
       "foundation-models"
     ],
@@ -5992,14 +6883,14 @@
     "url": "https://github.com/theislab/chemCPA",
     "description": "Compositional perturbation autoencoder for predicting single-cell transcriptional responses to unseen drug perturbations and dose combinations.",
     "tags": [
-      "drug-discovery",
-      "drug-perturbation"
+      "chemical-perturbation-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
-      "Drug Perturbation"
+      "Chemical Perturbation Prediction"
     ],
     "modalities": [
+      "Single Cell",
       "Small Molecule"
     ],
     "organism": [],
@@ -6026,7 +6917,6 @@
     "url": "https://github.com/TheLuoFengLab/ChemFM",
     "description": "1B/3B-parameter chemical language model pretrained on 178M molecules for molecular representation, property prediction, generation, and synthesis tasks.",
     "tags": [
-      "compound-embedding",
       "compound-foundation-models",
       "foundation-models"
     ],
@@ -6079,13 +6969,14 @@
     "description": "Clinical Histopathology Imaging Evaluation Foundation model integrating histology images and clinical context for pan-cancer analysis.",
     "tags": [
       "foundation-models",
-      "multi-modal-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
     "modalities": [
-      "Multi-Modal"
+      "Histopathology",
+      "Spatial Transcriptomics"
     ],
     "organism": [],
     "api": false
@@ -6097,13 +6988,15 @@
     "url": "https://github.com/SAIS-LifeScience/ChromFound",
     "description": "Genome-aware scATAC-seq foundation model pretrained on 1.97M cells across tissues and disease contexts for zero-shot cell representations, annotation, and cross-omics prediction.",
     "tags": [
-      "foundation-models",
-      "single-cell-epigenomics-foundation-models"
+      "epigenomics-and-chromatin-foundation-models",
+      "foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
-    "modalities": [],
+    "modalities": [
+      "Epigenomics"
+    ],
     "organism": [],
     "api": false,
     "foundation_profile": {
@@ -6165,12 +7058,15 @@
     "description": "Multi-way Transformer foundation model jointly handling RNA-only, ATAC-only, and paired RNA–ATAC single-cell inputs for integration, translation, annotation, and perturbation prediction.",
     "tags": [
       "foundation-models",
-      "single-cell-epigenomics-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
-    "modalities": [],
+    "modalities": [
+      "Multi-Omics"
+    ],
     "organism": [],
     "api": false,
     "foundation_profile": {
@@ -6199,14 +7095,14 @@
     "url": "https://github.com/AI4SCR/conditional-monge-gap",
     "description": "Conditional optimal transport model for generalizable single-cell perturbation response prediction across drugs and doses.",
     "tags": [
-      "drug-discovery",
-      "drug-perturbation"
+      "chemical-perturbation-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
-      "Drug Perturbation"
+      "Chemical Perturbation Prediction"
     ],
     "modalities": [
+      "Single Cell",
       "Small Molecule"
     ],
     "organism": [],
@@ -6234,15 +7130,14 @@
     "description": "Contrastive self-supervised learning framework for single-cell multimodal data integration, batch correction, and reference-query mapping.",
     "tags": [
       "foundation-models",
-      "multi-omics-foundation-models",
-      "single-cell-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
     "modalities": [
-      "Multi-Omics",
-      "Single Cell"
+      "Multi-Omics"
     ],
     "organism": [],
     "api": false
@@ -6255,8 +7150,7 @@
     "description": "Vision-language foundation model for computational pathology trained with contrastive captioning on pathology image–text pairs.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
-      "spatial-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "foundation-model-pretraining",
@@ -6282,19 +7176,68 @@
     ]
   },
   {
+    "id": "cpa",
+    "name": "CPA",
+    "type": "model",
+    "url": "https://github.com/theislab/cpa",
+    "description": "Compositional perturbation autoencoder for predicting cellular responses across perturbation combinations, doses, and biological contexts.",
+    "tags": [
+      "general-and-combinatorial-perturbation-prediction",
+      "perturbation-and-treatment-response"
+    ],
+    "tasks": [
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene",
+      "compound"
+    ],
+    "methods": [
+      "autoencoder"
+    ],
+    "github": "https://github.com/theislab/cpa",
+    "year": 2023,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/theislab/cpa"
+    ],
+    "method_profile": {
+      "task_family": "drug-perturbation",
+      "year": 2023,
+      "input": "single-cell expression + perturbation labels and covariates",
+      "drug_representation": "compositional perturbation embeddings",
+      "context_representation": "basal state + covariate embeddings",
+      "output": "transcriptomic response",
+      "unseen_drug": "limited",
+      "unseen_context": true,
+      "dose": true,
+      "time": "limited",
+      "patient_transfer": false,
+      "code": true
+    }
+  },
+  {
     "id": "cpgpt",
     "name": "CpGPT",
     "type": "model",
     "url": "https://github.com/lucascamillomd/CpGPT",
     "description": "DNA methylation foundation model pretrained on >150K samples for zero-shot imputation, array conversion, reference mapping, and downstream phenotype prediction.",
     "tags": [
-      "foundation-models",
-      "other-omics-foundation-models"
+      "epigenomics-and-chromatin-foundation-models",
+      "foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
-    "modalities": [],
+    "modalities": [
+      "Epigenomics"
+    ],
     "organism": [],
     "api": false,
     "foundation_profile": {
@@ -6315,20 +7258,56 @@
     }
   },
   {
+    "id": "crest",
+    "name": "CREST",
+    "type": "model",
+    "url": "https://arxiv.org/abs/2612.38195",
+    "description": "Contrastive learning framework that aligns context-conditioned perturbation queries and transcriptional responses for prediction and retrieval.",
+    "tags": [
+      "general-and-combinatorial-perturbation-prediction",
+      "perturbation-and-treatment-response"
+    ],
+    "tasks": [
+      "perturbation-prediction",
+      "representation-learning"
+    ],
+    "modalities": [
+      "transcriptomics",
+      "single-cell-rna-seq",
+      "chemical-structure"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene",
+      "compound"
+    ],
+    "methods": [
+      "contrastive-learning"
+    ],
+    "paper": "https://arxiv.org/abs/2612.38195",
+    "year": 2026,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://arxiv.org/abs/2612.38195"
+    ]
+  },
+  {
     "id": "cyclecdr",
     "name": "cycleCDR",
     "type": "model",
     "url": "https://github.com/hliulab/cycleCDR",
     "description": "Interpretable cycle-consistency framework for modeling cellular responses to drug perturbations.",
     "tags": [
-      "drug-discovery",
-      "drug-perturbation"
+      "chemical-perturbation-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
-      "Drug Perturbation"
+      "Chemical Perturbation Prediction"
     ],
     "modalities": [
+      "Single Cell",
       "Small Molecule"
     ],
     "organism": [],
@@ -6341,15 +7320,15 @@
     "url": "https://arxiv.org/abs/2611.02311",
     "description": "Perturbation-centric two-stage pretraining for single-cell genetic perturbation response prediction on a 24.7M-cell cross-species corpus (NeurIPS 2026).",
     "tags": [
-      "drug-discovery",
-      "drug-perturbation"
+      "genetic-perturbation-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
-      "Drug Perturbation"
+      "Genetic Perturbation Prediction"
     ],
     "modalities": [
-      "Small Molecule"
+      "Gene",
+      "Single Cell"
     ],
     "organism": [],
     "api": false
@@ -6361,11 +7340,10 @@
     "url": "https://github.com/zhejiangzhuque/DeepAEG",
     "description": "GNN embedding + attention mechanism.",
     "tags": [
-      "drug-discovery",
-      "drug-response-prediction"
+      "drug-response-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
       "Drug Response Prediction"
     ],
     "modalities": [
@@ -6381,11 +7359,10 @@
     "url": "https://ieeexplore-ieee-org.ezp2.lib.umn.edu/stamp/stamp.jsp?tp=&arnumber=8723620&tag=1",
     "description": "Autoencoder + fully connected NN.",
     "tags": [
-      "drug-discovery",
-      "drug-response-prediction"
+      "drug-response-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
       "Drug Response Prediction"
     ],
     "modalities": [
@@ -6401,10 +7378,11 @@
     "url": "https://github.com/hkmztrk/DeepDTA",
     "description": "Deep learning model using CNNs on protein sequences and drug SMILES.",
     "tags": [
-      "drug-discovery",
-      "drug-target-interaction"
+      "compound-protein-interaction-and-target-prediction",
+      "drug-discovery"
     ],
     "tasks": [
+      "Compound-Protein Interaction",
       "Drug Discovery",
       "Drug Target Interaction"
     ],
@@ -6422,11 +7400,10 @@
     "url": "https://github.com/kexinhuang12345/DeepPurpose",
     "description": "Deep learning library for drug repurposing.",
     "tags": [
-      "drug-discovery",
-      "drug-repurposing"
+      "drug-repurposing",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
       "Drug Repurposing"
     ],
     "modalities": [
@@ -6443,13 +7420,14 @@
     "description": "Deep learning framework for predicting chromatin effects of sequence alterations with single-nucleotide sensitivity across thousands of chromatin features.",
     "tags": [
       "foundation-models",
-      "genomics-foundation-models"
+      "genomics-rna-and-cancer-genome-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
     "modalities": [
-      "Genomics"
+      "Genomics",
+      "RNA"
     ],
     "organism": [],
     "api": false
@@ -6462,8 +7440,7 @@
     "description": "Deep learning model predicting spatial transcriptomics from H&E images at spot and single-cell resolution.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
-      "spatial-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "regression"
@@ -6492,8 +7469,7 @@
     "description": "Multimodal foundation model for transcriptome-wide virtual spatial transcriptomics from histology.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
-      "spatial-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "foundation-model-pretraining",
@@ -6524,8 +7500,7 @@
     "description": "Predicts virtual single-cell spatial transcriptomics from H&E using spot-level supervision (NeurIPS 2025 Imageomics).",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
-      "spatial-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "regression"
@@ -6554,11 +7529,10 @@
     "url": "https://github.com/minwoopak/heteronet",
     "description": "Multi-view embedding neural network.",
     "tags": [
-      "drug-discovery",
-      "drug-response-prediction"
+      "drug-response-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
       "Drug Response Prediction"
     ],
     "modalities": [
@@ -6574,8 +7548,8 @@
     "url": "https://github.com/gcorso/DiffDock",
     "description": "Diffusion generative model for molecular docking, predicting the binding pose of small molecules to protein targets.",
     "tags": [
-      "drug-discovery",
-      "molecular-generation"
+      "docking-and-structure-based-design",
+      "drug-discovery"
     ],
     "tasks": [
       "docking"
@@ -6609,14 +7583,16 @@
     "url": "https://github.com/arneschneuing/DiffSBDD",
     "description": "Equivariant diffusion model for structure-based drug design that generates molecules and binding conformations for protein targets.",
     "tags": [
-      "drug-discovery",
-      "molecular-generation"
+      "docking-and-structure-based-design",
+      "drug-discovery"
     ],
     "tasks": [
+      "Docking",
       "Drug Discovery",
-      "Molecular Generation"
+      "Structure-Based Design"
     ],
     "modalities": [
+      "Protein",
       "Small Molecule"
     ],
     "organism": [],
@@ -6630,13 +7606,14 @@
     "description": "Pre-trained bidirectional encoder for DNA sequence analysis.",
     "tags": [
       "foundation-models",
-      "genomics-foundation-models"
+      "genomics-rna-and-cancer-genome-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
     "modalities": [
-      "Genomics"
+      "Genomics",
+      "RNA"
     ],
     "organism": [],
     "api": false
@@ -6649,13 +7626,14 @@
     "description": "Improved genome foundation model with efficient tokenization.",
     "tags": [
       "foundation-models",
-      "genomics-foundation-models"
+      "genomics-rna-and-cancer-genome-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
     "modalities": [
-      "Genomics"
+      "Genomics",
+      "RNA"
     ],
     "organism": [],
     "api": false,
@@ -6685,11 +7663,10 @@
     "url": "https://github.com/inoue0426/drGAT",
     "description": "Attention-based model for drug response prediction with gene explainability.",
     "tags": [
-      "drug-discovery",
-      "drug-response-prediction"
+      "drug-response-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
       "Drug Response Prediction"
     ],
     "modalities": [
@@ -6738,10 +7715,11 @@
     "url": "https://github.com/peizhenbai/DrugBAN",
     "description": "Bilinear attention network for interpretable DTI prediction.",
     "tags": [
-      "drug-discovery",
-      "drug-target-interaction"
+      "compound-protein-interaction-and-target-prediction",
+      "drug-discovery"
     ],
     "tasks": [
+      "Compound-Protein Interaction",
       "Drug Discovery",
       "Drug Target Interaction"
     ],
@@ -6759,11 +7737,10 @@
     "url": "https://github.com/CutillasLab/DRUMLR",
     "description": "Ensemble machine learning framework combining standard ML with deep learning to systematically rank anti-cancer drugs from proteomics and RNA-seq data.",
     "tags": [
-      "drug-discovery",
-      "drug-response-prediction"
+      "drug-response-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
       "Drug Response Prediction"
     ],
     "modalities": [
@@ -6779,10 +7756,11 @@
     "url": "https://github.com/luoyunan/DTINet",
     "description": "Network-based framework integrating heterogeneous biological data for DTI prediction.",
     "tags": [
-      "drug-discovery",
-      "drug-target-interaction"
+      "compound-protein-interaction-and-target-prediction",
+      "drug-discovery"
     ],
     "tasks": [
+      "Compound-Protein Interaction",
       "Drug Discovery",
       "Drug Target Interaction"
     ],
@@ -6800,11 +7778,10 @@
     "url": "https://doi.org/10.1016/j.jpha.2025.101315",
     "description": "Target-based multimodal framework for preclinical cancer drug response prediction and transfer to clinical response, with explicit unseen-drug generalization.",
     "tags": [
-      "drug-discovery",
-      "drug-response-prediction"
+      "drug-response-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
       "Drug Response Prediction"
     ],
     "modalities": [
@@ -6835,13 +7812,14 @@
     "description": "Transformer model predicting gene expression from DNA sequence.",
     "tags": [
       "foundation-models",
-      "genomics-foundation-models"
+      "genomics-rna-and-cancer-genome-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
     "modalities": [
-      "Genomics"
+      "Genomics",
+      "RNA"
     ],
     "organism": [],
     "api": false
@@ -6853,13 +7831,15 @@
     "url": "https://github.com/xy-chen16/EpiAgent",
     "description": "scATAC-seq foundation model pretrained on ~5M cells and >35B tokens for representation learning, annotation, imputation, perturbation prediction, and in-silico cCRE knockout.",
     "tags": [
-      "foundation-models",
-      "single-cell-epigenomics-foundation-models"
+      "epigenomics-and-chromatin-foundation-models",
+      "foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
-    "modalities": [],
+    "modalities": [
+      "Epigenomics"
+    ],
     "organism": [],
     "api": false,
     "foundation_profile": {
@@ -6886,13 +7866,15 @@
     "url": "https://doi.org/10.1101/2025.02.05.636688",
     "description": "Foundation model for scATAC-seq using peak-to-gene aligned pretraining for cell representation, annotation, batch correction, and gene-expression prediction.",
     "tags": [
-      "foundation-models",
-      "single-cell-epigenomics-foundation-models"
+      "epigenomics-and-chromatin-foundation-models",
+      "foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
-    "modalities": [],
+    "modalities": [
+      "Epigenomics"
+    ],
     "organism": [],
     "api": false,
     "foundation_profile": {
@@ -6919,9 +7901,8 @@
     "url": "https://github.com/Biohub/esm",
     "description": "Protein representation foundation-model family designed as an efficient next-generation successor to ESM2, spanning 300M to multi-billion-parameter models.",
     "tags": [
-      "foundation-models",
-      "pre-trained-embedding",
-      "protein-foundation-models"
+      "protein-models",
+      "protein-representation-and-property-prediction"
     ],
     "tasks": [
       "foundation-model-pretraining",
@@ -6974,8 +7955,7 @@
     "url": "https://github.com/evolutionaryscale/esm",
     "description": "Multimodal protein language model that jointly reasons over sequence, structure, and function for generative protein design and engineering.",
     "tags": [
-      "foundation-models",
-      "protein-foundation-models",
+      "protein-models",
       "protein-structure-prediction-and-design"
     ],
     "tasks": [
@@ -7027,8 +8007,7 @@
     "url": "https://github.com/facebookresearch/esm",
     "description": "Fast protein structure prediction using language model embeddings.",
     "tags": [
-      "foundation-models",
-      "protein-foundation-models",
+      "protein-models",
       "protein-structure-prediction-and-design"
     ],
     "tasks": [
@@ -7063,13 +8042,14 @@
     "description": "Long-context genomic foundation model (up to 1M tokens).",
     "tags": [
       "foundation-models",
-      "genomics-foundation-models"
+      "genomics-rna-and-cancer-genome-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
     "modalities": [
-      "Genomics"
+      "Genomics",
+      "RNA"
     ],
     "organism": [],
     "api": false
@@ -7082,7 +8062,7 @@
     "description": "Genome foundation model trained on 9 trillion DNA base pairs across all domains of life with a 1M-token context window and single-nucleotide resolution.",
     "tags": [
       "foundation-models",
-      "genomics-foundation-models"
+      "genomics-rna-and-cancer-genome-foundation-models"
     ],
     "tasks": [
       "foundation-model-pretraining",
@@ -7137,12 +8117,10 @@
     "url": "https://github.com/microsoft/evodiff",
     "description": "Discrete diffusion framework for protein sequence generation trained on evolutionary-scale data, supporting unconditional generation, disordered region design, and functional motif scaffolding. [ [paper-2023](https://www.biorxiv.org/content/10.1101/2023.09.11.556673v1) ]",
     "tags": [
-      "foundation-models",
-      "protein-foundation-models",
+      "protein-models",
       "protein-structure-prediction-and-design"
     ],
     "tasks": [
-      "Foundation Model",
       "Protein Structure Prediction"
     ],
     "modalities": [
@@ -7158,9 +8136,8 @@
     "url": "https://github.com/facebookresearch/esm",
     "description": "Protein embeddings.",
     "tags": [
-      "foundation-models",
-      "pre-trained-embedding",
-      "protein-foundation-models"
+      "protein-models",
+      "protein-representation-and-property-prediction"
     ],
     "tasks": [
       "representation-learning"
@@ -7191,11 +8168,10 @@
     "url": "https://doi.org/10.1158/0008-5472.CAN-25-5220",
     "description": "Supervised treatment-response framework using pretreatment tumor transcriptomics, drug targets, and context-specific biomarkers across multiple cancer types and therapies.",
     "tags": [
-      "drug-discovery",
-      "drug-response-prediction"
+      "drug-response-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
       "Drug Response Prediction"
     ],
     "modalities": [
@@ -7225,16 +8201,15 @@
     "url": "https://github.com/snap-stanford/GEARS",
     "description": "Graph-based model for predicting transcriptional responses to single and combinatorial genetic perturbations using biological priors.",
     "tags": [
-      "foundation-models",
-      "single-cell-foundation-models",
-      "transcriptomics-foundation-models"
+      "genetic-perturbation-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Foundation Model"
+      "Genetic Perturbation Prediction"
     ],
     "modalities": [
-      "Single Cell",
-      "Transcriptomics"
+      "Gene",
+      "Single Cell"
     ],
     "organism": [],
     "api": false
@@ -7247,8 +8222,7 @@
     "description": "1.1B-parameter histopathology foundation model trained on public data using morphology-aware curation and dual-stage JEPA+DINO learning.",
     "tags": [
       "foundation-models",
-      "pathology-foundation-models",
-      "single-cell-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "classification",
@@ -7304,8 +8278,7 @@
     "description": "Large-scale foundation model integrating DNA regulatory sequences and single-cell transcriptomics from 120M+ cells across multiple species for gene regulation prediction.",
     "tags": [
       "foundation-models",
-      "multi-omics-foundation-models",
-      "single-cell-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
       "foundation-model-pretraining",
@@ -7360,7 +8333,6 @@
     "description": "Context-aware, attention-based deep learning model pretrained on a large corpus of single-cell transcriptomes.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
       "transcriptomics-foundation-models"
     ],
     "tasks": [
@@ -7417,12 +8389,15 @@
     "url": "https://github.com/ncbi/GeneGPT",
     "description": "LLM for biomedical information, integrated with various APIs.",
     "tags": [
-      "llm-for-biology"
+      "biomedical-language-and-multimodal-models",
+      "foundation-models"
     ],
     "tasks": [
+      "Foundation Model",
       "Language Modeling"
     ],
     "modalities": [
+      "Multi-Modal",
       "Text"
     ],
     "organism": [],
@@ -7435,7 +8410,8 @@
     "url": "https://github.com/yiqunchen/GenePT",
     "description": "Foundation LLM for single-cell data.",
     "tags": [
-      "llm-for-biology"
+      "foundation-models",
+      "transcriptomics-foundation-models"
     ],
     "tasks": [
       "batch-correction",
@@ -7538,8 +8514,7 @@
     "description": "Slide-level digital pathology foundation model pretrained on 1.3 billion pathology image tokens from whole-slide images.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
-      "spatial-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "foundation-model-pretraining",
@@ -7572,15 +8547,14 @@
     "description": "Graph-Linked Unified Embedding framework for unpaired single-cell multi-omics data integration across RNA, ATAC, methylation, and protein modalities.",
     "tags": [
       "foundation-models",
-      "multi-omics-foundation-models",
-      "single-cell-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
     "modalities": [
-      "Multi-Omics",
-      "Single Cell"
+      "Multi-Omics"
     ],
     "organism": [],
     "api": false
@@ -7593,13 +8567,14 @@
     "description": "Masked language model for DNA sequences enabling zero-shot variant effect prediction without requiring functional annotations.",
     "tags": [
       "foundation-models",
-      "genomics-foundation-models"
+      "genomics-rna-and-cancer-genome-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
     "modalities": [
-      "Genomics"
+      "Genomics",
+      "RNA"
     ],
     "organism": [],
     "api": false,
@@ -7627,10 +8602,11 @@
     "url": "https://github.com/thinng/GraphDTA",
     "description": "Graph neural network–based DTI prediction using molecular graphs.",
     "tags": [
-      "drug-discovery",
-      "drug-target-interaction"
+      "compound-protein-interaction-and-target-prediction",
+      "drug-discovery"
     ],
     "tasks": [
+      "Compound-Protein Interaction",
       "Drug Discovery",
       "Drug Target Interaction"
     ],
@@ -7648,7 +8624,6 @@
     "url": "https://github.com/tencent-ailab/grover",
     "description": "Self-supervised graph transformer for large-scale molecular representation learning from unlabeled compounds.",
     "tags": [
-      "compound-embedding",
       "compound-foundation-models",
       "foundation-models"
     ],
@@ -7682,8 +8657,7 @@
     "description": "1.1B-parameter histopathology foundation model trained with self-supervised learning on a large multi-center slide corpus.",
     "tags": [
       "foundation-models",
-      "pathology-foundation-models",
-      "single-cell-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "classification",
@@ -7737,8 +8711,7 @@
     "description": "1.1B-parameter pathology foundation model trained on billions of histology images from more than one million slides and 800K+ patients.",
     "tags": [
       "foundation-models",
-      "pathology-foundation-models",
-      "single-cell-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "classification",
@@ -7791,13 +8764,15 @@
     "url": "https://doi.org/10.1038/s41592-026-03097-8",
     "description": "Hi-C foundation model pretrained on large-scale chromatin-contact maps for 3D-genome analysis, epigenomic prediction, and single-cell Hi-C adaptation.",
     "tags": [
-      "foundation-models",
-      "other-omics-foundation-models"
+      "epigenomics-and-chromatin-foundation-models",
+      "foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
-    "modalities": [],
+    "modalities": [
+      "Epigenomics"
+    ],
     "organism": [],
     "api": false,
     "foundation_profile": {
@@ -7824,11 +8799,10 @@
     "url": "https://github.com/bsml320/HiDRA",
     "description": "Hierarchical network model incorporating gene and pathway-level information for cancer drug response prediction.",
     "tags": [
-      "drug-discovery",
-      "drug-response-prediction"
+      "drug-response-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
       "Drug Response Prediction"
     ],
     "modalities": [
@@ -7845,13 +8819,14 @@
     "description": "Long-range genomic foundation model handling sequences up to 1M tokens with sub-quadratic attention.",
     "tags": [
       "foundation-models",
-      "genomics-foundation-models"
+      "genomics-rna-and-cancer-genome-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
     "modalities": [
-      "Genomics"
+      "Genomics",
+      "RNA"
     ],
     "organism": [],
     "api": false,
@@ -7880,15 +8855,14 @@
     "description": "Joint variational autoencoder for multimodal single-cell data imputation and embedding.",
     "tags": [
       "foundation-models",
-      "multi-omics-foundation-models",
-      "single-cell-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
     "modalities": [
-      "Multi-Omics",
-      "Single Cell"
+      "Multi-Omics"
     ],
     "organism": [],
     "api": false
@@ -7901,7 +8875,7 @@
     "description": "Junction tree variational autoencoder for molecular graph generation that guarantees chemical validity via a hierarchical tree decomposition.",
     "tags": [
       "drug-discovery",
-      "molecular-generation"
+      "molecular-generation-and-design"
     ],
     "tasks": [
       "Drug Discovery",
@@ -7920,15 +8894,15 @@
     "url": "https://github.com/perturblib/perturblib",
     "description": "Large perturbation model that jointly learns heterogeneous perturbation experiments by disentangling perturbation, readout, and context representations.",
     "tags": [
-      "drug-discovery",
-      "drug-perturbation"
+      "perturbation-and-treatment-response",
+      "perturbation-foundation-models"
     ],
     "tasks": [
-      "Drug Discovery",
-      "Drug Perturbation"
+      "Foundation Model",
+      "Perturbation Prediction"
     ],
     "modalities": [
-      "Small Molecule"
+      "Single Cell"
     ],
     "organism": [],
     "api": false,
@@ -7954,14 +8928,16 @@
     "url": "https://github.com/LigandPro/Matcha",
     "description": "Multi-stage Riemannian flow matching model for physically valid molecular docking with scoring, pose filtering, and benchmarks.",
     "tags": [
-      "drug-discovery",
-      "molecular-generation"
+      "docking-and-structure-based-design",
+      "drug-discovery"
     ],
     "tasks": [
+      "Docking",
       "Drug Discovery",
-      "Molecular Generation"
+      "Structure-Based Design"
     ],
     "modalities": [
+      "Protein",
       "Small Molecule"
     ],
     "organism": [],
@@ -7974,12 +8950,13 @@
     "url": "https://github.com/mhlee0903/multi_channels_PINN",
     "description": "Drug discovery via compound-protein interaction and machine learning.",
     "tags": [
-      "compound-protein-interaction",
+      "compound-protein-interaction-and-target-prediction",
       "drug-discovery"
     ],
     "tasks": [
       "Compound-Protein Interaction",
-      "Drug Discovery"
+      "Drug Discovery",
+      "Drug Target Interaction"
     ],
     "modalities": [
       "Protein",
@@ -8029,13 +9006,15 @@
     "url": "https://github.com/albert-ying/MethylGPT",
     "description": "Transformer foundation model for DNA methylation pretrained on >150K human methylomes across thousands of datasets, with 3M/7M/15M parameter variants.",
     "tags": [
-      "foundation-models",
-      "other-omics-foundation-models"
+      "epigenomics-and-chromatin-foundation-models",
+      "foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
-    "modalities": [],
+    "modalities": [
+      "Epigenomics"
+    ],
     "organism": [],
     "api": false,
     "foundation_profile": {
@@ -8065,15 +9044,14 @@
     "description": "Mosaic integration and differential accessibility model for single-cell multi-omics that handles arbitrary missing-modality combinations across transcriptomics, chromatin accessibility, and proteomics.",
     "tags": [
       "foundation-models",
-      "multi-omics-foundation-models",
-      "single-cell-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
     "modalities": [
-      "Multi-Omics",
-      "Single Cell"
+      "Multi-Omics"
     ],
     "organism": [],
     "api": false
@@ -8086,15 +9064,14 @@
     "description": "Probabilistic multimodal topic model jointly modeling single-cell transcriptomics and chromatin accessibility for regulatory network inference.",
     "tags": [
       "foundation-models",
-      "multi-omics-foundation-models",
-      "single-cell-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
     "modalities": [
-      "Multi-Omics",
-      "Single Cell"
+      "Multi-Omics"
     ],
     "organism": [],
     "api": false
@@ -8107,7 +9084,7 @@
     "description": "ModernBERT-style DNA foundation-model family pretrained on hundreds of vertebrate genome assemblies for efficient long-sequence regulatory modeling.",
     "tags": [
       "foundation-models",
-      "genomics-foundation-models"
+      "genomics-rna-and-cancer-genome-foundation-models"
     ],
     "tasks": [
       "classification",
@@ -8162,15 +9139,14 @@
     "description": "Multi-Omics Factor Analysis framework identifying shared axes of variation across bulk and single-cell datasets including RNA, ATAC, proteomics, methylation, and copy number.",
     "tags": [
       "foundation-models",
-      "multi-omics-foundation-models",
-      "single-cell-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
     "modalities": [
-      "Multi-Omics",
-      "Single Cell"
+      "Multi-Omics"
     ],
     "organism": [],
     "api": false
@@ -8182,11 +9158,10 @@
     "url": "https://github.com/weiba/MOFGCN/tree/main",
     "description": "GCN + heterogeneous network.",
     "tags": [
-      "drug-discovery",
-      "drug-response-prediction"
+      "drug-response-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
       "Drug Response Prediction"
     ],
     "modalities": [
@@ -8202,7 +9177,6 @@
     "url": "https://github.com/samoturk/mol2vec",
     "description": "Unsupervised molecular embedding method inspired by Word2Vec for learning vector representations of chemical substructures.",
     "tags": [
-      "compound-embedding",
       "compound-foundation-models",
       "foundation-models"
     ],
@@ -8223,7 +9197,7 @@
     "description": "Sequence-to-sequence model for retrosynthesis prediction.",
     "tags": [
       "drug-discovery",
-      "molecular-generation"
+      "molecular-generation-and-design"
     ],
     "tasks": [
       "Drug Discovery",
@@ -8242,7 +9216,6 @@
     "url": "https://github.com/IBM/molformer",
     "description": "Linear attention transformer pretrained on millions of SMILES strings for efficient molecular embeddings.",
     "tags": [
-      "compound-embedding",
       "compound-foundation-models",
       "foundation-models"
     ],
@@ -8276,7 +9249,7 @@
     "description": "Transformer-based model for molecular generation.",
     "tags": [
       "drug-discovery",
-      "molecular-generation"
+      "molecular-generation-and-design"
     ],
     "tasks": [
       "Drug Discovery",
@@ -8295,12 +9268,15 @@
     "url": "https://github.com/blender-nlp/MolT5",
     "description": "Language model for molecular tasks bridging text and SMILES, enabling molecule captioning and text-driven molecule generation.",
     "tags": [
-      "llm-for-biology"
+      "biomedical-language-and-multimodal-models",
+      "foundation-models"
     ],
     "tasks": [
+      "Foundation Model",
       "Language Modeling"
     ],
     "modalities": [
+      "Multi-Modal",
       "Text"
     ],
     "organism": [],
@@ -8313,10 +9289,11 @@
     "url": "https://github.com/kexinhuang12345/MolTrans",
     "description": "Transformer-based DTI model leveraging molecular substructures.",
     "tags": [
-      "drug-discovery",
-      "drug-target-interaction"
+      "compound-protein-interaction-and-target-prediction",
+      "drug-discovery"
     ],
     "tasks": [
+      "Compound-Protein Interaction",
       "Drug Discovery",
       "Drug Target Interaction"
     ],
@@ -8335,15 +9312,14 @@
     "description": "Asymmetric multi-omics variational autoencoder for integrating single-cell data across RNA, ATAC, and protein modalities with missing-modality support.",
     "tags": [
       "foundation-models",
-      "multi-omics-foundation-models",
-      "single-cell-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
     "modalities": [
-      "Multi-Omics",
-      "Single Cell"
+      "Multi-Omics"
     ],
     "organism": [],
     "api": false
@@ -8356,15 +9332,14 @@
     "description": "Multi-modal variational autoencoder for integrating paired and unpaired single-cell RNA-seq and ATAC-seq measurements into a unified latent space.",
     "tags": [
       "foundation-models",
-      "multi-omics-foundation-models",
-      "single-cell-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
     "modalities": [
-      "Multi-Omics",
-      "Single Cell"
+      "Multi-Omics"
     ],
     "organism": [],
     "api": false
@@ -8377,13 +9352,14 @@
     "description": "Vision-language foundation model for precision oncology analyzing multimodal paired text and pathology image data for biomarker prediction and retrieval.",
     "tags": [
       "foundation-models",
-      "multi-modal-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
     "modalities": [
-      "Multi-Modal"
+      "Histopathology",
+      "Spatial Transcriptomics"
     ],
     "organism": [],
     "api": false
@@ -8395,13 +9371,16 @@
     "url": "https://doi.org/10.1101/2025.09.08.674723",
     "description": "Pan-cancer genotype foundation model trained on mutations and copy-number alterations from >30K tumors for clinical representation learning.",
     "tags": [
-      "cancer-genome-foundation-models",
-      "foundation-models"
+      "foundation-models",
+      "genomics-rna-and-cancer-genome-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
-    "modalities": [],
+    "modalities": [
+      "Genomics",
+      "RNA"
+    ],
     "organism": [],
     "api": false,
     "foundation_profile": {
@@ -8429,10 +9408,12 @@
     "url": "https://github.com/FairuzShadmaniShishir/NbBayesLM",
     "description": "Bayesian neural network integrating protein language model embeddings and physicochemical features to predict nanobody thermostability with uncertainty estimates. [Paper](https://www.frontiersin.org/journals/bioinformatics/articles/10.3389/fbinf.2026.1832968/full)",
     "tags": [
-      "protein-property-prediction"
+      "protein-models",
+      "protein-representation-and-property-prediction"
     ],
     "tasks": [
-      "Protein Property Prediction"
+      "Protein Property Prediction",
+      "Representation Learning"
     ],
     "modalities": [
       "Protein"
@@ -8447,10 +9428,11 @@
     "url": "https://github.com/FangpingWan/NeoDTI",
     "description": "Library for drug-target interaction prediction.",
     "tags": [
-      "drug-discovery",
-      "drug-target-interaction"
+      "compound-protein-interaction-and-target-prediction",
+      "drug-discovery"
     ],
     "tasks": [
+      "Compound-Protein Interaction",
       "Drug Discovery",
       "Drug Target Interaction"
     ],
@@ -8469,8 +9451,7 @@
     "description": "Foundation model for single-cell and spatial omics using a transformer architecture with positional embeddings to encode spatial cell information.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
-      "spatial-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "foundation-model-pretraining",
@@ -8529,13 +9510,14 @@
     "description": "Foundation model for genomic sequences across multiple species.",
     "tags": [
       "foundation-models",
-      "genomics-foundation-models"
+      "genomics-rna-and-cancer-genome-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
     "modalities": [
-      "Genomics"
+      "Genomics",
+      "RNA"
     ],
     "organism": [],
     "api": false,
@@ -8565,8 +9547,8 @@
     "url": "https://nvidianews.nvidia.com/news/nvidia-introduces-nemotron-for-science-to-accelerate-discoveries-with-agents",
     "description": "Scientific-agent development stack based on Nemotron 3.5 Super VL, with post-training recipes and chemistry reasoning benchmark LitmusBench v0.2.",
     "tags": [
-      "foundation-models",
-      "multi-modal-foundation-models"
+      "biomedical-language-and-multimodal-models",
+      "foundation-models"
     ],
     "tasks": [],
     "modalities": [],
@@ -8599,12 +9581,10 @@
     "url": "https://github.com/HeliXonProtein/OmegaFold",
     "description": "High-resolution de novo protein structure prediction from sequence.",
     "tags": [
-      "foundation-models",
-      "protein-foundation-models",
+      "protein-models",
       "protein-structure-prediction-and-design"
     ],
     "tasks": [
-      "Foundation Model",
       "Protein Structure Prediction"
     ],
     "modalities": [
@@ -8621,12 +9601,15 @@
     "description": "Modality-agnostic molecular-expression foundation model with matched proteomics, bulk-transcriptomics, and single-cell-transcriptomics checkpoints.",
     "tags": [
       "foundation-models",
-      "other-omics-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
-    "modalities": [],
+    "modalities": [
+      "Multi-Omics"
+    ],
     "organism": [],
     "api": false,
     "foundation_profile": {
@@ -8657,12 +9640,10 @@
     "url": "https://github.com/aqlaboratory/openfold",
     "description": "Trainable, memory-efficient open-source reproduction of AlphaFold2 enabling custom protein structure prediction workflows.",
     "tags": [
-      "foundation-models",
-      "protein-foundation-models",
+      "protein-models",
       "protein-structure-prediction-and-design"
     ],
     "tasks": [
-      "Foundation Model",
       "Protein Structure Prediction"
     ],
     "modalities": [
@@ -8679,7 +9660,7 @@
     "description": "Reinforcement learning-based generative model for de novo hit-like anticancer molecule design from transcriptomic data.",
     "tags": [
       "drug-discovery",
-      "molecular-generation"
+      "molecular-generation-and-design"
     ],
     "tasks": [
       "Drug Discovery",
@@ -8746,11 +9727,10 @@
     "url": "https://github.com/queryang/PASO",
     "description": "Pathway-aware multi-omics drug response model combining pathway-difference features, multi-scale convolutions, Transformer encoding, and drug SMILES.",
     "tags": [
-      "drug-discovery",
-      "drug-response-prediction"
+      "drug-response-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
       "Drug Response Prediction"
     ],
     "modalities": [
@@ -8781,13 +9761,14 @@
     "description": "Integrated framework fusing histopathology and genomic features via CNN, GNN, and attention gating for cancer diagnosis and prognosis.",
     "tags": [
       "foundation-models",
-      "multi-modal-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
     "modalities": [
-      "Multi-Modal"
+      "Histopathology",
+      "Spatial Transcriptomics"
     ],
     "organism": [],
     "api": false
@@ -8799,15 +9780,14 @@
     "url": "https://github.com/welch-lab/PerturbNet",
     "description": "Conditional generative model for predicting distributions of single-cell states under unseen chemical and genetic perturbations.",
     "tags": [
-      "drug-discovery",
-      "drug-perturbation"
+      "general-and-combinatorial-perturbation-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
-      "Drug Perturbation"
+      "Perturbation Prediction"
     ],
     "modalities": [
-      "Small Molecule"
+      "Single Cell"
     ],
     "organism": [],
     "api": false,
@@ -8833,11 +9813,10 @@
     "url": "https://arxiv.org/abs/2608.21349",
     "description": "Treatment-conditioned representation learning framework that transfers drug-induced latent transitions learned from single-cell perturbation data to patient-level cancer treatment-response prediction.",
     "tags": [
-      "drug-discovery",
-      "drug-response-prediction"
+      "drug-response-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
       "Drug Response Prediction"
     ],
     "modalities": [
@@ -8868,8 +9847,7 @@
     "description": "ViT-based pathology foundation model pretrained with iBOT self-supervision on TCGA whole-slide images.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
-      "spatial-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "foundation-model-pretraining",
@@ -8902,8 +9880,7 @@
     "description": "Updated pathology foundation model for general-purpose histology feature extraction and transfer learning.",
     "tags": [
       "foundation-models",
-      "pathology-foundation-models",
-      "single-cell-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "classification",
@@ -8955,7 +9932,7 @@
     "description": "Vision-language foundation model for pathology trained with contrastive learning on pathology image–text pairs for image classification and text-to-image retrieval.",
     "tags": [
       "foundation-models",
-      "multi-modal-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "classification",
@@ -8987,13 +9964,14 @@
     "description": "Pan-cancer integrative histology-genomic analysis framework using multimodal deep learning for patient stratification.",
     "tags": [
       "foundation-models",
-      "multi-modal-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
     "modalities": [
-      "Multi-Modal"
+      "Histopathology",
+      "Spatial Transcriptomics"
     ],
     "organism": [],
     "api": false
@@ -9005,14 +9983,14 @@
     "url": "https://github.com/reem12345/Cell-Type-Specific-Graphs",
     "description": "Graph-based model using cell-type-specific co-expression networks as inductive priors for small-data chemical perturbation response prediction.",
     "tags": [
-      "drug-discovery",
-      "drug-perturbation"
+      "chemical-perturbation-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
-      "Drug Perturbation"
+      "Chemical Perturbation Prediction"
     ],
     "modalities": [
+      "Single Cell",
       "Small Molecule"
     ],
     "organism": [],
@@ -9039,14 +10017,14 @@
     "url": "https://github.com/Perturbation-Response-Prediction/PRnet",
     "description": "Deep generative model for predicting transcriptional responses to novel chemical perturbations for drug discovery.",
     "tags": [
-      "drug-discovery",
-      "drug-perturbation"
+      "chemical-perturbation-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
-      "Drug Perturbation"
+      "Chemical Perturbation Prediction"
     ],
     "modalities": [
+      "Single Cell",
       "Small Molecule"
     ],
     "organism": [],
@@ -9073,9 +10051,8 @@
     "url": "https://github.com/salesforce/progen",
     "description": "Protein language model trained on diverse protein families for sequence generation and fitness prediction.",
     "tags": [
-      "foundation-models",
-      "pre-trained-embedding",
-      "protein-foundation-models"
+      "protein-models",
+      "protein-representation-and-property-prediction"
     ],
     "tasks": [
       "protein-sequence-design",
@@ -9107,15 +10084,14 @@
     "url": "https://github.com/theislab/prophet",
     "description": "Transformer model for predicting cellular phenotypes under unseen chemical or genetic perturbations across heterogeneous assays and contexts.",
     "tags": [
-      "drug-discovery",
-      "drug-perturbation"
+      "general-and-combinatorial-perturbation-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
-      "Drug Perturbation"
+      "Perturbation Prediction"
     ],
     "modalities": [
-      "Small Molecule"
+      "Single Cell"
     ],
     "organism": [],
     "api": false,
@@ -9141,8 +10117,7 @@
     "url": "https://github.com/dauparas/ProteinMPNN",
     "description": "Deep learning model for protein sequence design given backbone structure.",
     "tags": [
-      "foundation-models",
-      "protein-foundation-models",
+      "protein-models",
       "protein-structure-prediction-and-design"
     ],
     "tasks": [
@@ -9175,8 +10150,7 @@
     "url": "https://github.com/bytedance/Protenix",
     "description": "Trainable biomolecular structure-prediction framework for proteins, nucleic acids, ligands, and complexes with open training and inference pipelines.",
     "tags": [
-      "foundation-models",
-      "protein-foundation-models",
+      "protein-models",
       "protein-structure-prediction-and-design"
     ],
     "tasks": [
@@ -9230,9 +10204,8 @@
     "url": "https://github.com/agemagician/ProtTrans",
     "description": "Suite of protein language models (ProtBERT, ProtT5, ProtXLNet) trained on billions of protein sequences from UniRef and BFD.",
     "tags": [
-      "foundation-models",
-      "pre-trained-embedding",
-      "protein-foundation-models"
+      "protein-models",
+      "protein-representation-and-property-prediction"
     ],
     "tasks": [
       "representation-learning"
@@ -9263,11 +10236,10 @@
     "url": "https://github.com/RECOVERcoalition/Recover",
     "description": "Machine learning framework for predicting synergistic drug combination responses across cell lines.",
     "tags": [
-      "drug-discovery",
-      "drug-response-prediction"
+      "drug-response-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
       "Drug Response Prediction"
     ],
     "modalities": [
@@ -9284,7 +10256,7 @@
     "description": "Reinforcement learning for de novo drug design.",
     "tags": [
       "drug-discovery",
-      "molecular-generation"
+      "molecular-generation-and-design"
     ],
     "tasks": [
       "Drug Discovery",
@@ -9304,7 +10276,7 @@
     "description": "Deep reinforcement learning framework for de novo drug design combining a generative and predictive model.",
     "tags": [
       "drug-discovery",
-      "molecular-generation"
+      "molecular-generation-and-design"
     ],
     "tasks": [
       "Drug Discovery",
@@ -9323,12 +10295,10 @@
     "url": "https://github.com/RosettaCommons/RFdiffusion",
     "description": "Generative model for protein backbone design using diffusion.",
     "tags": [
-      "foundation-models",
-      "protein-foundation-models",
+      "protein-models",
       "protein-structure-prediction-and-design"
     ],
     "tasks": [
-      "Foundation Model",
       "Protein Structure Prediction"
     ],
     "modalities": [
@@ -9345,7 +10315,7 @@
     "description": "RNA language-model family pretrained on tens of millions of RNA sequences for secondary-structure and functional prediction tasks.",
     "tags": [
       "foundation-models",
-      "rna-foundation-models"
+      "genomics-rna-and-cancer-genome-foundation-models"
     ],
     "tasks": [
       "foundation-model-pretraining",
@@ -9399,7 +10369,7 @@
     "description": "General-purpose RNA foundation model pretrained on large-scale RNA sequences for structural and functional representation learning.",
     "tags": [
       "foundation-models",
-      "rna-foundation-models"
+      "genomics-rna-and-cancer-genome-foundation-models"
     ],
     "tasks": [
       "foundation-model-pretraining",
@@ -9452,12 +10422,10 @@
     "url": "https://github.com/RosettaCommons/RoseTTAFold",
     "description": "Three-track neural network for protein structure prediction.",
     "tags": [
-      "foundation-models",
-      "protein-foundation-models",
+      "protein-models",
       "protein-structure-prediction-and-design"
     ],
     "tasks": [
-      "Foundation Model",
       "Protein Structure Prediction"
     ],
     "modalities": [
@@ -9473,13 +10441,12 @@
     "url": "https://github.com/westlake-reup/SaProt",
     "description": "Structure-aware protein language model using structure-aware tokens that encode both sequence and backbone geometry for improved function prediction.",
     "tags": [
-      "foundation-models",
-      "protein-foundation-models",
-      "protein-structure-prediction-and-design"
+      "protein-models",
+      "protein-representation-and-property-prediction"
     ],
     "tasks": [
-      "Foundation Model",
-      "Protein Structure Prediction"
+      "Protein Property Prediction",
+      "Representation Learning"
     ],
     "modalities": [
       "Protein"
@@ -9495,7 +10462,6 @@
     "description": "Transformer-based model integrating gene expression and protein sequences via a protein language model to learn unified multi-species cell embeddings.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
       "transcriptomics-foundation-models"
     ],
     "tasks": [
@@ -9532,16 +10498,15 @@
     "url": "https://github.com/theislab/scarches",
     "description": "Transfer learning framework for mapping new single-cell datasets onto pre-trained reference atlases across batches, conditions, and modalities.",
     "tags": [
-      "domain-alignment",
       "foundation-models",
-      "single-cell-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Domain Alignment",
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
     "modalities": [
-      "Single Cell"
+      "Multi-Omics"
     ],
     "organism": [],
     "api": false
@@ -9554,12 +10519,15 @@
     "description": "Single-cell RNA+ATAC foundation model pretrained on >2.7M cells for multimodal representation, matching, cross-omics translation, and few-shot annotation.",
     "tags": [
       "foundation-models",
-      "single-cell-epigenomics-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
-    "modalities": [],
+    "modalities": [
+      "Multi-Omics"
+    ],
     "organism": [],
     "api": false,
     "foundation_profile": {
@@ -9589,7 +10557,6 @@
     "description": "BERT-based foundation model pretrained on large-scale scRNA-seq data for cell type annotation.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
       "transcriptomics-foundation-models"
     ],
     "tasks": [
@@ -9645,18 +10612,61 @@
     "description": "Dual-aligned variational autoencoder for single-cell cross-modality translation between paired and unpaired multiomics data.",
     "tags": [
       "foundation-models",
-      "multi-omics-foundation-models",
-      "single-cell-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
     "modalities": [
-      "Multi-Omics",
-      "Single Cell"
+      "Multi-Omics"
     ],
     "organism": [],
     "api": false
+  },
+  {
+    "id": "scdisinfact",
+    "name": "scDisInFact",
+    "type": "model",
+    "url": "https://github.com/ZhangLabGT/scDisInFact",
+    "description": "Disentangled single-cell model for multi-batch integration and condition-specific expression prediction.",
+    "tags": [
+      "general-and-combinatorial-perturbation-prediction",
+      "perturbation-and-treatment-response"
+    ],
+    "tasks": [
+      "batch-correction",
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene"
+    ],
+    "github": "https://github.com/ZhangLabGT/scDisInFact",
+    "year": 2024,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/ZhangLabGT/scDisInFact"
+    ],
+    "method_profile": {
+      "task_family": "drug-perturbation",
+      "year": 2024,
+      "input": "multi-batch multi-condition expression",
+      "drug_representation": "condition-specific latent factors",
+      "context_representation": "shared biological latent factors",
+      "output": "condition-specific expression",
+      "unseen_drug": false,
+      "unseen_context": "limited",
+      "dose": false,
+      "time": false,
+      "patient_transfer": false,
+      "code": true
+    }
   },
   {
     "id": "scdnam_gpt",
@@ -9665,13 +10675,15 @@
     "url": "https://github.com/ChaoqiLiang/scDNAm-GPM",
     "description": "Foundation model for single-cell whole-genome bisulfite sequencing with whole-genome context modeling at single-CpG resolution.",
     "tags": [
-      "foundation-models",
-      "single-cell-epigenomics-foundation-models"
+      "epigenomics-and-chromatin-foundation-models",
+      "foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
-    "modalities": [],
+    "modalities": [
+      "Epigenomics"
+    ],
     "organism": [],
     "api": false,
     "foundation_profile": {
@@ -9700,7 +10712,6 @@
     "description": "Large-scale foundation model for single-cell gene expression, enabling multiple downstream tasks.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
       "transcriptomics-foundation-models"
     ],
     "tasks": [
@@ -9752,6 +10763,82 @@
     }
   },
   {
+    "id": "scgen",
+    "name": "scGen",
+    "type": "model",
+    "url": "https://github.com/theislab/scgen",
+    "description": "Variational autoencoder that transfers learned perturbation shifts across cellular contexts.",
+    "tags": [
+      "general-and-combinatorial-perturbation-prediction",
+      "perturbation-and-treatment-response"
+    ],
+    "tasks": [
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene"
+    ],
+    "methods": [
+      "variational-autoencoder"
+    ],
+    "github": "https://github.com/theislab/scgen",
+    "year": 2019,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/theislab/scgen"
+    ],
+    "method_profile": {
+      "task_family": "drug-perturbation",
+      "year": 2019,
+      "input": "single-cell expression",
+      "drug_representation": "learned perturbation shift",
+      "context_representation": "basal latent cell state",
+      "output": "transcriptomic response",
+      "unseen_drug": false,
+      "unseen_context": true,
+      "dose": false,
+      "time": false,
+      "patient_transfer": false,
+      "code": true
+    }
+  },
+  {
+    "id": "scgenept",
+    "name": "scGenePT",
+    "type": "model",
+    "url": "https://github.com/czi-ai/scGenePT",
+    "description": "scGPT-based model incorporating gene-level language embeddings for genetic perturbation response prediction.",
+    "tags": [
+      "genetic-perturbation-prediction",
+      "perturbation-and-treatment-response"
+    ],
+    "tasks": [
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene"
+    ],
+    "github": "https://github.com/czi-ai/scGenePT",
+    "year": 2024,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/czi-ai/scGenePT",
+      "https://virtualcellmodels.cziscience.com/model/scgenept"
+    ]
+  },
+  {
     "id": "scgpt",
     "name": "scGPT",
     "type": "model",
@@ -9759,7 +10846,6 @@
     "description": "Transformer-based foundation model pretrained on millions of single-cell profiles.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
       "transcriptomics-foundation-models"
     ],
     "tasks": [
@@ -9820,8 +10906,7 @@
     "description": "Extension of scGPT for spatial transcriptomics with continual pretraining and a mixture-of-experts decoder for spatial gene expression analysis.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
-      "spatial-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "foundation-model-pretraining",
@@ -9874,6 +10959,40 @@
     ]
   },
   {
+    "id": "sclambda",
+    "name": "scLAMBDA",
+    "type": "model",
+    "url": "https://github.com/gefeiwang/scLAMBDA",
+    "description": "Generative framework for single-cell transcriptional response prediction under single- and multi-gene perturbations.",
+    "tags": [
+      "genetic-perturbation-prediction",
+      "perturbation-and-treatment-response"
+    ],
+    "tasks": [
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene"
+    ],
+    "methods": [
+      "generative-model"
+    ],
+    "github": "https://github.com/gefeiwang/scLAMBDA",
+    "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/",
+    "year": 2024,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/gefeiwang/scLAMBDA",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/"
+    ]
+  },
+  {
     "id": "scmulan",
     "name": "scMulan",
     "type": "model",
@@ -9881,8 +11000,7 @@
     "description": "Single-cell multi-omic language model pretrained on ~10M cells spanning transcriptomics, epigenomics, and proteomics for cross-omics transfer tasks.",
     "tags": [
       "foundation-models",
-      "multi-omics-foundation-models",
-      "single-cell-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
       "foundation-model-pretraining",
@@ -9939,15 +11057,14 @@
     "description": "Bidirectional feedforward network for single-cell multimodal analysis with cross-modality prediction leveraging single-cell atlases.",
     "tags": [
       "foundation-models",
-      "multi-omics-foundation-models",
-      "single-cell-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
     "modalities": [
-      "Multi-Omics",
-      "Single Cell"
+      "Multi-Omics"
     ],
     "organism": [],
     "api": false
@@ -9959,7 +11076,8 @@
     "url": "https://github.com/cantinilab/scPRINT",
     "description": "Pretrained on 50M cells for scRNA-seq denoising & zero imputation.",
     "tags": [
-      "llm-for-biology"
+      "foundation-models",
+      "transcriptomics-foundation-models"
     ],
     "tasks": [
       "batch-correction",
@@ -10017,7 +11135,6 @@
     "description": "Next-generation single-cell foundation model pretrained on 350M+ cells across 22K+ datasets and 16 species for embeddings, denoising, annotation, gene-network inference, and cross-species transfer.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
       "transcriptomics-foundation-models"
     ],
     "tasks": [
@@ -10073,13 +11190,14 @@
     "description": "Sequence-to-function framework learning a genome-wide regulatory activity code from DNA sequences for variant effect prediction.",
     "tags": [
       "foundation-models",
-      "genomics-foundation-models"
+      "genomics-rna-and-cancer-genome-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
     "modalities": [
-      "Genomics"
+      "Genomics",
+      "RNA"
     ],
     "organism": [],
     "api": false
@@ -10092,15 +11210,14 @@
     "description": "Graph attention network for spatial multi-omics integration jointly embedding spatial transcriptomics with chromatin accessibility or proteomics.",
     "tags": [
       "foundation-models",
-      "multi-omics-foundation-models",
-      "single-cell-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
     "modalities": [
-      "Multi-Omics",
-      "Single Cell"
+      "Multi-Omics"
     ],
     "organism": [],
     "api": false
@@ -10113,7 +11230,6 @@
     "description": "Single-cell foundation model pretrained on ~150M cells from scBaseCount with tabular attention, enabling in-context learning and zero-shot perturbation generation without fine-tuning.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
       "transcriptomics-foundation-models"
     ],
     "tasks": [
@@ -10133,15 +11249,15 @@
     "url": "https://github.com/ArcInstitute/state",
     "description": "Transition model for predicting cellular perturbation responses across diverse contexts and sets of cells.",
     "tags": [
-      "drug-discovery",
-      "drug-perturbation"
+      "perturbation-and-treatment-response",
+      "perturbation-foundation-models"
     ],
     "tasks": [
-      "Drug Discovery",
-      "Drug Perturbation"
+      "Foundation Model",
+      "Perturbation Prediction"
     ],
     "modalities": [
-      "Small Molecule"
+      "Single Cell"
     ],
     "organism": [],
     "api": false,
@@ -10200,14 +11316,16 @@
     "url": "https://github.com/guanjq/targetdiff",
     "description": "3D equivariant diffusion model for structure-based drug design.",
     "tags": [
-      "drug-discovery",
-      "molecular-generation"
+      "docking-and-structure-based-design",
+      "drug-discovery"
     ],
     "tasks": [
+      "Docking",
       "Drug Discovery",
-      "Molecular Generation"
+      "Structure-Based Design"
     ],
     "modalities": [
+      "Protein",
       "Small Molecule"
     ],
     "organism": [],
@@ -10220,13 +11338,16 @@
     "url": "https://github.com/JW-Sidhom-Lab/tessera",
     "description": "Cancer-genome foundation model jointly pretrained on somatic SNVs and copy-number alterations from TCGA using masked reconstruction and cross-modal contrastive learning.",
     "tags": [
-      "cancer-genome-foundation-models",
-      "foundation-models"
+      "foundation-models",
+      "genomics-rna-and-cancer-genome-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
-    "modalities": [],
+    "modalities": [
+      "Genomics",
+      "RNA"
+    ],
     "organism": [],
     "api": false,
     "foundation_profile": {
@@ -10254,11 +11375,10 @@
     "url": "https://github.com/violet-sto/TGSA",
     "description": "Tumor gene set and attention-based model leveraging biological pathway knowledge for drug response prediction.",
     "tags": [
-      "drug-discovery",
-      "drug-response-prediction"
+      "drug-response-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
       "Drug Response Prediction"
     ],
     "modalities": [
@@ -10274,11 +11394,10 @@
     "url": "https://github.com/Sunginyoung/THERAPI",
     "description": "Cell-line-to-patient transfer framework that aligns tumor transcriptomes with cancer cell lines and integrates perturbation and gene-level representations for patient drug response prediction.",
     "tags": [
-      "drug-discovery",
-      "drug-response-prediction"
+      "drug-response-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
       "Drug Response Prediction"
     ],
     "modalities": [
@@ -10309,8 +11428,7 @@
     "description": "Multimodal whole-slide pathology foundation model that combines image and language supervision for slide-level representation and zero-shot analysis.",
     "tags": [
       "foundation-models",
-      "pathology-foundation-models",
-      "single-cell-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "classification",
@@ -10363,13 +11481,14 @@
     "description": "Tumor Origin Assessment via Deep-learning; weakly-supervised multi-task model predicting cancer primary origin from H&E whole-slide images.",
     "tags": [
       "foundation-models",
-      "multi-modal-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
     "modalities": [
-      "Multi-Modal"
+      "Histopathology",
+      "Spatial Transcriptomics"
     ],
     "organism": [],
     "api": false
@@ -10415,16 +11534,15 @@
     "url": "https://github.com/JackieHanlaopo/TOSICA",
     "description": "Transformer-based framework for one-stop interpretable cell-type annotation supporting cross-dataset and cross-species transfer.",
     "tags": [
-      "domain-alignment",
       "foundation-models",
-      "single-cell-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Domain Alignment",
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
     "modalities": [
-      "Single Cell"
+      "Multi-Omics"
     ],
     "organism": [],
     "api": false
@@ -10437,15 +11555,14 @@
     "description": "Probabilistic framework for joint analysis of paired scRNA-seq and protein (CITE-seq) data enabling multi-modal cell state representation across single-cell datasets.",
     "tags": [
       "foundation-models",
-      "multi-omics-foundation-models",
-      "single-cell-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
     "modalities": [
-      "Multi-Omics",
-      "Single Cell"
+      "Multi-Omics"
     ],
     "organism": [],
     "api": false
@@ -10457,12 +11574,13 @@
     "url": "https://github.com/lifanchen-simm/transformerCPI",
     "description": "CPI prediction using Transformer.",
     "tags": [
-      "compound-protein-interaction",
+      "compound-protein-interaction-and-target-prediction",
       "drug-discovery"
     ],
     "tasks": [
       "Compound-Protein Interaction",
-      "Drug Discovery"
+      "Drug Discovery",
+      "Drug Target Interaction"
     ],
     "modalities": [
       "Protein",
@@ -10478,11 +11596,10 @@
     "url": "https://github.com/myzhengSIMM/TranSiGen",
     "description": "Dual-VAE architecture for ligand-based virtual screening, drug response prediction, and drug repurposing using chemical-induced transcriptional profiles.",
     "tags": [
-      "drug-discovery",
-      "drug-repurposing"
+      "drug-repurposing",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
       "Drug Repurposing"
     ],
     "modalities": [
@@ -10531,8 +11648,8 @@
     "url": "https://deepmind.google/models/gemma/txgemma/",
     "description": "Open Gemma-based therapeutic-development model family (2B, 9B, and 27B) for property prediction and interactive scientific reasoning.",
     "tags": [
-      "foundation-models",
-      "multi-modal-foundation-models"
+      "biomedical-language-and-multimodal-models",
+      "foundation-models"
     ],
     "tasks": [],
     "modalities": [],
@@ -10567,15 +11684,14 @@
     "url": "https://github.com/valence-labs/TxPert",
     "description": "Knowledge-graph-informed latent-transfer model for transcriptomic perturbation prediction across unseen single perturbations, combinations, and cross-context settings.",
     "tags": [
-      "drug-discovery",
-      "drug-perturbation"
+      "general-and-combinatorial-perturbation-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
-      "Drug Perturbation"
+      "Perturbation Prediction"
     ],
     "modalities": [
-      "Small Molecule"
+      "Single Cell"
     ],
     "organism": [],
     "api": false,
@@ -10602,7 +11718,6 @@
     "description": "Universal Cell Embeddings: zero-shot single-cell embedding model trained on 36M cells across species, tissues, and assays without fine-tuning.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
       "transcriptomics-foundation-models"
     ],
     "tasks": [
@@ -10656,8 +11771,7 @@
     "description": "General-purpose self-supervised pathology foundation model trained on 100K+ whole-slide images for diverse computational pathology tasks.",
     "tags": [
       "foundation-models",
-      "single-cell-foundation-models",
-      "spatial-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "foundation-model-pretraining",
@@ -10689,7 +11803,6 @@
     "url": "https://github.com/deepmodeling/Uni-Mol",
     "description": "3D molecular pretraining framework for universal representation learning on molecules and protein pockets.",
     "tags": [
-      "compound-embedding",
       "compound-foundation-models",
       "foundation-models"
     ],
@@ -10744,7 +11857,6 @@
     "url": "https://github.com/deepmodeling/Uni-Mol/tree/main/unimol2",
     "description": "Scaled molecular pretraining model using atomic, graph, and 3D geometry features, with models up to 1.1B parameters pretrained on 800M conformations.",
     "tags": [
-      "compound-embedding",
       "compound-foundation-models",
       "foundation-models"
     ],
@@ -10796,8 +11908,7 @@
     "description": "Billion-parameter histopathology vision foundation model for tile-level feature extraction and downstream computational pathology tasks.",
     "tags": [
       "foundation-models",
-      "pathology-foundation-models",
-      "single-cell-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "classification",
@@ -10851,15 +11962,14 @@
     "description": "Interpretable multi-task deep neural network for single-cell multi-omics integration spanning transcriptomics, chromatin accessibility, and proteomics.",
     "tags": [
       "foundation-models",
-      "multi-omics-foundation-models",
-      "single-cell-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
     "modalities": [
-      "Multi-Omics",
-      "Single Cell"
+      "Multi-Omics"
     ],
     "organism": [],
     "api": false
@@ -10872,13 +11982,14 @@
     "description": "Million-slide digital pathology foundation model using a vision transformer and self-supervised distillation for tile-level pathology image representation.",
     "tags": [
       "foundation-models",
-      "multi-modal-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "Foundation Model"
     ],
     "modalities": [
-      "Multi-Modal"
+      "Histopathology",
+      "Spatial Transcriptomics"
     ],
     "organism": [],
     "api": false
@@ -10891,8 +12002,7 @@
     "description": "632M-parameter pathology vision transformer pretrained on 3.1M whole-slide images with mixed-magnification self-supervision.",
     "tags": [
       "foundation-models",
-      "pathology-foundation-models",
-      "single-cell-foundation-models"
+      "spatial-and-histopathology-foundation-models"
     ],
     "tasks": [
       "classification",
@@ -10979,12 +12089,15 @@
     "description": "Spatial-proteomics foundation model learning marker-aware representations across proteins, cells, niches, and tissues from multiplexed imaging.",
     "tags": [
       "foundation-models",
-      "other-omics-foundation-models"
+      "multi-omics-and-proteomics-representation-models"
     ],
     "tasks": [
-      "Foundation Model"
+      "Foundation Model",
+      "Representation Learning"
     ],
-    "modalities": [],
+    "modalities": [
+      "Multi-Omics"
+    ],
     "organism": [],
     "api": false,
     "foundation_profile": {
@@ -11012,14 +12125,14 @@
     "url": "https://github.com/GSanShui/XPert",
     "description": "Knowledge-informed dual-branch Transformer for drug-induced transcriptional perturbation prediction across dose, time, and cellular context.",
     "tags": [
-      "drug-discovery",
-      "drug-perturbation"
+      "chemical-perturbation-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
-      "Drug Perturbation"
+      "Chemical Perturbation Prediction"
     ],
     "modalities": [
+      "Single Cell",
       "Small Molecule"
     ],
     "organism": [],
@@ -11046,15 +12159,14 @@
     "url": "https://arxiv.org/abs/2612.04139",
     "description": "Retrieval-and-rescaling perturbation response model with no pretraining corpus (0.52M parameters), reporting state-of-the-art unseen-perturbation and cross-context transfer.",
     "tags": [
-      "drug-discovery",
-      "drug-perturbation"
+      "general-and-combinatorial-perturbation-prediction",
+      "perturbation-and-treatment-response"
     ],
     "tasks": [
-      "Drug Discovery",
-      "Drug Perturbation"
+      "Perturbation Prediction"
     ],
     "modalities": [
-      "Small Molecule"
+      "Single Cell"
     ],
     "organism": [],
     "api": false
@@ -11066,10 +12178,10 @@
     "url": "https://github.com/ElliotXie/autozyme",
     "description": "Autonomous agentic framework that speeds up bioinformatics software (e.g. Scanpy, Seurat) on CPUs while preserving the original results.",
     "tags": [
-      "preprocessing-tools"
+      "core-libraries-and-workflow-tools"
     ],
     "tasks": [
-      "Preprocessing"
+      "Toolkit"
     ],
     "modalities": [],
     "organism": [],
@@ -11082,10 +12194,10 @@
     "url": "https://biopython.org/",
     "description": "Collection of Python tools for biological computation including sequence analysis, structure parsing, and database access.",
     "tags": [
-      "preprocessing-tools"
+      "core-libraries-and-workflow-tools"
     ],
     "tasks": [
-      "Preprocessing"
+      "Toolkit"
     ],
     "modalities": [
       "dna-sequence",
@@ -11112,12 +12224,14 @@
     "url": "https://github.com/akdess/CaSpER",
     "description": "CNV identification and visualization by integrative analysis of single-cell or bulk RNA-seq data.",
     "tags": [
-      "preprocessing-tools"
+      "single-cell-analysis"
     ],
     "tasks": [
-      "Preprocessing"
+      "Single-Cell Analysis"
     ],
-    "modalities": [],
+    "modalities": [
+      "Single Cell"
+    ],
     "organism": [],
     "api": false
   },
@@ -11128,10 +12242,10 @@
     "url": "https://github.com/CSOgroup/cellcharter",
     "description": "Identification and characterization of spatial cell niches from spatial transcriptomics using VAEs and Gaussian mixture models.",
     "tags": [
-      "preprocessing-tools"
+      "spatial-omics-analysis"
     ],
     "tasks": [
-      "Preprocessing"
+      "Spatial Analysis"
     ],
     "modalities": [
       "spatial-transcriptomics"
@@ -11157,10 +12271,10 @@
     "url": "https://github.com/sqjin/CellChat",
     "description": "Inference and analysis of cell-cell communication ligand-receptor networks from single-cell transcriptomics data.",
     "tags": [
-      "preprocessing-tools"
+      "single-cell-analysis"
     ],
     "tasks": [
-      "Preprocessing"
+      "Single-Cell Analysis"
     ],
     "modalities": [
       "single-cell-rna-seq"
@@ -11184,7 +12298,7 @@
     "url": "https://github.com/Teichlab/celltypist",
     "description": "Automated cell type annotation for scRNA-seq.",
     "tags": [
-      "preprocessing-tools"
+      "single-cell-analysis"
     ],
     "tasks": [
       "cell-type-annotation"
@@ -11213,12 +12327,14 @@
     "url": "https://github.com/cafferychen777/ChatSpatial",
     "description": "MCP server for spatial transcriptomics analysis via natural language.",
     "tags": [
-      "preprocessing-tools"
+      "spatial-omics-analysis"
     ],
     "tasks": [
-      "Preprocessing"
+      "Spatial Analysis"
     ],
-    "modalities": [],
+    "modalities": [
+      "Spatial Transcriptomics"
+    ],
     "organism": [],
     "api": false
   },
@@ -11229,10 +12345,10 @@
     "url": "https://github.com/cdk/cdk",
     "description": "Cheminformatics software & machine learning tools.",
     "tags": [
-      "preprocessing-tools"
+      "core-libraries-and-workflow-tools"
     ],
     "tasks": [
-      "Preprocessing"
+      "Toolkit"
     ],
     "modalities": [],
     "organism": [],
@@ -11245,12 +12361,14 @@
     "url": "https://github.com/zcang/COMMOT",
     "description": "Optimal transport-based framework for screening cell-cell communication in spatial transcriptomics.",
     "tags": [
-      "preprocessing-tools"
+      "spatial-omics-analysis"
     ],
     "tasks": [
-      "Preprocessing"
+      "Spatial Analysis"
     ],
-    "modalities": [],
+    "modalities": [
+      "Spatial Transcriptomics"
+    ],
     "organism": [],
     "api": false
   },
@@ -11261,10 +12379,10 @@
     "url": "https://github.com/deepchem/deepchem",
     "description": "Deep learning library for drug discovery, quantum chemistry, and materials science.",
     "tags": [
-      "preprocessing-tools"
+      "core-libraries-and-workflow-tools"
     ],
     "tasks": [
-      "Preprocessing"
+      "Toolkit"
     ],
     "modalities": [
       "chemical-structure",
@@ -11291,12 +12409,14 @@
     "url": "https://github.com/JiangBioLab/DeepTalk",
     "description": "Graph attention network for deciphering cell-cell communication from spatial transcriptomics.",
     "tags": [
-      "preprocessing-tools"
+      "spatial-omics-analysis"
     ],
     "tasks": [
-      "Preprocessing"
+      "Spatial Analysis"
     ],
-    "modalities": [],
+    "modalities": [
+      "Spatial Transcriptomics"
+    ],
     "organism": [],
     "api": false
   },
@@ -11307,12 +12427,14 @@
     "url": "https://github.com/chris-mcginnis-ucsf/DoubletFinder",
     "description": "Machine learning approach for detecting multiplet (doublet) artifacts in single-cell RNA-seq data.",
     "tags": [
-      "preprocessing-tools"
+      "single-cell-analysis"
     ],
     "tasks": [
-      "Preprocessing"
+      "Single-Cell Analysis"
     ],
-    "modalities": [],
+    "modalities": [
+      "Single Cell"
+    ],
     "organism": [],
     "api": false
   },
@@ -11323,12 +12445,14 @@
     "url": "https://github.com/cafferychen777/flashdeconv",
     "description": "High-performance spatial transcriptomics deconvolution (~1M spots in ~3 min).",
     "tags": [
-      "preprocessing-tools"
+      "spatial-omics-analysis"
     ],
     "tasks": [
-      "Preprocessing"
+      "Spatial Analysis"
     ],
-    "modalities": [],
+    "modalities": [
+      "Spatial Transcriptomics"
+    ],
     "organism": [],
     "api": false
   },
@@ -11339,12 +12463,14 @@
     "url": "https://www.gromacs.org/",
     "description": "Molecular dynamics simulation package for biochemical molecules.",
     "tags": [
-      "preprocessing-tools"
+      "molecular-simulation"
     ],
     "tasks": [
-      "Preprocessing"
+      "Molecular Simulation"
     ],
-    "modalities": [],
+    "modalities": [
+      "Molecular Structure"
+    ],
     "organism": [],
     "api": false
   },
@@ -11355,12 +12481,14 @@
     "url": "https://github.com/immunogenomics/harmony",
     "description": "Fast and scalable integration of single-cell data across datasets, conditions, technologies, and species.",
     "tags": [
-      "preprocessing-tools"
+      "single-cell-analysis"
     ],
     "tasks": [
-      "Preprocessing"
+      "Single-Cell Analysis"
     ],
-    "modalities": [],
+    "modalities": [
+      "Single Cell"
+    ],
     "organism": [],
     "api": false
   },
@@ -11371,10 +12499,10 @@
     "url": "https://pachterlab.github.io/kallisto/",
     "description": "Near-optimal RNA-seq quantification using pseudoalignment for fast transcript abundance estimation.",
     "tags": [
-      "preprocessing-tools"
+      "quantification-and-alignment"
     ],
     "tasks": [
-      "Preprocessing"
+      "Quantification"
     ],
     "modalities": [],
     "organism": [],
@@ -11387,12 +12515,14 @@
     "url": "https://github.com/Durenlab/LINGER",
     "description": "Neural network for gene regulatory network inference from single-cell multiome (RNA+ATAC-seq) data with bulk data pretraining.",
     "tags": [
-      "preprocessing-tools"
+      "single-cell-analysis"
     ],
     "tasks": [
-      "Preprocessing"
+      "Single-Cell Analysis"
     ],
-    "modalities": [],
+    "modalities": [
+      "Single Cell"
+    ],
     "organism": [],
     "api": false
   },
@@ -11403,12 +12533,14 @@
     "url": "https://www.mdanalysis.org/",
     "description": "Python library for analyzing and altering molecular dynamics simulation trajectories.",
     "tags": [
-      "preprocessing-tools"
+      "molecular-simulation"
     ],
     "tasks": [
-      "Preprocessing"
+      "Molecular Simulation"
     ],
-    "modalities": [],
+    "modalities": [
+      "Molecular Structure"
+    ],
     "organism": [],
     "api": false
   },
@@ -11419,12 +12551,14 @@
     "url": "https://github.com/txWang/MOGONET",
     "description": "Multi-omics graph convolutional network framework for patient classification and biomarker identification.",
     "tags": [
-      "preprocessing-tools"
+      "multi-omics-analysis"
     ],
     "tasks": [
-      "Preprocessing"
+      "Multi-Omics Analysis"
     ],
-    "modalities": [],
+    "modalities": [
+      "Multi-Omics"
+    ],
     "organism": [],
     "api": false
   },
@@ -11435,12 +12569,14 @@
     "url": "https://cole-trapnell-lab.github.io/monocle3/",
     "description": "Single-cell trajectory analysis tool for learning developmental trajectories and ordering cells in pseudotime.",
     "tags": [
-      "preprocessing-tools"
+      "single-cell-analysis"
     ],
     "tasks": [
-      "Preprocessing"
+      "Single-Cell Analysis"
     ],
-    "modalities": [],
+    "modalities": [
+      "Single Cell"
+    ],
     "organism": [],
     "api": false
   },
@@ -11451,12 +12587,14 @@
     "url": "https://github.com/theislab/ncem",
     "description": "GNN-based model for learning intercellular communication from spatial graphs of cells.",
     "tags": [
-      "preprocessing-tools"
+      "spatial-omics-analysis"
     ],
     "tasks": [
-      "Preprocessing"
+      "Spatial Analysis"
     ],
-    "modalities": [],
+    "modalities": [
+      "Spatial Transcriptomics"
+    ],
     "organism": [],
     "api": false
   },
@@ -11467,12 +12605,14 @@
     "url": "https://github.com/kharchenkolab/numbat",
     "description": "Haplotype-aware copy number variation inference from single-cell RNA-seq using hidden Markov models.",
     "tags": [
-      "preprocessing-tools"
+      "single-cell-analysis"
     ],
     "tasks": [
-      "Preprocessing"
+      "Single-Cell Analysis"
     ],
-    "modalities": [],
+    "modalities": [
+      "Single Cell"
+    ],
     "organism": [],
     "api": false
   },
@@ -11483,12 +12623,14 @@
     "url": "https://openmm.org/",
     "description": "High-performance toolkit for molecular simulation and GPU-accelerated MD.",
     "tags": [
-      "preprocessing-tools"
+      "molecular-simulation"
     ],
     "tasks": [
-      "Preprocessing"
+      "Molecular Simulation"
     ],
-    "modalities": [],
+    "modalities": [
+      "Molecular Structure"
+    ],
     "organism": [],
     "api": false
   },
@@ -11499,10 +12641,10 @@
     "url": "https://paretomol.com",
     "description": "Browser-based tool for multi-objective molecular property analysis and Pareto ranking, with optional ADMET predictions.",
     "tags": [
-      "preprocessing-tools"
+      "core-libraries-and-workflow-tools"
     ],
     "tasks": [
-      "Preprocessing"
+      "Toolkit"
     ],
     "modalities": [
       "chemical-structure"
@@ -11523,16 +12665,44 @@
     ]
   },
   {
+    "id": "pertpy",
+    "name": "pertpy",
+    "type": "toolkit",
+    "url": "https://github.com/scverse/pertpy",
+    "description": "Python toolkit for single-cell perturbation data integration, annotation, and analysis of perturbation effects.",
+    "tags": [
+      "perturbation-analysis-and-benchmarking"
+    ],
+    "tasks": [],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene"
+    ],
+    "github": "https://github.com/scverse/pertpy",
+    "paper": "https://doi.org/10.1038/s41592-025-02909-7",
+    "year": 2025,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/scverse/pertpy",
+      "https://www.nature.com/articles/s41592-025-02909-7"
+    ]
+  },
+  {
     "id": "rdkit",
     "name": "RDKit",
     "type": "toolkit",
     "url": "https://github.com/rdkit/rdkit",
     "description": "Cheminformatics software & machine learning toolkit.",
     "tags": [
-      "preprocessing-tools"
+      "core-libraries-and-workflow-tools"
     ],
     "tasks": [
-      "Preprocessing"
+      "Toolkit"
     ],
     "modalities": [
       "chemical-structure"
@@ -11557,10 +12727,10 @@
     "url": "https://scanpy.readthedocs.io/en/stable/",
     "description": "Python library for scRNA-seq analysis.",
     "tags": [
-      "preprocessing-tools"
+      "core-libraries-and-workflow-tools"
     ],
     "tasks": [
-      "Preprocessing"
+      "Toolkit"
     ],
     "modalities": [
       "single-cell-rna-seq"
@@ -11580,18 +12750,50 @@
     ]
   },
   {
+    "id": "scarchon",
+    "name": "scArchon",
+    "type": "toolkit",
+    "url": "https://github.com/hdsu-bioquant/scArchon",
+    "description": "Reproducible benchmarking toolkit for training and evaluating single-cell perturbation prediction models across biological contexts.",
+    "tags": [
+      "perturbation-analysis-and-benchmarking"
+    ],
+    "tasks": [
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene"
+    ],
+    "github": "https://github.com/hdsu-bioquant/scArchon",
+    "paper": "https://doi.org/10.1186/s13059-026-04104-z",
+    "year": 2026,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/hdsu-bioquant/scArchon",
+      "https://link.springer.com/article/10.1186/s13059-026-04104-z"
+    ]
+  },
+  {
     "id": "scenic",
     "name": "SCENIC",
     "type": "toolkit",
     "url": "https://github.com/aertslab/SCENIC",
     "description": "Single-cell regulatory network inference and clustering linking transcription factors to co-expressed gene modules.",
     "tags": [
-      "preprocessing-tools"
+      "single-cell-analysis"
     ],
     "tasks": [
-      "Preprocessing"
+      "Single-Cell Analysis"
     ],
-    "modalities": [],
+    "modalities": [
+      "Single Cell"
+    ],
     "organism": [],
     "api": false
   },
@@ -11602,12 +12804,14 @@
     "url": "https://github.com/jlakkis/sciPENN",
     "description": "RNN-based method for simultaneous protein expression prediction, uncertainty estimation, and cell-type label transfer from CITE-seq and scRNA-seq data.",
     "tags": [
-      "preprocessing-tools"
+      "single-cell-analysis"
     ],
     "tasks": [
-      "Preprocessing"
+      "Single-Cell Analysis"
     ],
-    "modalities": [],
+    "modalities": [
+      "Single Cell"
+    ],
     "organism": [],
     "api": false
   },
@@ -11618,12 +12822,14 @@
     "url": "https://github.com/theislab/scvelo",
     "description": "RNA velocity estimation for single-cell transcriptomics, inferring the direction and speed of cell differentiation.",
     "tags": [
-      "preprocessing-tools"
+      "single-cell-analysis"
     ],
     "tasks": [
-      "Preprocessing"
+      "Single-Cell Analysis"
     ],
-    "modalities": [],
+    "modalities": [
+      "Single Cell"
+    ],
     "organism": [],
     "api": false
   },
@@ -11634,10 +12840,10 @@
     "url": "https://scvi-tools.org/",
     "description": "Probabilistic models for single-cell omics data analysis.",
     "tags": [
-      "preprocessing-tools"
+      "core-libraries-and-workflow-tools"
     ],
     "tasks": [
-      "Preprocessing"
+      "Toolkit"
     ],
     "modalities": [
       "single-cell-rna-seq",
@@ -11664,10 +12870,10 @@
     "url": "https://seqbench.com/",
     "description": "Web-based molecular biology sequence workbench for primer design, cloning simulation (Gibson, Golden Gate, restriction digest), CRISPR guide RNA design, and sequence analysis, with a public REST API, OpenAPI 3.1 spec, and MCP server.",
     "tags": [
-      "preprocessing-tools"
+      "core-libraries-and-workflow-tools"
     ],
     "tasks": [
-      "Preprocessing"
+      "Toolkit"
     ],
     "modalities": [],
     "organism": [],
@@ -11680,10 +12886,10 @@
     "url": "https://satijalab.org/seurat/",
     "description": "R library for scRNA-seq analysis.",
     "tags": [
-      "preprocessing-tools"
+      "core-libraries-and-workflow-tools"
     ],
     "tasks": [
-      "Preprocessing"
+      "Toolkit"
     ],
     "modalities": [
       "single-cell-rna-seq"
@@ -11709,7 +12915,7 @@
     "url": "https://spatialdata.scverse.org/",
     "description": "Interoperable data structures and tooling for spatial omics, microscopy images, coordinates, segmentation shapes, and annotations.",
     "tags": [
-      "preprocessing-tools"
+      "core-libraries-and-workflow-tools"
     ],
     "tasks": [
       "dimensionality-reduction"
@@ -11733,10 +12939,10 @@
     "url": "https://squidpy.readthedocs.io/",
     "description": "Python library for spatial single-cell analysis.",
     "tags": [
-      "preprocessing-tools"
+      "core-libraries-and-workflow-tools"
     ],
     "tasks": [
-      "Preprocessing"
+      "Toolkit"
     ],
     "modalities": [
       "spatial-transcriptomics"
@@ -11762,12 +12968,14 @@
     "url": "https://github.com/RucDongLab/STAGATE",
     "description": "Adaptive graph attention auto-encoder for spatial domain identification in spatial transcriptomics.",
     "tags": [
-      "preprocessing-tools"
+      "spatial-omics-analysis"
     ],
     "tasks": [
-      "Preprocessing"
+      "Spatial Analysis"
     ],
-    "modalities": [],
+    "modalities": [
+      "Spatial Transcriptomics"
+    ],
     "organism": [],
     "api": false
   },
@@ -11778,10 +12986,10 @@
     "url": "https://github.com/alexdobin/STAR",
     "description": "Ultrafast universal RNA-seq aligner with support for spliced alignment and single-cell quantification via STARsolo.",
     "tags": [
-      "preprocessing-tools"
+      "quantification-and-alignment"
     ],
     "tasks": [
-      "Preprocessing"
+      "Quantification"
     ],
     "modalities": [],
     "organism": [],
@@ -11794,12 +13002,14 @@
     "url": "https://github.com/yutongo/TIGON",
     "description": "Neural optimal transport method for reconstructing growth and dynamic trajectories from single-cell transcriptomics.",
     "tags": [
-      "preprocessing-tools"
+      "single-cell-analysis"
     ],
     "tasks": [
-      "Preprocessing"
+      "Single-Cell Analysis"
     ],
-    "modalities": [],
+    "modalities": [
+      "Single Cell"
+    ],
     "organism": [],
     "api": false
   }

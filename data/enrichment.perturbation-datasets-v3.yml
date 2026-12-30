@@ -1,0 +1,473 @@
+# Additional perturbation, developmental, and atlas dataset metadata from the December 2026 curation update.
+resources:
+  hagai_et_al_2018_cross_species_innate_immune_stimulation:
+    entities: [cell, gene, organism]
+    modalities: [single-cell-rna-seq]
+    tasks: [perturbation-prediction, representation-learning]
+    paper: https://doi.org/10.1038/s41586-018-0657-2
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6754
+      - https://doi.org/10.1038/s41586-018-0657-2
+    dataset_profile:
+      year: 2018
+      view_scope: full-study
+      species: [mouse, rat, rabbit, pig, human, macaque]
+      sample_type: primary-immune-and-fibroblast
+      biological_context: innate-immune-stimulation
+      perturbation_type: [immune-stimulus]
+      readout: single-cell-rna
+      n_perturbations: "LPS, poly(I:C), interferon-beta, and controls across study components"
+      n_contexts: "multiple species and primary cell types"
+      gene_panel: transcriptome-wide
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: false
+      dose: false
+      time: true
+      smiles: false
+      clinical_outcome: false
+      access: open
+
+  kang_et_al_2018_ifn_pbmc_stimulation:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [perturbation-prediction, representation-learning]
+    paper: https://doi.org/10.1038/nbt.4042
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96583
+      - https://doi.org/10.1038/nbt.4042
+    dataset_profile:
+      year: 2018
+      view_scope: full-study
+      species: [human]
+      sample_type: primary-pbmc
+      biological_context: interferon-stimulation
+      perturbation_type: [cytokine]
+      readout: single-cell-rna
+      n_perturbations: 1
+      n_contexts: "8 donors; resting and 6-hour IFN-beta-stimulated PBMCs"
+      gene_panel: transcriptome-wide
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: false
+      dose: false
+      time: true
+      smiles: false
+      clinical_outcome: false
+      n_samples: "16 donor-condition samples"
+      access: open
+
+  periscope:
+    entities: [cell, gene, phenotype]
+    modalities: [cell-painting, imaging]
+    tasks: [perturbation-prediction, representation-learning]
+    paper: https://doi.org/10.1038/s41592-024-02537-7
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://broadinstitute.github.io/cellpainting-gallery/complete_datasets.html
+      - https://doi.org/10.1038/s41592-024-02537-7
+    dataset_profile:
+      year: 2025
+      view_scope: full-resource
+      species: [human]
+      sample_type: cell-line
+      biological_context: genome-wide-morphology-screen
+      perturbation_type: [genetic]
+      genetic_modes: [crispr-knockout]
+      readout: cell-painting-images
+      n_profiles: ">30 million cells"
+      n_perturbations: ">20,000 single-gene knockouts"
+      n_contexts: "A549 and HeLa cells in two growth media"
+      gene_panel: not-applicable
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: false
+      dose: false
+      time: false
+      smiles: false
+      clinical_outcome: false
+      n_cells: ">30 million"
+      access: open
+
+  perturbase:
+    entities: [cell, compound, gene]
+    modalities: [single-cell-rna-seq, multi-omics]
+    tasks: [perturbation-prediction, representation-learning]
+    paper: https://doi.org/10.1093/nar/gkae858
+    last_checked: 2026-12-30
+    metadata_sources:
+      - http://www.perturbase.cn/
+      - https://doi.org/10.1093/nar/gkae858
+    dataset_profile:
+      year: 2025
+      view_scope: database-collection
+      species: [human, mouse]
+      sample_type: mixed
+      biological_context: perturbation-database
+      perturbation_type: [genetic, chemical]
+      readout: single-cell-multi-omics
+      n_profiles: "~5 million cells"
+      n_perturbations: "24,254 genetic and 230 chemical perturbations"
+      n_contexts: "122 datasets from 46 studies"
+      gene_panel: varies-by-dataset
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: partial
+      dose: true
+      time: true
+      smiles: partial
+      clinical_outcome: false
+      n_cells: "~5 million"
+      access: open
+
+  sci_plex_4_hdaci_phenocopy_rescue:
+    entities: [cell, compound, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [drug-response-prediction, perturbation-prediction]
+    paper: https://doi.org/10.1126/science.aax6234
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM4150379
+      - https://github.com/cole-trapnell-lab/sci-plex
+    dataset_profile:
+      year: 2020
+      view_scope: study-component
+      species: [human]
+      sample_type: cell-line
+      biological_context: combinatorial-chemical-perturbation
+      perturbation_type: [chemical-combination]
+      readout: single-cell-rna
+      n_perturbations: "HDAC inhibitor single agents and combinations"
+      n_contexts: "cancer cell-line chemical screen"
+      gene_panel: transcriptome-wide
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: true
+      dose: true
+      time: true
+      smiles: partial
+      clinical_outcome: false
+      access: open
+
+  weinreb_et_al_2020_larry_cytokine_perturbation:
+    entities: [cell, gene, organism]
+    modalities: [single-cell-rna-seq]
+    tasks: [perturbation-prediction, trajectory-inference]
+    paper: https://doi.org/10.1126/science.aaw3381
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140802
+      - https://doi.org/10.1126/science.aaw3381
+    dataset_profile:
+      year: 2020
+      view_scope: full-study
+      species: [mouse]
+      sample_type: hematopoietic-progenitor
+      biological_context: differentiation
+      perturbation_type: [cytokine]
+      readout: single-cell-rna+lineage-barcode
+      n_profiles: 130887
+      n_perturbations: "cytokine-condition perturbations"
+      n_contexts: "in vitro and in vivo hematopoietic differentiation"
+      gene_panel: transcriptome-wide
+      paired: true
+      pre_post: false
+      longitudinal: true
+      drug_identity: false
+      dose: false
+      time: true
+      smiles: false
+      clinical_outcome: false
+      n_cells: 130887
+      access: open
+
+  papalexi_et_al_2021_eccite_seq:
+    entities: [cell, gene, protein]
+    modalities: [single-cell-rna-seq, proteomics]
+    tasks: [perturbation-prediction, representation-learning]
+    paper: https://doi.org/10.1038/s41588-021-00778-2
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153056
+      - https://doi.org/10.1038/s41588-021-00778-2
+    dataset_profile:
+      year: 2021
+      view_scope: full-study
+      species: [human]
+      sample_type: cell-line
+      biological_context: immune-checkpoint-regulation
+      perturbation_type: [genetic, immune-stimulus]
+      genetic_modes: [crispr-knockout]
+      readout: single-cell-rna+surface-protein+guide
+      n_profiles: 20729
+      n_perturbations: "111-guide library targeting immune-checkpoint regulators"
+      n_contexts: "stimulated THP-1 cells"
+      gene_panel: transcriptome-wide
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: false
+      dose: false
+      time: false
+      smiles: false
+      clinical_outcome: false
+      n_cells: 20729
+      access: open
+
+  tian_et_al_2021_crispri_a_ipsc_derived_neurons:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [perturbation-prediction, representation-learning]
+    paper: https://doi.org/10.1038/s41593-021-00862-0
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152988
+      - https://doi.org/10.1038/s41593-021-00862-0
+    dataset_profile:
+      year: 2021
+      view_scope: full-study
+      species: [human]
+      sample_type: ipsc-derived-neuron
+      biological_context: neurodegeneration-and-oxidative-stress
+      perturbation_type: [genetic]
+      genetic_modes: [crispri, crispra]
+      readout: pooled-screen+crop-seq
+      n_perturbations: "genome-wide screens; 184 CRISPRi and 100 CRISPRa CROP-seq targets"
+      n_contexts: "human iPSC-derived glutamatergic neurons"
+      gene_panel: transcriptome-wide
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: false
+      dose: false
+      time: true
+      smiles: false
+      clinical_outcome: false
+      access: open
+
+  joung_et_al_2023_transcription_factor_atlas:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq, epigenomics]
+    tasks: [perturbation-prediction, gene-regulatory-network-inference]
+    paper: https://doi.org/10.1016/j.cell.2022.11.026
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217460
+      - https://doi.org/10.1016/j.cell.2022.11.026
+    dataset_profile:
+      year: 2023
+      view_scope: full-study
+      species: [human]
+      sample_type: embryonic-stem-cell
+      biological_context: directed-differentiation
+      perturbation_type: [genetic]
+      genetic_modes: [orf-overexpression]
+      readout: single-cell-rna
+      n_profiles: "671,453 cells in the published atlas subset"
+      n_perturbations: ">3,500 transcription-factor isoforms"
+      n_contexts: "human embryonic stem cells"
+      gene_panel: transcriptome-wide
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: false
+      dose: false
+      time: true
+      smiles: false
+      clinical_outcome: false
+      n_cells: 671453
+      access: open
+
+  kolf2_1j_perturbation_cell_atlas:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [foundation-model-pretraining, perturbation-prediction]
+    paper: https://doi.org/10.1038/s41587-026-03199-w
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://y-doctor.github.io/KOLF2.1J_Perturbation_Cell_Atlas/
+      - https://doi.org/10.1038/s41587-026-03199-w
+    dataset_profile:
+      year: 2026
+      view_scope: full-resource
+      species: [human]
+      sample_type: ipsc
+      biological_context: pluripotency
+      perturbation_type: [genetic]
+      genetic_modes: [crispri]
+      readout: single-cell-rna
+      n_profiles: ">2.5 million cells"
+      n_perturbations: 11692
+      n_contexts: "KOLF2.1J human iPSCs"
+      gene_panel: transcriptome-wide
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: false
+      dose: false
+      time: false
+      smiles: false
+      clinical_outcome: false
+      n_cells: ">2.5 million"
+      access: open
+
+  zscape:
+    entities: [cell, gene, organism, tissue]
+    modalities: [single-cell-rna-seq]
+    tasks: [perturbation-prediction, trajectory-inference]
+    paper: https://doi.org/10.1038/s41586-023-06720-2
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://cole-trapnell-lab.github.io/zscape/
+      - https://doi.org/10.1038/s41586-023-06720-2
+    dataset_profile:
+      year: 2023
+      view_scope: full-resource
+      species: [zebrafish]
+      sample_type: whole-embryo
+      biological_context: embryonic-development
+      perturbation_type: [genetic, temperature]
+      readout: single-cell-rna
+      n_profiles: "~3.2 million cells"
+      n_perturbations: "23 genetic perturbations plus temperature conditions"
+      n_contexts: "19 developmental timepoints; individually barcoded embryos"
+      gene_panel: transcriptome-wide
+      paired: true
+      pre_post: false
+      longitudinal: true
+      drug_identity: false
+      dose: false
+      time: true
+      smiles: false
+      clinical_outcome: false
+      n_samples: "1,812 individually resolved embryos in the reference and genetic-perturbation collections"
+      n_cells: "~3.2 million"
+      access: open
+
+  arc_virtual_cell_atlas:
+    entities: [cell, compound, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [foundation-model-pretraining, perturbation-prediction]
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://arcinstitute.org/tools/virtualcellatlas
+    dataset_profile:
+      year: 2026
+      view_scope: umbrella-collection
+      species: [human]
+      sample_type: mixed
+      biological_context: virtual-cell-modeling
+      perturbation_type: [chemical, genetic]
+      readout: single-cell-rna
+      n_profiles: ">600 million observational and perturbational cells"
+      n_contexts: "component resources including scBaseCount, Tahoe-100M, and Virtual Cell Challenge"
+      gene_panel: varies-by-component
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: partial
+      dose: true
+      time: true
+      smiles: partial
+      clinical_outcome: false
+      n_cells: ">600 million"
+      access: open
+
+  cz_cellxgene_census:
+    entities: [cell, gene, organism, tissue]
+    modalities: [single-cell-rna-seq]
+    tasks: [foundation-model-pretraining, representation-learning]
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://chanzuckerberg.github.io/cellxgene-census/cellxgene_census_docsite_data_release_info.html
+    dataset_profile:
+      year: 2025
+      view_scope: versioned-corpus
+      species: [human, mouse, rhesus-macaque, marmoset, chimpanzee]
+      sample_type: mixed
+      biological_context: single-cell-atlas-corpus
+      perturbation_type: [observational]
+      readout: single-cell-rna
+      n_profiles: "217,768,036 total cells; 125,463,259 unique cells in 2025-11-08 LTS"
+      n_contexts: "1,845 datasets"
+      gene_panel: transcriptome-wide
+      paired: false
+      pre_post: false
+      longitudinal: false
+      drug_identity: false
+      dose: false
+      time: false
+      smiles: false
+      clinical_outcome: false
+      n_cells: 125463259
+      access: open
+
+  zebrahub:
+    entities: [cell, gene, organism, tissue]
+    modalities: [single-cell-rna-seq, imaging]
+    tasks: [representation-learning, trajectory-inference]
+    paper: https://doi.org/10.1016/j.cell.2024.09.047
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://zebrahub.sf.czbiohub.org/transcriptomics
+      - https://doi.org/10.1016/j.cell.2024.09.047
+    dataset_profile:
+      year: 2024
+      view_scope: full-resource
+      species: [zebrafish]
+      sample_type: whole-embryo-and-larva
+      biological_context: embryonic-development
+      perturbation_type: [observational]
+      readout: single-cell-rna+light-sheet-imaging
+      n_profiles: 120444
+      n_contexts: "10 developmental stages; 40 individual embryos"
+      gene_panel: transcriptome-wide
+      paired: false
+      pre_post: false
+      longitudinal: true
+      drug_identity: false
+      dose: false
+      time: true
+      smiles: false
+      clinical_outcome: false
+      n_samples: "40 embryos, four per stage"
+      n_cells: 120444
+      access: open
+
+  zebrahub_multiome:
+    entities: [cell, gene, organism, regulatory-element, tissue]
+    modalities: [single-cell-rna-seq, epigenomics, multi-omics]
+    tasks: [gene-regulatory-network-inference, representation-learning, trajectory-inference]
+    paper: https://doi.org/10.1101/2024.10.18.618987
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://zebrahub.sf.czbiohub.org/epigenomics
+      - https://doi.org/10.1101/2024.10.18.618987
+    dataset_profile:
+      year: 2024
+      view_scope: full-resource
+      species: [zebrafish]
+      sample_type: whole-embryo
+      biological_context: embryonic-development
+      perturbation_type: [observational, in-silico]
+      readout: single-cell-rna+chromatin-accessibility
+      n_profiles: 94562
+      n_contexts: "six stages from 10 to 24 hours post-fertilization"
+      gene_panel: transcriptome-wide
+      paired: true
+      pre_post: false
+      longitudinal: true
+      drug_identity: false
+      dose: false
+      time: true
+      smiles: false
+      clinical_outcome: false
+      n_cells: 94562
+      access: open
