@@ -1,0 +1,360 @@
+# Perturbation and spatial dataset metadata added in the December 2026 curation update.
+resources:
+  dong_et_al_2023_pbmc_cytokine_stimulation:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [perturbation-prediction]
+    paper: https://doi.org/10.1038/s41592-023-02040-5
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://datadryad.org/dataset/doi:10.5061/dryad.4xgxd25g1
+      - https://doi.org/10.1038/s41592-023-02040-5
+    dataset_profile:
+      year: 2023
+      view_scope: full-study
+      species: [human]
+      sample_type: primary-pbmc
+      biological_context: cytokine-stimulation
+      perturbation_type: [cytokine]
+      readout: single-cell-rna
+      n_perturbations: "single and combinatorial interferon, TNF, and IL-6 stimulations"
+      n_contexts: "multiple donors; acute 2-day and chronic 7-day exposure"
+      gene_panel: transcriptome-wide
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: true
+      dose: false
+      time: true
+      smiles: false
+      clinical_outcome: false
+      n_samples: "human PBMCs from multiple healthy donors"
+      access: open
+
+  emeraldbay:
+    entities: [cell, compound, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [drug-response-prediction, perturbation-prediction]
+    paper: https://doi.org/10.64898/2026.06.09.731197
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://huggingface.co/datasets/tahoebio/EmeraldBay
+      - https://doi.org/10.64898/2026.06.09.731197
+    dataset_profile:
+      year: 2026
+      view_scope: full-resource
+      species: [human]
+      sample_type: cell-line
+      biological_context: cancer
+      perturbation_type: [chemical]
+      readout: single-cell-rna+growth-rate
+      n_profiles: 1831648
+      n_compounds: "27 single agents; 91 treatments including combinations"
+      n_contexts: 52
+      gene_panel: transcriptome-wide
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: true
+      dose: true
+      time: true
+      smiles: partial
+      clinical_outcome: false
+      n_samples: "52 cancer cell lines; 93 conditions including controls in summary statistics"
+      n_cells: 1831648
+      access: open
+
+  parse_10m_pbmc_cytokine_screen:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [perturbation-prediction]
+    paper: https://doi.org/10.64898/2025.12.12.693897
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://www.parsebiosciences.com/datasets/10-million-human-pbmcs-in-a-single-experiment/
+      - https://doi.org/10.64898/2025.12.12.693897
+    dataset_profile:
+      year: 2025
+      view_scope: full-resource
+      species: [human]
+      sample_type: primary-pbmc
+      biological_context: cytokine-stimulation
+      perturbation_type: [cytokine]
+      readout: single-cell-rna
+      n_profiles: 9697974
+      n_perturbations: 90
+      n_contexts: "12 donors; 18 immune cell types"
+      gene_panel: transcriptome-wide
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: true
+      dose: false
+      time: true
+      smiles: false
+      clinical_outcome: false
+      n_samples: "1,092 donor-treatment conditions including PBS controls"
+      n_cells: 9697974
+      access: open-noncommercial
+
+  tisch2:
+    entities: [cell, gene, tissue]
+    modalities: [single-cell-rna-seq]
+    tasks: [perturbation-prediction, representation-learning]
+    paper: https://doi.org/10.1093/nar/gkac959
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://tisch.comp-genomics.org/
+      - https://doi.org/10.1093/nar/gkac959
+    dataset_profile:
+      year: 2023
+      view_scope: full-resource
+      species: [human, mouse]
+      sample_type: patient-and-model-tumor
+      biological_context: tumor-microenvironment
+      perturbation_type: [clinical-treatment]
+      readout: single-cell-rna
+      n_profiles: "~6 million cells"
+      n_contexts: "190 datasets; 50 cancer types"
+      gene_panel: transcriptome-wide
+      paired: false
+      pre_post: false
+      longitudinal: false
+      drug_identity: limited
+      dose: false
+      time: false
+      smiles: false
+      n_samples: "190 tumor scRNA-seq datasets, including treatment-annotated cohorts"
+      n_cells: "~6 million"
+      access: open
+
+  nadig_et_al_2025_hepg2_jurkat_essential_perturb_seq:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [perturbation-prediction]
+    paper: https://doi.org/10.1038/s41588-025-02169-3
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264667
+      - https://doi.org/10.1038/s41588-025-02169-3
+    dataset_profile:
+      year: 2025
+      view_scope: full-study
+      species: [human]
+      sample_type: cell-line
+      biological_context: essential-gene-screen
+      perturbation_type: [genetic]
+      genetic_modes: [crispri]
+      readout: single-cell-rna
+      n_perturbations: 2393
+      n_contexts: 2
+      gene_panel: transcriptome-wide
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: false
+      dose: false
+      time: false
+      smiles: false
+      clinical_outcome: false
+      n_samples: "HepG2 and Jurkat essential-gene CRISPRi Perturb-seq screens"
+      access: open
+
+  jiang_et_al_2025_signaling_perturb_seq:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [perturbation-prediction]
+    paper: https://doi.org/10.1038/s41556-025-01622-z
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://doi.org/10.5281/zenodo.14518762
+      - https://doi.org/10.1038/s41556-025-01622-z
+    dataset_profile:
+      year: 2025
+      view_scope: full-study
+      species: [human]
+      sample_type: cell-line
+      biological_context: signaling-pathways
+      perturbation_type: [genetic]
+      genetic_modes: [crispri]
+      readout: single-cell-rna
+      n_profiles: "~2.6 million sequenced cells"
+      n_perturbations: ">1,500"
+      n_contexts: 30
+      gene_panel: transcriptome-wide
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: false
+      dose: false
+      time: false
+      smiles: false
+      clinical_outcome: false
+      n_samples: "six cell lines across five signaling contexts"
+      n_cells: "~2.6 million sequenced"
+      access: open
+
+  x_atlas_orion:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [foundation-model-pretraining, perturbation-prediction]
+    paper: https://doi.org/10.1101/2025.06.11.659105
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Orion
+      - https://doi.org/10.1101/2025.06.11.659105
+    dataset_profile:
+      year: 2025
+      view_scope: full-resource
+      species: [human]
+      sample_type: cell-line
+      biological_context: genome-wide-functional-genomics
+      perturbation_type: [genetic]
+      genetic_modes: [crispri]
+      readout: single-cell-rna
+      n_profiles: "~8 million cells"
+      n_perturbations: 18903
+      n_contexts: 2
+      gene_panel: transcriptome-wide
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: false
+      dose: false
+      time: false
+      smiles: false
+      clinical_outcome: false
+      n_samples: "HCT116 and HEK293T genome-wide CRISPRi Perturb-seq screens"
+      n_cells: "~8 million"
+      access: open-noncommercial
+
+  x_atlas_pisces:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [foundation-model-pretraining, perturbation-prediction]
+    paper: https://doi.org/10.64898/2026.03.18.712807
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Pisces
+      - https://doi.org/10.64898/2026.03.18.712807
+    dataset_profile:
+      year: 2026
+      view_scope: reported-atlas-public-subset
+      species: [human]
+      sample_type: cell-line-and-ipsc
+      biological_context: genome-wide-functional-genomics
+      perturbation_type: [genetic]
+      genetic_modes: [crispri]
+      readout: single-cell-rna
+      n_profiles: "25.6 million reported perturbed transcriptomes"
+      n_perturbations: "genome-wide CRISPRi screens"
+      n_contexts: 16
+      gene_panel: transcriptome-wide
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: false
+      dose: false
+      time: false
+      smiles: false
+      clinical_outcome: false
+      n_samples: "16 cellular contexts; public release is a subset of the reported atlas"
+      n_cells: "25.6 million reported"
+      access: mixed
+
+  zhu_et_al_2026_primary_human_cd4_t_cell_perturb_seq:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [perturbation-prediction]
+    paper: https://doi.org/10.1016/j.cell.2026.08.002
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://virtualcellmodels.cziscience.com/dataset/genome-scale-tcell-perturb-seq
+      - https://doi.org/10.1016/j.cell.2026.08.002
+    dataset_profile:
+      year: 2026
+      view_scope: full-study
+      species: [human]
+      sample_type: primary-cd4-t-cell
+      biological_context: immune-regulation
+      perturbation_type: [genetic]
+      genetic_modes: [crispri]
+      readout: single-cell-rna
+      n_profiles: "~22 million cells"
+      n_perturbations: "all expressed genes"
+      n_contexts: "4 donors; rest, 8-hour, and 48-hour stimulation"
+      gene_panel: probe-based-transcriptome
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: false
+      dose: false
+      time: true
+      smiles: false
+      clinical_outcome: false
+      n_samples: "primary human CD4+ T cells from four donors"
+      n_cells: "~22 million"
+      access: open
+
+  virtual_cell_challenge_datasets:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [perturbation-prediction]
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://virtualcellchallenge.org/datasets
+      - https://arcinstitute.org/tools/virtualcellatlas
+    dataset_profile:
+      year: 2026
+      view_scope: challenge-releases
+      species: [human]
+      sample_type: cell-line
+      biological_context: virtual-cell-benchmark
+      perturbation_type: [genetic]
+      genetic_modes: [crispri]
+      readout: single-cell-rna
+      n_perturbations: "300 gene knockdowns per challenge round"
+      n_contexts: "2025 H1 hESC; six anonymized 2026 contexts"
+      gene_panel: transcriptome-wide
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: false
+      dose: false
+      time: false
+      smiles: false
+      clinical_outcome: false
+      n_samples: "2025 training/validation/test data and 2026 zero-shot validation/final contexts"
+      access: registration
+
+  hest_1k:
+    entities: [cell, gene, tissue]
+    modalities: [histopathology, spatial-transcriptomics]
+    tasks: [regression, representation-learning]
+    github: https://github.com/mahmoodlab/hest
+    paper: https://arxiv.org/abs/2406.16192
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://github.com/mahmoodlab/hest
+      - https://arxiv.org/abs/2406.16192
+    dataset_profile:
+      year: 2024
+      view_scope: full-resource
+      species: [human, mouse]
+      sample_type: tissue
+      biological_context: spatial-transcriptomics-and-histology
+      perturbation_type: []
+      readout: spatial-transcriptomics+histology
+      n_profiles: ">1,200 paired samples"
+      n_contexts: "26 organs"
+      gene_panel: platform-dependent
+      paired: true
+      pre_post: false
+      longitudinal: false
+      drug_identity: false
+      dose: false
+      time: false
+      smiles: false
+      clinical_outcome: false
+      n_samples: "paired spatial transcriptomics profiles and H&E whole-slide images"
+      access: open-noncommercial

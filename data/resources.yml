@@ -268,12 +268,34 @@ resources:
     organism: []
     api: false
 
+  - id: dong_et_al_2023_pbmc_cytokine_stimulation
+    name: "Dong et al. 2023 PBMC Cytokine Stimulation"
+    type: benchmark
+    url: https://datadryad.org/dataset/doi:10.5061/dryad.4xgxd25g1
+    description: "Single-cell RNA-seq of human PBMCs from multiple donors under acute and chronic single and combinatorial cytokine stimulations."
+    tags: [drug-response-and-perturbation]
+    tasks: []
+    modalities: []
+    organism: []
+    api: false
+
   - id: dud_e_directory_of_useful_decoys_enhanced
     name: "DUD-E (Directory of Useful Decoys, Enhanced)"
     type: benchmark
     url: http://dude.docking.org/
     description: "Structure-based virtual screening benchmark with active ligands and challenging decoy sets across diverse protein targets."
     tags: [molecular-protein-and-drug-discovery]
+    tasks: []
+    modalities: []
+    organism: []
+    api: false
+
+  - id: emeraldbay
+    name: "EmeraldBay"
+    type: benchmark
+    url: https://huggingface.co/datasets/tahoebio/EmeraldBay
+    description: "Single-cell cancer drug perturbation dataset with more than 1.8 million profiles across 52 cell lines and 91 treatments, paired with five-day growth-rate measurements."
+    tags: [drug-response-and-perturbation]
     tasks: []
     modalities: []
     organism: []
@@ -356,6 +378,28 @@ resources:
     organism: []
     api: false
 
+  - id: hest_1k
+    name: "HEST-1k"
+    type: benchmark
+    url: https://github.com/mahmoodlab/hest
+    description: "Paired spatial transcriptomics and H&E whole-slide image collection spanning more than 1,200 samples, 26 organs, and human and mouse tissues, with a gene-expression-from-histology benchmark."
+    tags: [single-cell-and-spatial]
+    tasks: []
+    modalities: []
+    organism: []
+    api: false
+
+  - id: jiang_et_al_2025_signaling_perturb_seq
+    name: "Jiang et al. 2025 Signaling Perturb-seq"
+    type: benchmark
+    url: https://doi.org/10.5281/zenodo.14518762
+    description: "CRISPRi Perturb-seq of signaling regulators with more than 1,500 perturbations across six cell lines and five signaling contexts."
+    tags: [genetic-perturbation-and-perturb-seq]
+    tasks: []
+    modalities: []
+    organism: []
+    api: false
+
   - id: jump_cell_painting_datasets
     name: "JUMP Cell Painting Datasets"
     type: benchmark
@@ -433,6 +477,17 @@ resources:
     organism: []
     api: false
 
+  - id: nadig_et_al_2025_hepg2_jurkat_essential_perturb_seq
+    name: "Nadig et al. 2025 HepG2/Jurkat Essential Perturb-seq"
+    type: benchmark
+    url: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264667
+    description: "CRISPRi Perturb-seq targeting 2,393 common essential genes in each of the HepG2 and Jurkat cell lines."
+    tags: [genetic-perturbation-and-perturb-seq]
+    tasks: []
+    modalities: []
+    organism: []
+    api: false
+
   - id: norman_et_al_2019_crispra_perturb_seq
     name: "Norman et al. 2019 CRISPRa Perturb-seq"
     type: benchmark
@@ -483,6 +538,17 @@ resources:
     url: https://github.com/OpenBioLink/OpenBioLink
     description: "Benchmark datasets for biological knowledge graph completion."
     tags: [general-biological-ml-and-knowledge-graph-benchmarks]
+    tasks: []
+    modalities: []
+    organism: []
+    api: false
+
+  - id: parse_10m_pbmc_cytokine_screen
+    name: "Parse 10M PBMC Cytokine Screen"
+    type: benchmark
+    url: https://www.parsebiosciences.com/datasets/10-million-human-pbmcs-in-a-single-experiment/
+    description: "Single-cell RNA-seq of 9,697,974 PBMCs from 12 human donors treated with 90 cytokines or PBS control for 24 hours."
+    tags: [drug-response-and-perturbation]
     tasks: []
     modalities: []
     organism: []
@@ -752,6 +818,17 @@ resources:
     organism: []
     api: false
 
+  - id: tisch2
+    name: "TISCH2"
+    type: benchmark
+    url: https://tisch.comp-genomics.org/
+    description: "Tumor immune single-cell hub with 190 human and mouse tumor scRNA-seq datasets, about 6 million cells, and treatment-annotated clinical cohorts."
+    tags: [drug-response-and-perturbation]
+    tasks: []
+    modalities: []
+    organism: []
+    api: false
+
   - id: tox21
     name: "Tox21"
     type: benchmark
@@ -791,6 +868,50 @@ resources:
     url: https://github.com/theislab/Chem-PerturBridge
     description: "Bulk chemical perturbation dataset used in Chem-PerturBridge; the Bison benchmark view contains 18,139 profiles and 1,488 molecules in one cellular context."
     tags: [drug-response-and-perturbation]
+    tasks: []
+    modalities: []
+    organism: []
+    api: false
+
+  - id: virtual_cell_challenge_datasets
+    name: "Virtual Cell Challenge Datasets"
+    type: benchmark
+    url: https://virtualcellchallenge.org/datasets
+    description: "Arc Institute perturbation benchmarks, including the 2025 H1 hESC dataset and the 2026 zero-shot challenge across six anonymized cellular contexts."
+    tags: [genetic-perturbation-and-perturb-seq]
+    tasks: []
+    modalities: []
+    organism: []
+    api: false
+
+  - id: x_atlas_orion
+    name: "X-Atlas/Orion"
+    type: benchmark
+    url: https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Orion
+    description: "Genome-wide CRISPRi Perturb-seq atlas of about 8 million HCT116 and HEK293T cells targeting 18,903 human protein-coding genes."
+    tags: [genetic-perturbation-and-perturb-seq]
+    tasks: []
+    modalities: []
+    organism: []
+    api: false
+
+  - id: x_atlas_pisces
+    name: "X-Atlas/Pisces"
+    type: benchmark
+    url: https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Pisces
+    description: "CRISPRi Perturb-seq atlas reporting 25.6 million perturbed single-cell transcriptomes across 16 cellular contexts, with a public subset release."
+    tags: [genetic-perturbation-and-perturb-seq]
+    tasks: []
+    modalities: []
+    organism: []
+    api: false
+
+  - id: zhu_et_al_2026_primary_human_cd4_t_cell_perturb_seq
+    name: "Zhu et al. 2026 Primary Human CD4+ T Cell Perturb-seq"
+    type: benchmark
+    url: https://virtualcellmodels.cziscience.com/dataset/genome-scale-tcell-perturb-seq
+    description: "Genome-scale CRISPRi Perturb-seq across about 22 million primary human CD4+ T cells from four donors at rest and after 8- and 48-hour stimulation."
+    tags: [genetic-perturbation-and-perturb-seq]
     tasks: []
     modalities: []
     organism: []
@@ -1643,6 +1764,17 @@ resources:
     organism: []
     api: false
 
+  - id: scbasecount
+    name: "scBaseCount"
+    type: database
+    url: https://github.com/ArcInstitute/arc-virtual-cell-atlas
+    description: "AI agent-curated, uniformly processed single-cell RNA-seq repository from Arc Institute, continually expanding from public SRA data (500M+ cells)."
+    tags: [scrna]
+    tasks: []
+    modalities: [Single Cell]
+    organism: []
+    api: false
+
   - id: signor_2_0
     name: "SIGNOR 2.0"
     type: database
@@ -2182,6 +2314,17 @@ resources:
     organism: []
     api: false
 
+  - id: cellgemma
+    name: "CellGemma"
+    type: model
+    url: https://doi.org/10.64898/2026.12.02.770332
+    description: "Autoregressive language model for transcriptional response prediction across small-molecule, genetic, cytokine, and clinical perturbations, trained on 564M+ single-cell profiles."
+    tags: [drug-discovery, drug-perturbation]
+    tasks: [Drug Discovery, Drug Perturbation]
+    modalities: [Small Molecule]
+    organism: []
+    api: false
+
   - id: cellot
     name: "CellOT"
     type: model
@@ -2212,6 +2355,17 @@ resources:
     tags: [agentic-ai-for-biology, bioinformatics-and-omics-agents]
     tasks: []
     modalities: []
+    organism: []
+    api: false
+
+  - id: cellxpert
+    name: "CellxPert"
+    type: model
+    url: https://arxiv.org/abs/2605.00930
+    description: "Multi-omics single-cell foundation model with inference-time MCMC steering for in-silico perturbation prediction."
+    tags: [drug-discovery, drug-perturbation]
+    tasks: [Drug Discovery, Drug Perturbation]
+    modalities: [Small Molecule]
     organism: []
     api: false
 
@@ -2363,6 +2517,17 @@ resources:
     type: model
     url: https://github.com/hliulab/cycleCDR
     description: "Interpretable cycle-consistency framework for modeling cellular responses to drug perturbations."
+    tags: [drug-discovery, drug-perturbation]
+    tasks: [Drug Discovery, Drug Perturbation]
+    modalities: [Small Molecule]
+    organism: []
+    api: false
+
+  - id: cytowave
+    name: "CytoWave"
+    type: model
+    url: https://arxiv.org/abs/2611.02311
+    description: "Perturbation-centric two-stage pretraining for single-cell genetic perturbation response prediction on a 24.7M-cell cross-species corpus (NeurIPS 2026)."
     tags: [drug-discovery, drug-perturbation]
     tasks: [Drug Discovery, Drug Perturbation]
     modalities: [Small Molecule]
@@ -3249,14 +3414,14 @@ resources:
     organism: []
     api: false
 
-  - id: paretomol
-    name: "ParetoMol"
+  - id: paperdoctor
+    name: "PaperDoctor"
     type: model
-    url: https://paretomol.com
-    description: "Browser-based multi-objective Pareto analysis of drug-like molecules, with client-side RDKit.js and ADMET predictions. Paper: [Digital Discovery 2026](https://openalex.org/works/W7154939688)."
-    tags: [drug-discovery]
-    tasks: [Drug Discovery]
-    modalities: [Small Molecule]
+    url: https://github.com/QinghongLin/paperdoctor
+    description: "Evidence-grounded verification agent that checks a manuscript's claims against its code, math, references, and experiments, with actionable revision suggestions."
+    tags: [agentic-ai-for-biology, paper-and-workflow-agents]
+    tasks: []
+    modalities: []
     organism: []
     api: false
 
@@ -3678,6 +3843,17 @@ resources:
     organism: []
     api: false
 
+  - id: stack
+    name: "Stack"
+    type: model
+    url: https://github.com/ArcInstitute/stack
+    description: "Single-cell foundation model pretrained on ~150M cells from scBaseCount with tabular attention, enabling in-context learning and zero-shot perturbation generation without fine-tuning."
+    tags: [foundation-models, single-cell-foundation-models, transcriptomics-foundation-models]
+    tasks: [Foundation Model]
+    modalities: [Single Cell, Transcriptomics]
+    organism: []
+    api: false
+
   - id: state
     name: "State"
     type: model
@@ -3975,6 +4151,17 @@ resources:
     organism: []
     api: false
 
+  - id: zo_1
+    name: "Zo-1"
+    type: model
+    url: https://arxiv.org/abs/2612.04139
+    description: "Retrieval-and-rescaling perturbation response model with no pretraining corpus (0.52M parameters), reporting state-of-the-art unseen-perturbation and cross-context transfer."
+    tags: [drug-discovery, drug-perturbation]
+    tasks: [Drug Discovery, Drug Perturbation]
+    modalities: [Small Molecule]
+    organism: []
+    api: false
+
   - id: autozyme
     name: "AutoZyme"
     type: toolkit
@@ -4222,6 +4409,17 @@ resources:
     type: toolkit
     url: https://openmm.org/
     description: "High-performance toolkit for molecular simulation and GPU-accelerated MD."
+    tags: [preprocessing-tools]
+    tasks: [Preprocessing]
+    modalities: []
+    organism: []
+    api: false
+
+  - id: paretomol
+    name: "ParetoMol"
+    type: toolkit
+    url: https://paretomol.com
+    description: "Browser-based tool for multi-objective molecular property analysis and Pareto ranking, with optional ADMET predictions."
     tags: [preprocessing-tools]
     tasks: [Preprocessing]
     modalities: []

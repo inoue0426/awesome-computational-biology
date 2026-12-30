@@ -50,6 +50,18 @@ resources:
       - https://github.com/deepchem/deepchem
       - https://deepchem.readthedocs.io/
 
+  paretomol:
+    entities: [molecule]
+    modalities: [chemical-structure]
+    github: https://github.com/IlkhamFY/paretomol
+    license: MIT
+    paper: https://doi.org/10.1039/d6dd00366d
+    year: 2026
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://github.com/IlkhamFY/paretomol
+      - https://experts.mcmaster.ca/scholarly-works/3980740
+
   rdkit:
     entities: [molecule]
     modalities: [chemical-structure]
