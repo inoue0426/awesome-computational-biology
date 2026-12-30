@@ -78,6 +78,7 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
       - [Drug Target Interaction](#drug-target-interaction)
       - [Compound-Protein Interaction](#compound-protein-interaction)
       - [Molecular Generation](#molecular-generation)
+    - [Genetic Perturbation](#genetic-perturbation)
     - [Protein Property Prediction](#protein-property-prediction)
     - [LLM for Biology](#llm-for-biology)
     - [Foundation Models](#foundation-models)
@@ -369,6 +370,9 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 
 ## Preprocessing Tools
 
+- [pertpy](https://github.com/scverse/pertpy) — Python toolkit for single-cell perturbation data integration, annotation, and analysis of perturbation effects.
+- [scArchon](https://github.com/hdsu-bioquant/scArchon) — Reproducible benchmarking toolkit for training and evaluating single-cell perturbation prediction models across biological contexts.
+
 - [SpatialData](https://spatialdata.scverse.org/) — Interoperable data structures and tooling for spatial omics, microscopy images, coordinates, segmentation shapes, and annotations.
 
 - [Chemistry Development Kit](https://github.com/cdk/cdk) — Cheminformatics software & machine learning tools.
@@ -432,6 +436,10 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 
 #### Drug Perturbation
 
+- [scGen](https://github.com/theislab/scgen) — Variational autoencoder that transfers learned perturbation shifts across cellular contexts.
+- [CPA](https://github.com/theislab/cpa) — Compositional perturbation autoencoder for predicting cellular responses across perturbation combinations, doses, and biological contexts.
+- [scDisInFact](https://github.com/ZhangLabGT/scDisInFact) — Disentangled single-cell model for multi-batch integration and condition-specific expression prediction.
+- [CREST](https://arxiv.org/abs/2612.38195) — Contrastive learning framework that aligns context-conditioned perturbation queries and transcriptional responses for prediction and retrieval.
 - [CellOT](https://github.com/bunnech/cellot) — Neural optimal transport framework for predicting single-cell responses to drug and genetic perturbations.
 - [CMonge](https://github.com/AI4SCR/conditional-monge-gap) — Conditional optimal transport model for generalizable single-cell perturbation response prediction across drugs and doses.
 - [chemCPA](https://github.com/theislab/chemCPA) — Compositional perturbation autoencoder for predicting single-cell transcriptional responses to unseen drug perturbations and dose combinations.
@@ -483,6 +491,11 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 - [DiffSBDD](https://github.com/arneschneuing/DiffSBDD) — Equivariant diffusion model for structure-based drug design that generates molecules and binding conformations for protein targets.
 - [ReLeaSE](https://github.com/isayev/ReLeaSE) — Deep reinforcement learning framework for de novo drug design combining a generative and predictive model.
 - [PaccMannRL](https://github.com/PaccMann/paccmann_generator) — Reinforcement learning-based generative model for de novo hit-like anticancer molecule design from transcriptomic data.
+
+### Genetic Perturbation
+
+- [scGenePT](https://github.com/czi-ai/scGenePT) — scGPT-based model incorporating gene-level language embeddings for genetic perturbation response prediction.
+- [scLAMBDA](https://github.com/gefeiwang/scLAMBDA) — Generative framework for single-cell transcriptional response prediction under single- and multi-gene perturbations.
 
 ### Protein Property Prediction
 
