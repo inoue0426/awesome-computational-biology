@@ -59,6 +59,17 @@ resources:
     organism: []
     api: true
 
+  - id: labweave_research_labs_api_mcp
+    name: "Labweave Research Labs API & MCP"
+    type: api
+    url: https://labweave.co/assistants
+    description: "Keyless REST API and MCP server for querying published commercial sequencing and CRO rates (306 US/EU contract labs, 72 sequencing labs), university core facility prices, and stated turnaround times ([GitHub](https://github.com/founden-bot/labweave-mcp))."
+    tags: [api]
+    tasks: []
+    modalities: []
+    organism: []
+    api: true
+
   - id: ncbi_e_utilities
     name: "NCBI E-utilities"
     type: api

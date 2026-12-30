@@ -338,6 +338,7 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 - [ChEMBL Web Services](https://www.ebi.ac.uk/chembl/ws) — REST API for bioactive molecules, targets, and bioassays.
 - [Open Targets Platform API](https://platform.opentargets.org/api) — API for target–disease associations integrating genetics, genomics, and drug data.
 - [ClinicalTrials.gov API](https://clinicaltrials.gov/api/gui) — API for querying clinical trial metadata and results.
+- [Labweave Research Labs API & MCP](https://labweave.co/assistants) — Keyless REST API and MCP server for querying published commercial sequencing and CRO rates (306 US/EU contract labs, 72 sequencing labs), university core facility prices, and stated turnaround times ([GitHub](https://github.com/founden-bot/labweave-mcp)).
 
 ---
 
