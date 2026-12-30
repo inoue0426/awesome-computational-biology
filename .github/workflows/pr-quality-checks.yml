@@ -1,43 +1,52 @@
-name: PR Quality Checks
+name: CI
 
 on:
   pull_request:
     paths:
-      - README.md
-      - data/resources.yml
-      - data/resources.json
-      - data/resources.csv
-      - docs/data/resources.json
-      - scripts/*.py
-      - scripts/**/*.py
+      - '**/*.md'
+      - 'data/**'
+      - 'docs/data/**'
+      - 'scripts/**'
+      - 'cspell.json'
+      - '.github/workflows/pr-quality-checks.yml'
 
 permissions:
   contents: read
 
+concurrency:
+  group: ci-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
 jobs:
-  resources-consistency:
+  check:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Setup uv
-        uses: astral-sh/setup-uv@v3
+      - uses: astral-sh/setup-uv@v3
+        with:
+          enable-cache: true
 
-      - name: Sync resources from README
-        run: uv run --with pyyaml python scripts/sync_resources_from_readme.py
-
-      - name: Build resource artifacts
-        run: uv run --with pyyaml python scripts/build_resources.py
-
-      - name: Verify generated artifacts are committed
+      - name: Sync, validate, and verify generated artifacts
         run: |
-          if git diff --quiet; then
-            echo "Resources are in sync."
-            exit 0
-          fi
-          echo "Generated files are out of date. Run:"
-          echo "  uv run --with pyyaml python scripts/sync_resources_from_readme.py"
-          echo "  uv run --with pyyaml python scripts/build_resources.py"
-          git status --short
-          exit 1
+          uv run --with pyyaml bash -euo pipefail -c '
+            python scripts/sync_resources_from_readme.py
+            python scripts/validate_resources.py
+            python scripts/build_resources.py
+            git diff --exit-code
+          '
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 'lts/*'
+
+      - uses: actions/cache@v4
+        with:
+          path: ~/.npm
+          key: docs-tools-markdownlint-0.33.0-cspell-6.30.1
+
+      - name: Lint and spellcheck Markdown
+        run: |
+          npx --yes markdownlint-cli@0.33.0 '**/*.md' --ignore node_modules
+          npx --yes cspell@6.30.1 '**/*.md' --no-summary --no-progress

@@ -1,58 +1,44 @@
-name: Sync Resources
+name: Sync Resources and Overview
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
     paths:
       - README.md
-      - data/resources.yml
-      - data/enrichment.yml
-      - 'data/enrichment.*.yml'
-      - scripts/*.py
-      - scripts/**/*.py
+      - 'data/**'
+      - 'docs/data/resources.json'
+      - 'scripts/**'
+  workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: sync-resources-main
+  cancel-in-progress: false
 
 jobs:
   sync:
     if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v3
         with:
-          fetch-depth: 0
+          enable-cache: true
 
-      - name: Setup uv
-        uses: astral-sh/setup-uv@v3
-
-      - name: Detect Changed Files
-        id: changes
+      - name: Sync resources and regenerate overview
         run: |
-          BEFORE="${{ github.event.before }}"
-          AFTER="${{ github.sha }}"
-          if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
-            CHANGED=$(git diff --name-only HEAD~1..HEAD)
-          else
-            CHANGED=$(git diff --name-only "$BEFORE" "$AFTER")
-          fi
-          echo "changed<<EOF" >> "$GITHUB_OUTPUT"
-          echo "$CHANGED" >> "$GITHUB_OUTPUT"
-          echo "EOF" >> "$GITHUB_OUTPUT"
+          uv run --with pyyaml --with matplotlib bash -euo pipefail -c '
+            python scripts/sync_resources_from_readme.py
+            python scripts/validate_resources.py
+            python scripts/build_resources.py
+            python scripts/generate_overview.py
+          '
 
-      - name: Sync From README
-        if: contains(steps.changes.outputs.changed, 'README.md')
-        run: uv run --with pyyaml python scripts/sync_resources_from_readme.py
-
-      - name: Validate Resource Schema
-        run: uv run --with pyyaml python scripts/validate_resources.py
-
-      - name: Build Artifacts
-        run: uv run --with pyyaml python scripts/build_resources.py
-
-      - name: Commit Updates
+      - name: Commit updates
         run: |
           if git diff --quiet; then
             echo "No changes to commit."
@@ -60,6 +46,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/resources.yml data/resources.json data/resources.csv docs/data/resources.json
-          git commit -m "chore: sync resources"
+          git add data/resources.yml data/resources.json data/resources.csv docs/data/resources.json docs/overview.png
+          git commit -m "chore: sync resources and overview"
           git push
