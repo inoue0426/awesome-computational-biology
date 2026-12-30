@@ -2501,6 +2501,17 @@ resources:
     organism: []
     api: false
 
+  - id: cpa
+    name: "CPA"
+    type: model
+    url: https://github.com/theislab/cpa
+    description: "Compositional perturbation autoencoder for predicting cellular responses across perturbation combinations, doses, and biological contexts."
+    tags: [drug-discovery, drug-perturbation]
+    tasks: [Drug Discovery, Drug Perturbation]
+    modalities: [Small Molecule]
+    organism: []
+    api: false
+
   - id: cpgpt
     name: "CpGPT"
     type: model
@@ -2509,6 +2520,17 @@ resources:
     tags: [foundation-models, other-omics-foundation-models]
     tasks: [Foundation Model]
     modalities: []
+    organism: []
+    api: false
+
+  - id: crest
+    name: "CREST"
+    type: model
+    url: https://arxiv.org/abs/2612.38195
+    description: "Contrastive learning framework that aligns context-conditioned perturbation queries and transcriptional responses for prediction and retrieval."
+    tags: [drug-discovery, drug-perturbation]
+    tasks: [Drug Discovery, Drug Perturbation]
+    modalities: [Small Molecule]
     organism: []
     api: false
 
@@ -3733,6 +3755,17 @@ resources:
     organism: []
     api: false
 
+  - id: scdisinfact
+    name: "scDisInFact"
+    type: model
+    url: https://github.com/ZhangLabGT/scDisInFact
+    description: "Disentangled single-cell model for multi-batch integration and condition-specific expression prediction."
+    tags: [drug-discovery, drug-perturbation]
+    tasks: [Drug Discovery, Drug Perturbation]
+    modalities: [Small Molecule]
+    organism: []
+    api: false
+
   - id: scdnam_gpt
     name: "scDNAm-GPT"
     type: model
@@ -3755,6 +3788,28 @@ resources:
     organism: []
     api: false
 
+  - id: scgen
+    name: "scGen"
+    type: model
+    url: https://github.com/theislab/scgen
+    description: "Variational autoencoder that transfers learned perturbation shifts across cellular contexts."
+    tags: [drug-discovery, drug-perturbation]
+    tasks: [Drug Discovery, Drug Perturbation]
+    modalities: [Small Molecule]
+    organism: []
+    api: false
+
+  - id: scgenept
+    name: "scGenePT"
+    type: model
+    url: https://github.com/czi-ai/scGenePT
+    description: "scGPT-based model incorporating gene-level language embeddings for genetic perturbation response prediction."
+    tags: [genetic-perturbation]
+    tasks: []
+    modalities: []
+    organism: []
+    api: false
+
   - id: scgpt
     name: "scGPT"
     type: model
@@ -3774,6 +3829,17 @@ resources:
     tags: [foundation-models, single-cell-foundation-models, spatial-foundation-models]
     tasks: [Foundation Model]
     modalities: [Single Cell, Spatial Transcriptomics]
+    organism: []
+    api: false
+
+  - id: sclambda
+    name: "scLAMBDA"
+    type: model
+    url: https://github.com/gefeiwang/scLAMBDA
+    description: "Generative framework for single-cell transcriptional response prediction under single- and multi-gene perturbations."
+    tags: [genetic-perturbation]
+    tasks: []
+    modalities: []
     organism: []
     api: false
 
@@ -4415,6 +4481,17 @@ resources:
     organism: []
     api: false
 
+  - id: pertpy
+    name: "pertpy"
+    type: toolkit
+    url: https://github.com/scverse/pertpy
+    description: "Python toolkit for single-cell perturbation data integration, annotation, and analysis of perturbation effects."
+    tags: [preprocessing-tools]
+    tasks: [Preprocessing]
+    modalities: []
+    organism: []
+    api: false
+
   - id: rdkit
     name: "RDKit"
     type: toolkit
@@ -4431,6 +4508,17 @@ resources:
     type: toolkit
     url: https://scanpy.readthedocs.io/en/stable/
     description: "Python library for scRNA-seq analysis."
+    tags: [preprocessing-tools]
+    tasks: [Preprocessing]
+    modalities: []
+    organism: []
+    api: false
+
+  - id: scarchon
+    name: "scArchon"
+    type: toolkit
+    url: https://github.com/hdsu-bioquant/scArchon
+    description: "Reproducible benchmarking toolkit for training and evaluating single-cell perturbation prediction models across biological contexts."
     tags: [preprocessing-tools]
     tasks: [Preprocessing]
     modalities: []

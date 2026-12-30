@@ -6282,6 +6282,53 @@
     ]
   },
   {
+    "id": "cpa",
+    "name": "CPA",
+    "type": "model",
+    "url": "https://github.com/theislab/cpa",
+    "description": "Compositional perturbation autoencoder for predicting cellular responses across perturbation combinations, doses, and biological contexts.",
+    "tags": [
+      "drug-discovery",
+      "drug-perturbation"
+    ],
+    "tasks": [
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene",
+      "compound"
+    ],
+    "methods": [
+      "autoencoder"
+    ],
+    "github": "https://github.com/theislab/cpa",
+    "year": 2023,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/theislab/cpa"
+    ],
+    "method_profile": {
+      "task_family": "drug-perturbation",
+      "year": 2023,
+      "input": "single-cell expression + perturbation labels and covariates",
+      "drug_representation": "compositional perturbation embeddings",
+      "context_representation": "basal state + covariate embeddings",
+      "output": "transcriptomic response",
+      "unseen_drug": "limited",
+      "unseen_context": true,
+      "dose": true,
+      "time": "limited",
+      "patient_transfer": false,
+      "code": true
+    }
+  },
+  {
     "id": "cpgpt",
     "name": "CpGPT",
     "type": "model",
@@ -6313,6 +6360,42 @@
       "perturbation": false,
       "spatial": false
     }
+  },
+  {
+    "id": "crest",
+    "name": "CREST",
+    "type": "model",
+    "url": "https://arxiv.org/abs/2612.38195",
+    "description": "Contrastive learning framework that aligns context-conditioned perturbation queries and transcriptional responses for prediction and retrieval.",
+    "tags": [
+      "drug-discovery",
+      "drug-perturbation"
+    ],
+    "tasks": [
+      "perturbation-prediction",
+      "representation-learning"
+    ],
+    "modalities": [
+      "transcriptomics",
+      "single-cell-rna-seq",
+      "chemical-structure"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene",
+      "compound"
+    ],
+    "methods": [
+      "contrastive-learning"
+    ],
+    "paper": "https://arxiv.org/abs/2612.38195",
+    "year": 2026,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://arxiv.org/abs/2612.38195"
+    ]
   },
   {
     "id": "cyclecdr",
@@ -9659,6 +9742,50 @@
     "api": false
   },
   {
+    "id": "scdisinfact",
+    "name": "scDisInFact",
+    "type": "model",
+    "url": "https://github.com/ZhangLabGT/scDisInFact",
+    "description": "Disentangled single-cell model for multi-batch integration and condition-specific expression prediction.",
+    "tags": [
+      "drug-discovery",
+      "drug-perturbation"
+    ],
+    "tasks": [
+      "batch-correction",
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene"
+    ],
+    "github": "https://github.com/ZhangLabGT/scDisInFact",
+    "year": 2024,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/ZhangLabGT/scDisInFact"
+    ],
+    "method_profile": {
+      "task_family": "drug-perturbation",
+      "year": 2024,
+      "input": "multi-batch multi-condition expression",
+      "drug_representation": "condition-specific latent factors",
+      "context_representation": "shared biological latent factors",
+      "output": "condition-specific expression",
+      "unseen_drug": false,
+      "unseen_context": "limited",
+      "dose": false,
+      "time": false,
+      "patient_transfer": false,
+      "code": true
+    }
+  },
+  {
     "id": "scdnam_gpt",
     "name": "scDNAm-GPT",
     "type": "model",
@@ -9750,6 +9877,81 @@
       "perturbation": "limited",
       "spatial": false
     }
+  },
+  {
+    "id": "scgen",
+    "name": "scGen",
+    "type": "model",
+    "url": "https://github.com/theislab/scgen",
+    "description": "Variational autoencoder that transfers learned perturbation shifts across cellular contexts.",
+    "tags": [
+      "drug-discovery",
+      "drug-perturbation"
+    ],
+    "tasks": [
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene"
+    ],
+    "methods": [
+      "variational-autoencoder"
+    ],
+    "github": "https://github.com/theislab/scgen",
+    "year": 2019,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/theislab/scgen"
+    ],
+    "method_profile": {
+      "task_family": "drug-perturbation",
+      "year": 2019,
+      "input": "single-cell expression",
+      "drug_representation": "learned perturbation shift",
+      "context_representation": "basal latent cell state",
+      "output": "transcriptomic response",
+      "unseen_drug": false,
+      "unseen_context": true,
+      "dose": false,
+      "time": false,
+      "patient_transfer": false,
+      "code": true
+    }
+  },
+  {
+    "id": "scgenept",
+    "name": "scGenePT",
+    "type": "model",
+    "url": "https://github.com/czi-ai/scGenePT",
+    "description": "scGPT-based model incorporating gene-level language embeddings for genetic perturbation response prediction.",
+    "tags": [
+      "genetic-perturbation"
+    ],
+    "tasks": [
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene"
+    ],
+    "github": "https://github.com/czi-ai/scGenePT",
+    "year": 2024,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/czi-ai/scGenePT",
+      "https://virtualcellmodels.cziscience.com/model/scgenept"
+    ]
   },
   {
     "id": "scgpt",
@@ -9871,6 +10073,39 @@
     "metadata_sources": [
       "https://github.com/bowang-lab/scGPT-spatial",
       "https://www.biorxiv.org/content/10.1101/2025.02.05.636714v1"
+    ]
+  },
+  {
+    "id": "sclambda",
+    "name": "scLAMBDA",
+    "type": "model",
+    "url": "https://github.com/gefeiwang/scLAMBDA",
+    "description": "Generative framework for single-cell transcriptional response prediction under single- and multi-gene perturbations.",
+    "tags": [
+      "genetic-perturbation"
+    ],
+    "tasks": [
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene"
+    ],
+    "methods": [
+      "generative-model"
+    ],
+    "github": "https://github.com/gefeiwang/scLAMBDA",
+    "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/",
+    "year": 2024,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/gefeiwang/scLAMBDA",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11643044/"
     ]
   },
   {
@@ -11493,6 +11728,34 @@
     "api": false
   },
   {
+    "id": "pertpy",
+    "name": "pertpy",
+    "type": "toolkit",
+    "url": "https://github.com/scverse/pertpy",
+    "description": "Python toolkit for single-cell perturbation data integration, annotation, and analysis of perturbation effects.",
+    "tags": [
+      "preprocessing-tools"
+    ],
+    "tasks": [],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene"
+    ],
+    "github": "https://github.com/scverse/pertpy",
+    "paper": "https://doi.org/10.1038/s41592-025-02909-7",
+    "year": 2025,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/scverse/pertpy",
+      "https://www.nature.com/articles/s41592-025-02909-7"
+    ]
+  },
+  {
     "id": "rdkit",
     "name": "RDKit",
     "type": "toolkit",
@@ -11547,6 +11810,36 @@
     "metadata_sources": [
       "https://github.com/scverse/scanpy",
       "https://scanpy.readthedocs.io/en/stable/"
+    ]
+  },
+  {
+    "id": "scarchon",
+    "name": "scArchon",
+    "type": "toolkit",
+    "url": "https://github.com/hdsu-bioquant/scArchon",
+    "description": "Reproducible benchmarking toolkit for training and evaluating single-cell perturbation prediction models across biological contexts.",
+    "tags": [
+      "preprocessing-tools"
+    ],
+    "tasks": [
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene"
+    ],
+    "github": "https://github.com/hdsu-bioquant/scArchon",
+    "paper": "https://doi.org/10.1186/s13059-026-04104-z",
+    "year": 2026,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/hdsu-bioquant/scArchon",
+      "https://link.springer.com/article/10.1186/s13059-026-04104-z"
     ]
   },
   {
