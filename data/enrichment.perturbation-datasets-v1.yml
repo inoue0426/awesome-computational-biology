@@ -144,30 +144,30 @@ resources:
   op3:
     dataset_profile:
       year: 2024
-      view_scope: bison-benchmark-view
-      readout: bulk-rna
-      n_profiles: 1813
-      n_compounds: 138
-      n_contexts: 4
-      gene_panel: "5,198 full / 2,000 HVG"
+      view_scope: full-resource
+      readout: single-cell-rna
+      n_compounds: 146
+      n_contexts: "3 donors; T, B, NK, and myeloid populations"
+      gene_panel: transcriptome-wide
       time: true
       species: [human]
-      sample_type: cell-line
-      biological_context: perturbation-screen
+      sample_type: primary-pbmc
+      biological_context: chemical-perturbation-benchmark
       perturbation_type: [chemical]
-      paired: false
+      paired: true
       pre_post: false
       longitudinal: false
       drug_identity: true
       dose: true
-      smiles: true
+      smiles: partial
       clinical_outcome: false
-      n_samples: "1,813 profiles; 138 molecules; 4 contexts"
+      n_samples: "PBMCs from 3 donors"
       n_cells: null
       access: open
-    last_checked: 2026-10-02
+    last_checked: 2026-12-30
     metadata_sources:
-      - https://github.com/theislab/Chem-PerturBridge
+      - https://openproblems.bio/benchmarks/perturbation_prediction/
+      - https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279945
 
   vcpi_0001:
     dataset_profile:
