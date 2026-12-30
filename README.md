@@ -250,6 +250,8 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 - [BEAT AML](https://biodev.github.io/BeatAML2/) — Functional ex vivo drug sensitivity measurements paired with genomics for acute myeloid leukemia.
 - [Cancer Therapeutics Response Portal (CTRP)](https://portals.broadinstitute.org/ctrp/) — Drug sensitivity profiles across ~900 cancer cell lines for >400 compounds.
 - [Chem-PerturBridge](https://github.com/theislab/Chem-PerturBridge) — Harmonized compendium and processing pipelines for small-molecule perturbation transcriptomics across heterogeneous assays and gene panels.
+- [Dong et al. 2023 PBMC Cytokine Stimulation](https://datadryad.org/dataset/doi:10.5061/dryad.4xgxd25g1) — Single-cell RNA-seq of human PBMCs from multiple donors under acute and chronic single and combinatorial cytokine stimulations.
+- [EmeraldBay](https://huggingface.co/datasets/tahoebio/EmeraldBay) — Single-cell cancer drug perturbation dataset with more than 1.8 million profiles across 52 cell lines and 91 treatments, paired with five-day growth-rate measurements.
 - [GSE191127 Breast Cancer Pre/Post Chemotherapy](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE191127) — Bulk RNA-seq and genomics from matched pre- and post-neoadjuvant chemotherapy breast tumors with treatment outcomes.
 - [Genomics of Drug Sensitivity in Cancer (GDSC)](https://www.cancerrxgene.org/) — Drug sensitivity for ~1000 human cancer cell lines and hundreds of compounds.
 - [JUMP Cell Painting Datasets](https://github.com/jump-cellpainting/datasets) — Consortium-scale cell imaging perturbation datasets (chemical and genetic) for phenotypic profiling and drug discovery research.
@@ -260,12 +262,14 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 - [NCI60](https://dtp.cancer.gov/discovery_development/nci-60/) — Drug sensitivity benchmark across 60 diverse human cancer cell lines.
 - [Novartis Perturbation Dataset](https://github.com/theislab/Chem-PerturBridge) — Large chemical perturbation transcriptomic screen used in Chem-PerturBridge; the Bison benchmark view contains 46,748 profiles and 3,770 molecules.
 - [OP3](https://github.com/theislab/Chem-PerturBridge) — Chemical perturbation dataset used by Chem-PerturBridge and the Bison unseen-compound benchmark; the Bison benchmark view contains 1,813 profiles, 138 molecules, and 4 cellular contexts.
+- [Parse 10M PBMC Cytokine Screen](https://www.parsebiosciences.com/datasets/10-million-human-pbmcs-in-a-single-experiment/) — Single-cell RNA-seq of 9,697,974 PBMCs from 12 human donors treated with 90 cytokines or PBS control for 24 hours.
 - [PDX-Atlas](https://muralportal.pdxatlas.org/) — Portal integrating clinical, genomic, transcriptomic, and drug-response data from patient-derived xenograft models.
 - [PharmGKB](https://www.pharmgkb.org/) — Curated pharmacogenomics dataset linking genetic variants to drug response phenotypes across thousands of drugs.
 - [PRISM](https://depmap.org/portal/prism/) — Cancer drug sensitivity profiling of >4,500 drugs across >900 cancer cell lines using pooled-cell-line barcoding.
 - [sci-Plex](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139944) — Single-cell chemical perturbation screen of ~650,000 transcriptomes across three cancer cell lines, 188 compounds, and four doses.
 - [scPerturb](https://github.com/sanderlab/scPerturb) — Curated and continuously updated single-cell perturbation data resource spanning CRISPR and drug perturbation studies.
 - [Tahoe-100M](https://huggingface.co/datasets/tahoebio/Tahoe-100M) — Giga-scale single-cell perturbation atlas with >100 million profiles from 50 cancer cell lines exposed to ~1,100 small molecules.
+- [TISCH2](https://tisch.comp-genomics.org/) — Tumor immune single-cell hub with 190 human and mouse tumor scRNA-seq datasets, about 6 million cells, and treatment-annotated clinical cohorts.
 - [VCPI-0001](https://github.com/theislab/Chem-PerturBridge) — Bulk chemical perturbation dataset used in Chem-PerturBridge; the Bison benchmark view contains 27,517 profiles and 2,272 molecules in one cellular context.
 - [VCPI-0002](https://github.com/theislab/Chem-PerturBridge) — Bulk chemical perturbation dataset used in Chem-PerturBridge; the Bison benchmark view contains 18,139 profiles and 1,488 molecules in one cellular context.
 
@@ -283,9 +287,16 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 - [Replogle et al. 2022 K562 Essential Perturb-seq](https://plus.figshare.com/articles/dataset/_Mapping_information-rich_genotype-phenotype_landscapes_with_genome-scale_Perturb-seq_Replogle_et_al_2022_processed_Perturb-seq_datasets/20029387) — CRISPRi Perturb-seq focused on essential genes in K562 cells.
 - [Replogle et al. 2022 RPE1 Essential Perturb-seq](https://plus.figshare.com/articles/dataset/_Mapping_information-rich_genotype-phenotype_landscapes_with_genome-scale_Perturb-seq_Replogle_et_al_2022_processed_Perturb-seq_datasets/20029387) — CRISPRi Perturb-seq focused on essential genes in RPE1 cells.
 - [Frangieh et al. 2021 Perturb-CITE-seq](https://singlecell.broadinstitute.org/single_cell/study/SCP1064/multi-modal-pooled-perturb-cite-seq-screens-in-patient-models-define-novel-mechanisms-of-cancer-immune-evasion) — Multimodal CRISPR knockout screen with RNA and surface-protein readouts in patient-derived melanoma models under immune-related conditions.
+- [Nadig et al. 2025 HepG2/Jurkat Essential Perturb-seq](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264667) — CRISPRi Perturb-seq targeting 2,393 common essential genes in each of the HepG2 and Jurkat cell lines.
+- [Jiang et al. 2025 Signaling Perturb-seq](https://doi.org/10.5281/zenodo.14518762) — CRISPRi Perturb-seq of signaling regulators with more than 1,500 perturbations across six cell lines and five signaling contexts.
+- [X-Atlas/Orion](https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Orion) — Genome-wide CRISPRi Perturb-seq atlas of about 8 million HCT116 and HEK293T cells targeting 18,903 human protein-coding genes.
+- [X-Atlas/Pisces](https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Pisces) — CRISPRi Perturb-seq atlas reporting 25.6 million perturbed single-cell transcriptomes across 16 cellular contexts, with a public subset release.
+- [Zhu et al. 2026 Primary Human CD4+ T Cell Perturb-seq](https://virtualcellmodels.cziscience.com/dataset/genome-scale-tcell-perturb-seq) — Genome-scale CRISPRi Perturb-seq across about 22 million primary human CD4+ T cells from four donors at rest and after 8- and 48-hour stimulation.
+- [Virtual Cell Challenge Datasets](https://virtualcellchallenge.org/datasets) — Arc Institute perturbation benchmarks, including the 2025 H1 hESC dataset and the 2026 zero-shot challenge across six anonymized cellular contexts.
 
 ### Single-Cell & Spatial
 
+- [HEST-1k](https://github.com/mahmoodlab/hest) — Paired spatial transcriptomics and H&E whole-slide image collection spanning more than 1,200 samples, 26 organs, and human and mouse tissues, with a gene-expression-from-histology benchmark.
 - [HEST Xenium virtual spatial transcriptomics](https://huggingface.co/datasets/ratschlab/HEST_Xenium_virtual_spatial_transcriptomics) — DeepSpot-M predicted transcriptome-wide ST for 59 HEST-1k 10x Xenium samples (~13.3M cells) (gated). Paper: [DeepSpot-M](https://www.medrxiv.org/content/10.64898/2026.06.19.26356060v1).
 - [scIB (Single-cell Integration Benchmarks)](https://github.com/theislab/scib) — Comprehensive benchmarking framework for single-cell data integration methods.
 - [Tabula Muris](https://tabula-muris.ds.czbiohub.org/) — Comprehensive single-cell atlas of 20 mouse organs and tissues, enabling cross-tissue and cross-species comparisons.
