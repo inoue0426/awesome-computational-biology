@@ -1062,6 +1062,57 @@
     }
   },
   {
+    "id": "genentech_cell_line_screening_initiative_gcsi",
+    "name": "Genentech Cell Line Screening Initiative (gCSI)",
+    "type": "benchmark",
+    "url": "https://zenodo.org/records/4742696",
+    "description": "Genentech drug sensitivity screen across 788 cancer cell lines and 44 drugs with RNA-seq, mutation, and copy-number profiles; harmonized PharmacoSet distributed via ORCESTRA/Zenodo under CC BY 4.0.",
+    "tags": [
+      "drug-response-and-perturbation"
+    ],
+    "tasks": [
+      "drug-response-prediction"
+    ],
+    "modalities": [
+      "transcriptomics",
+      "genomics"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "drug",
+      "gene"
+    ],
+    "license": "CC-BY-4.0",
+    "year": 2016,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://zenodo.org/records/4742696",
+      "https://academic.oup.com/nar/article/50/D1/D1348/6438034"
+    ],
+    "dataset_profile": {
+      "year": 2016,
+      "readout": "viability",
+      "n_compounds": "44",
+      "n_contexts": "788 cell lines",
+      "view_scope": "full-resource",
+      "species": [
+        "human"
+      ],
+      "sample_type": "cell-line",
+      "biological_context": "cancer",
+      "perturbation_type": [
+        "chemical"
+      ],
+      "drug_identity": true,
+      "dose": true,
+      "clinical_outcome": false,
+      "n_samples": "788 cancer cell lines",
+      "access": "open"
+    }
+  },
+  {
     "id": "gondal_et_al_2025_icb_scrna_seq_collection",
     "name": "Gondal et al. 2025 ICB scRNA-seq collection",
     "type": "benchmark",
@@ -1857,6 +1908,59 @@
     }
   },
   {
+    "id": "novartis_pdx_encyclopedia_pdxe",
+    "name": "Novartis PDX Encyclopedia (PDXE)",
+    "type": "benchmark",
+    "url": "https://doi.org/10.1038/nm.3954",
+    "description": "~1,000 patient-derived xenograft models screened in vivo against 62 treatments across six indications using a 1x1x1 design; response and molecular data available through the Gao et al. 2015 supplementary data and the Xeva Bioconductor package, while the models themselves are not distributed.",
+    "tags": [
+      "drug-response-and-perturbation"
+    ],
+    "tasks": [
+      "drug-response-prediction"
+    ],
+    "modalities": [
+      "transcriptomics",
+      "genomics"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "drug",
+      "gene",
+      "disease"
+    ],
+    "paper": "https://doi.org/10.1038/nm.3954",
+    "year": 2015,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://doi.org/10.1038/nm.3954",
+      "https://pubmed.ncbi.nlm.nih.gov/26479923/"
+    ],
+    "dataset_profile": {
+      "year": 2015,
+      "readout": "in-vivo-tumor-response",
+      "n_compounds": "62 treatments",
+      "n_contexts": "~1,000 PDX models",
+      "view_scope": "full-resource",
+      "species": [
+        "human",
+        "mouse"
+      ],
+      "sample_type": "pdx",
+      "biological_context": "cancer",
+      "perturbation_type": [
+        "chemical"
+      ],
+      "drug_identity": true,
+      "dose": true,
+      "clinical_outcome": false,
+      "n_samples": "~1,000 patient-derived xenograft models",
+      "access": "open"
+    }
+  },
+  {
     "id": "novartis_perturbation_dataset",
     "name": "Novartis Perturbation Dataset",
     "type": "benchmark",
@@ -2290,6 +2394,54 @@
       "https://www.ebi.ac.uk/about/news/updates-from-data-resources/new-platform-integrates-gene-perturbation-data/",
       "https://github.com/EMBL-EBI-ABC/PerturbationCatalogue"
     ]
+  },
+  {
+    "id": "pharmacodb",
+    "name": "PharmacoDB",
+    "type": "benchmark",
+    "url": "https://pharmacodb.ca/",
+    "description": "Integrative database harmonizing major cancer pharmacogenomic datasets (including GDSC, CTRP, CCLE, PRISM, gCSI, and NCI-60) for cross-study comparison of drug dose-response data.",
+    "tags": [
+      "drug-response-and-perturbation"
+    ],
+    "tasks": [
+      "drug-response-prediction"
+    ],
+    "modalities": [
+      "transcriptomics",
+      "genomics"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "drug",
+      "gene"
+    ],
+    "paper": "https://doi.org/10.1093/nar/gkab788",
+    "year": 2018,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://pharmacodb.ca/",
+      "https://academic.oup.com/nar/article/50/D1/D1348/6438034"
+    ],
+    "dataset_profile": {
+      "year": 2018,
+      "readout": "viability",
+      "view_scope": "full-resource",
+      "species": [
+        "human"
+      ],
+      "sample_type": "cell-line",
+      "biological_context": "cancer",
+      "perturbation_type": [
+        "chemical"
+      ],
+      "drug_identity": true,
+      "dose": true,
+      "clinical_outcome": false,
+      "access": "open"
+    }
   },
   {
     "id": "pharmgkb",

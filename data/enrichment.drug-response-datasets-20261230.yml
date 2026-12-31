@@ -1,0 +1,76 @@
+# Drug-response datasets verified against primary sources, December 2026 curation update.
+resources:
+  pharmacodb:
+    entities: [cell, drug, gene]
+    modalities: [transcriptomics, genomics]
+    tasks: [drug-response-prediction]
+    paper: https://doi.org/10.1093/nar/gkab788
+    year: 2018
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://pharmacodb.ca/
+      - https://academic.oup.com/nar/article/50/D1/D1348/6438034
+    dataset_profile:
+      year: 2018
+      readout: viability
+      view_scope: full-resource
+      species: [human]
+      sample_type: cell-line
+      biological_context: cancer
+      perturbation_type: [chemical]
+      drug_identity: true
+      dose: true
+      clinical_outcome: false
+      access: open
+
+  genentech_cell_line_screening_initiative_gcsi:
+    entities: [cell, drug, gene]
+    modalities: [transcriptomics, genomics]
+    tasks: [drug-response-prediction]
+    license: CC-BY-4.0
+    year: 2016
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://zenodo.org/records/4742696
+      - https://academic.oup.com/nar/article/50/D1/D1348/6438034
+    dataset_profile:
+      year: 2016
+      readout: viability
+      n_compounds: "44"
+      n_contexts: "788 cell lines"
+      view_scope: full-resource
+      species: [human]
+      sample_type: cell-line
+      biological_context: cancer
+      perturbation_type: [chemical]
+      drug_identity: true
+      dose: true
+      clinical_outcome: false
+      n_samples: "788 cancer cell lines"
+      access: open
+
+  novartis_pdx_encyclopedia_pdxe:
+    entities: [cell, drug, gene, disease]
+    modalities: [transcriptomics, genomics]
+    tasks: [drug-response-prediction]
+    paper: https://doi.org/10.1038/nm.3954
+    year: 2015
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://doi.org/10.1038/nm.3954
+      - https://pubmed.ncbi.nlm.nih.gov/26479923/
+    dataset_profile:
+      year: 2015
+      readout: in-vivo-tumor-response
+      n_compounds: "62 treatments"
+      n_contexts: "~1,000 PDX models"
+      view_scope: full-resource
+      species: [human, mouse]
+      sample_type: pdx
+      biological_context: cancer
+      perturbation_type: [chemical]
+      drug_identity: true
+      dose: true
+      clinical_outcome: false
+      n_samples: "~1,000 patient-derived xenograft models"
+      access: open
