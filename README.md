@@ -408,6 +408,11 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 
 - [CellTypist](https://github.com/Teichlab/celltypist) — Automated cell type annotation for scRNA-seq.
 - [scVelo](https://github.com/theislab/scvelo) — RNA velocity estimation for single-cell transcriptomics, inferring the direction and speed of cell differentiation.
+- [dynamo](https://github.com/aristoteleo/dynamo-release) — Analytical framework that infers absolute RNA velocity from conventional or metabolic-labeling scRNA-seq and reconstructs continuous transcriptomic vector fields for cell-fate prediction, differential geometry analysis, and in silico perturbation.
+- [cellDancer](https://github.com/GuangyuWangLab2021/cellDancer) — Deep neural network relay velocity model that infers cell-specific transcription, splicing, and degradation rates for single-cell-resolution RNA velocity.
+- [scTour](https://github.com/LiQian-XC/sctour) — Deep learning architecture that jointly infers developmental pseudotime, transcriptomic vector field, and latent space from single-cell genomics without spliced/unspliced discrimination.
+- [MultiVelo](https://github.com/welch-lab/MultiVelo) — Multi-omic velocity model that extends RNA velocity with chromatin accessibility to estimate epigenome–transcriptome switch times, rate parameters, and time lags.
+- [VeloVAE](https://github.com/welch-lab/VeloVAE) — Bayesian deep generative model (variational mixture of ODEs) that jointly infers latent cell time, cell state, and kinetic rate parameters for RNA velocity from scRNA-seq count data.
 - [Harmony](https://github.com/immunogenomics/harmony) — Fast and scalable integration of single-cell data across datasets, conditions, technologies, and species.
 - [Monocle3](https://cole-trapnell-lab.github.io/monocle3/) — Single-cell trajectory analysis tool for learning developmental trajectories and ordering cells in pseudotime.
 - [CellChat](https://github.com/sqjin/CellChat) — Inference and analysis of cell-cell communication ligand-receptor networks from single-cell transcriptomics data.

@@ -12737,6 +12737,38 @@
     ]
   },
   {
+    "id": "celldancer",
+    "name": "cellDancer",
+    "type": "toolkit",
+    "url": "https://github.com/GuangyuWangLab2021/cellDancer",
+    "description": "Deep neural network relay velocity model that infers cell-specific transcription, splicing, and degradation rates for single-cell-resolution RNA velocity.",
+    "tags": [
+      "single-cell-analysis"
+    ],
+    "tasks": [
+      "trajectory-inference"
+    ],
+    "modalities": [
+      "single-cell-rna-seq",
+      "transcriptomics"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene",
+      "transcript"
+    ],
+    "github": "https://github.com/GuangyuWangLab2021/cellDancer",
+    "paper": "https://doi.org/10.1038/s41587-023-01728-5",
+    "year": 2023,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/GuangyuWangLab2021/cellDancer",
+      "https://doi.org/10.1038/s41587-023-01728-5"
+    ]
+  },
+  {
     "id": "celltypist",
     "name": "CellTypist",
     "type": "toolkit",
@@ -12884,6 +12916,40 @@
     "api": false
   },
   {
+    "id": "dynamo",
+    "name": "dynamo",
+    "type": "toolkit",
+    "url": "https://github.com/aristoteleo/dynamo-release",
+    "description": "Analytical framework that infers absolute RNA velocity from conventional or metabolic-labeling scRNA-seq and reconstructs continuous transcriptomic vector fields for cell-fate prediction, differential geometry analysis, and in silico perturbation.",
+    "tags": [
+      "single-cell-analysis"
+    ],
+    "tasks": [
+      "trajectory-inference",
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "single-cell-rna-seq",
+      "transcriptomics"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene",
+      "transcript"
+    ],
+    "github": "https://github.com/aristoteleo/dynamo-release",
+    "license": "BSD-3-Clause",
+    "paper": "https://doi.org/10.1016/j.cell.2021.12.045",
+    "year": 2022,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/aristoteleo/dynamo-release",
+      "https://doi.org/10.1016/j.cell.2021.12.045"
+    ]
+  },
+  {
     "id": "flashdeconv",
     "name": "FlashDeconv",
     "type": "toolkit",
@@ -13024,6 +13090,40 @@
     ],
     "organism": [],
     "api": false
+  },
+  {
+    "id": "multivelo",
+    "name": "MultiVelo",
+    "type": "toolkit",
+    "url": "https://github.com/welch-lab/MultiVelo",
+    "description": "Multi-omic velocity model that extends RNA velocity with chromatin accessibility to estimate epigenome–transcriptome switch times, rate parameters, and time lags.",
+    "tags": [
+      "single-cell-analysis"
+    ],
+    "tasks": [
+      "trajectory-inference"
+    ],
+    "modalities": [
+      "single-cell-rna-seq",
+      "epigenomics",
+      "multi-omics"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene",
+      "transcript"
+    ],
+    "github": "https://github.com/welch-lab/MultiVelo",
+    "license": "BSD-3-Clause",
+    "paper": "https://doi.org/10.1038/s41587-022-01476-y",
+    "year": 2023,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/welch-lab/MultiVelo",
+      "https://doi.org/10.1038/s41587-022-01476-y"
+    ]
   },
   {
     "id": "ncem",
@@ -13261,6 +13361,39 @@
     "api": false
   },
   {
+    "id": "sctour",
+    "name": "scTour",
+    "type": "toolkit",
+    "url": "https://github.com/LiQian-XC/sctour",
+    "description": "Deep learning architecture that jointly infers developmental pseudotime, transcriptomic vector field, and latent space from single-cell genomics without spliced/unspliced discrimination.",
+    "tags": [
+      "single-cell-analysis"
+    ],
+    "tasks": [
+      "trajectory-inference",
+      "representation-learning"
+    ],
+    "modalities": [
+      "single-cell-rna-seq",
+      "transcriptomics"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene"
+    ],
+    "github": "https://github.com/LiQian-XC/sctour",
+    "license": "MIT",
+    "paper": "https://doi.org/10.1186/s13059-023-02988-9",
+    "year": 2023,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/LiQian-XC/sctour",
+      "https://doi.org/10.1186/s13059-023-02988-9"
+    ]
+  },
+  {
     "id": "scvelo",
     "name": "scVelo",
     "type": "toolkit",
@@ -13457,5 +13590,38 @@
     ],
     "organism": [],
     "api": false
+  },
+  {
+    "id": "velovae",
+    "name": "VeloVAE",
+    "type": "toolkit",
+    "url": "https://github.com/welch-lab/VeloVAE",
+    "description": "Bayesian deep generative model (variational mixture of ODEs) that jointly infers latent cell time, cell state, and kinetic rate parameters for RNA velocity from scRNA-seq count data.",
+    "tags": [
+      "single-cell-analysis"
+    ],
+    "tasks": [
+      "trajectory-inference"
+    ],
+    "modalities": [
+      "single-cell-rna-seq",
+      "transcriptomics"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene",
+      "transcript"
+    ],
+    "github": "https://github.com/welch-lab/VeloVAE",
+    "license": "BSD-3-Clause",
+    "paper": "https://doi.org/10.1371/journal.pcbi.1014060",
+    "year": 2026,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/welch-lab/VeloVAE",
+      "https://doi.org/10.1371/journal.pcbi.1014060"
+    ]
   }
 ]

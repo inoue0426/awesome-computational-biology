@@ -1,0 +1,65 @@
+# dynamo verified against primary sources, December 2026 curation update.
+resources:
+  dynamo:
+    entities: [cell, gene, transcript]
+    modalities: [single-cell-rna-seq, transcriptomics]
+    tasks: [trajectory-inference, perturbation-prediction]
+    github: https://github.com/aristoteleo/dynamo-release
+    license: BSD-3-Clause
+    paper: https://doi.org/10.1016/j.cell.2021.12.045
+    year: 2022
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://github.com/aristoteleo/dynamo-release
+      - https://doi.org/10.1016/j.cell.2021.12.045
+
+  celldancer:
+    entities: [cell, gene, transcript]
+    modalities: [single-cell-rna-seq, transcriptomics]
+    tasks: [trajectory-inference]
+    github: https://github.com/GuangyuWangLab2021/cellDancer
+    paper: https://doi.org/10.1038/s41587-023-01728-5
+    year: 2023
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://github.com/GuangyuWangLab2021/cellDancer
+      - https://doi.org/10.1038/s41587-023-01728-5
+
+  sctour:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq, transcriptomics]
+    tasks: [trajectory-inference, representation-learning]
+    github: https://github.com/LiQian-XC/sctour
+    license: MIT
+    paper: https://doi.org/10.1186/s13059-023-02988-9
+    year: 2023
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://github.com/LiQian-XC/sctour
+      - https://doi.org/10.1186/s13059-023-02988-9
+
+  multivelo:
+    entities: [cell, gene, transcript]
+    modalities: [single-cell-rna-seq, epigenomics, multi-omics]
+    tasks: [trajectory-inference]
+    github: https://github.com/welch-lab/MultiVelo
+    license: BSD-3-Clause
+    paper: https://doi.org/10.1038/s41587-022-01476-y
+    year: 2023
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://github.com/welch-lab/MultiVelo
+      - https://doi.org/10.1038/s41587-022-01476-y
+
+  velovae:
+    entities: [cell, gene, transcript]
+    modalities: [single-cell-rna-seq, transcriptomics]
+    tasks: [trajectory-inference]
+    github: https://github.com/welch-lab/VeloVAE
+    license: BSD-3-Clause
+    paper: https://doi.org/10.1371/journal.pcbi.1014060
+    year: 2026
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://github.com/welch-lab/VeloVAE
+      - https://doi.org/10.1371/journal.pcbi.1014060
