@@ -383,6 +383,7 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 - [Chemistry Development Kit](https://github.com/cdk/cdk) — Cheminformatics software & machine learning tools.
 - [Biopython](https://biopython.org/) — Collection of Python tools for biological computation including sequence analysis, structure parsing, and database access.
 - [RDKit](https://github.com/rdkit/rdkit) — Cheminformatics software & machine learning toolkit.
+- [ParetoMol](https://paretomol.com) — Browser-based tool for multi-objective molecular property analysis and Pareto ranking, with optional ADMET predictions.
 - [DeepChem](https://github.com/deepchem/deepchem) — Deep learning library for drug discovery, quantum chemistry, and materials science.
 - [Scanpy](https://scanpy.readthedocs.io/en/stable/) — Python library for scRNA-seq analysis.
 - [Seurat](https://satijalab.org/seurat/) — R library for scRNA-seq analysis.

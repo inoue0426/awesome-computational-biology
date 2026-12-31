@@ -12635,6 +12635,36 @@
     "api": false
   },
   {
+    "id": "paretomol",
+    "name": "ParetoMol",
+    "type": "toolkit",
+    "url": "https://paretomol.com",
+    "description": "Browser-based tool for multi-objective molecular property analysis and Pareto ranking, with optional ADMET predictions.",
+    "tags": [
+      "core-libraries-and-workflow-tools"
+    ],
+    "tasks": [
+      "Toolkit"
+    ],
+    "modalities": [
+      "chemical-structure"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "molecule"
+    ],
+    "github": "https://github.com/IlkhamFY/paretomol",
+    "license": "AGPL-3.0-only",
+    "paper": "https://doi.org/10.1039/d6dd00366d",
+    "year": 2026,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/IlkhamFY/paretomol",
+      "https://doi.org/10.1039/d6dd00366d"
+    ]
+  },
+  {
     "id": "pertpy",
     "name": "pertpy",
     "type": "toolkit",
