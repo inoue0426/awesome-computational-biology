@@ -491,6 +491,39 @@
     }
   },
   {
+    "id": "cell_painting_gallery",
+    "name": "Cell Painting Gallery",
+    "type": "benchmark",
+    "url": "https://github.com/broadinstitute/cellpainting-gallery",
+    "description": "Open collection of Cell Painting image-based profiling datasets with images, extracted features, and harmonized metadata (CC0).",
+    "tags": [
+      "drug-response-and-perturbation"
+    ],
+    "tasks": [
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "cell-painting",
+      "imaging"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "compound",
+      "gene"
+    ],
+    "github": "https://github.com/broadinstitute/cellpainting-gallery",
+    "license": "CC0-1.0",
+    "paper": "https://doi.org/10.1038/s41592-024-02399-z",
+    "year": 2024,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/broadinstitute/cellpainting-gallery",
+      "https://doi.org/10.1038/s41592-024-02399-z"
+    ]
+  },
+  {
     "id": "cellbench_cellvoyager",
     "name": "CellBench (CellVoyager)",
     "type": "benchmark",
@@ -2229,6 +2262,36 @@
     }
   },
   {
+    "id": "perturbation_catalogue",
+    "name": "Perturbation Catalogue",
+    "type": "benchmark",
+    "url": "https://www.ebi.ac.uk/perturbation-catalogue",
+    "description": "EMBL-EBI/Open Targets harmonized catalogue of human genetic perturbation data spanning CRISPR screens, variant-effect assays, and Perturb-seq.",
+    "tags": [
+      "genetic-perturbation-and-perturb-seq"
+    ],
+    "tasks": [],
+    "modalities": [
+      "genomics",
+      "transcriptomics"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "gene",
+      "variant",
+      "cell"
+    ],
+    "github": "https://github.com/EMBL-EBI-ABC/PerturbationCatalogue",
+    "license": "Apache-2.0",
+    "year": 2025,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://www.ebi.ac.uk/about/news/updates-from-data-resources/new-platform-integrates-gene-perturbation-data/",
+      "https://github.com/EMBL-EBI-ABC/PerturbationCatalogue"
+    ]
+  },
+  {
     "id": "pharmgkb",
     "name": "PharmGKB",
     "type": "benchmark",
@@ -2522,6 +2585,37 @@
       "n_cells": 247914,
       "access": "open"
     }
+  },
+  {
+    "id": "rxrx_datasets",
+    "name": "RxRx Datasets",
+    "type": "benchmark",
+    "url": "https://github.com/recursionpharma/rxrx-datasets",
+    "description": "Recursion public Cell Painting datasets (RxRx1, RxRx2, RxRx3, and others) spanning siRNA, CRISPR knockout, and compound perturbations.",
+    "tags": [
+      "drug-response-and-perturbation"
+    ],
+    "tasks": [
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "cell-painting",
+      "imaging"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "compound",
+      "gene"
+    ],
+    "github": "https://github.com/recursionpharma/rxrx-datasets",
+    "year": 2019,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://github.com/recursionpharma/rxrx-datasets",
+      "https://www.recursion.com/news/accelerating-ai-drug-discovery-with-open-source-datasets"
+    ]
   },
   {
     "id": "scct_db",
@@ -4426,6 +4520,33 @@
     ],
     "organism": [],
     "api": false
+  },
+  {
+    "id": "esm_atlas",
+    "name": "ESM Atlas",
+    "type": "database",
+    "url": "https://esmatlas.com",
+    "description": "Predicted protein structures and sparse-autoencoder features for billions of protein sequences, including metagenomic proteins.",
+    "tags": [
+      "protein"
+    ],
+    "tasks": [],
+    "modalities": [
+      "protein-sequence",
+      "molecular-structure"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "protein"
+    ],
+    "license": "CC-BY-4.0",
+    "year": 2022,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://registry.opendata.aws/biohub-esm-atlas/",
+      "https://github.com/facebookresearch/esm/blob/main/scripts/atlas/README.md"
+    ]
   },
   {
     "id": "eu_drug_regulating_authorities_clinical_trials_db_eudract",
@@ -7657,6 +7778,43 @@
     }
   },
   {
+    "id": "dr_vae",
+    "name": "Dr.VAE",
+    "type": "model",
+    "url": "https://github.com/rampasek/DrVAE",
+    "description": "Variational autoencoder jointly modeling drug viability response and transcriptomic perturbation effects.",
+    "tags": [
+      "drug-response-prediction",
+      "perturbation-and-treatment-response"
+    ],
+    "tasks": [
+      "drug-response-prediction",
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "transcriptomics"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "drug",
+      "gene"
+    ],
+    "methods": [
+      "variational-autoencoder"
+    ],
+    "github": "https://github.com/rampasek/DrVAE",
+    "license": "GPL-3.0",
+    "paper": "https://doi.org/10.1093/bioinformatics/btz158",
+    "year": 2019,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://doi.org/10.1093/bioinformatics/btz158",
+      "https://github.com/rampasek/DrVAE"
+    ]
+  },
+  {
     "id": "drgat",
     "name": "drGAT",
     "type": "model",
@@ -8193,6 +8351,43 @@
       "patient_transfer": true,
       "code": false
     }
+  },
+  {
+    "id": "gandalf",
+    "name": "GANDALF",
+    "type": "model",
+    "url": "https://github.com/ajayago/GANDALF",
+    "description": "Generative attention-based data augmentation framework that synthesizes labeled patient-like samples from cell-line data for drug-response prediction.",
+    "tags": [
+      "drug-response-prediction",
+      "perturbation-and-treatment-response"
+    ],
+    "tasks": [
+      "drug-response-prediction"
+    ],
+    "modalities": [
+      "genomics",
+      "clinical"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "drug",
+      "gene"
+    ],
+    "methods": [
+      "diffusion",
+      "transformer"
+    ],
+    "github": "https://github.com/ajayago/GANDALF",
+    "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/67159f1c0cab15dd34c76a5dd830a389-Abstract-Conference.html",
+    "year": 2025,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://proceedings.iclr.cc/paper_files/paper/2025/hash/67159f1c0cab15dd34c76a5dd830a389-Abstract-Conference.html",
+      "https://github.com/ajayago/GANDALF"
+    ]
   },
   {
     "id": "gears",
@@ -9957,6 +10152,37 @@
     ]
   },
   {
+    "id": "poppert",
+    "name": "PopPert",
+    "type": "model",
+    "url": "https://github.com/whd1125/PopPert",
+    "description": "Population-level joint-distribution model for single-cell perturbation prediction without cell-level correspondence.",
+    "tags": [
+      "general-and-combinatorial-perturbation-prediction",
+      "perturbation-and-treatment-response"
+    ],
+    "tasks": [
+      "perturbation-prediction"
+    ],
+    "modalities": [
+      "single-cell-rna-seq"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "gene"
+    ],
+    "github": "https://github.com/whd1125/PopPert",
+    "paper": "https://arxiv.org/abs/2609.01357",
+    "year": 2026,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://arxiv.org/abs/2609.01357",
+      "https://github.com/whd1125/PopPert"
+    ]
+  },
+  {
     "id": "porpoise",
     "name": "PORPOISE",
     "type": "model",
@@ -9975,6 +10201,41 @@
     ],
     "organism": [],
     "api": false
+  },
+  {
+    "id": "prediktor",
+    "name": "PREDIKTOR",
+    "type": "model",
+    "url": "https://arxiv.org/abs/2607.04557",
+    "description": "Patient drug-response framework aligning personalized gene-regulatory-network views with LINCS-pretrained transcriptomic perturbation representations.",
+    "tags": [
+      "drug-response-prediction",
+      "perturbation-and-treatment-response"
+    ],
+    "tasks": [
+      "drug-response-prediction"
+    ],
+    "modalities": [
+      "transcriptomics",
+      "knowledge-graph"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "cell",
+      "drug",
+      "gene"
+    ],
+    "methods": [
+      "graph-neural-network",
+      "contrastive-learning"
+    ],
+    "paper": "https://arxiv.org/abs/2607.04557",
+    "year": 2026,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://arxiv.org/abs/2607.04557"
+    ]
   },
   {
     "id": "prepr_ct",
@@ -10009,6 +10270,38 @@
       "patient_transfer": false,
       "code": true
     }
+  },
+  {
+    "id": "primol",
+    "name": "PRIMOL",
+    "type": "model",
+    "url": "https://doi.org/10.64898/2026.12.23.776306",
+    "description": "Prior-informed molecular representation learning that embeds medicinal-chemistry rules or offline LLM annotations via substructure-guided contrastive learning.",
+    "tags": [
+      "compound-foundation-models",
+      "foundation-models"
+    ],
+    "tasks": [
+      "Foundation Model"
+    ],
+    "modalities": [
+      "chemical-structure"
+    ],
+    "organism": [],
+    "api": false,
+    "entities": [
+      "molecule",
+      "compound"
+    ],
+    "methods": [
+      "contrastive-learning"
+    ],
+    "paper": "https://doi.org/10.64898/2026.12.23.776306",
+    "year": 2026,
+    "last_checked": "2026-12-30",
+    "metadata_sources": [
+      "https://doi.org/10.64898/2026.12.23.776306"
+    ]
   },
   {
     "id": "prnet",
