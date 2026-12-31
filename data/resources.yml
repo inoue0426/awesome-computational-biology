@@ -367,6 +367,17 @@ resources:
     organism: []
     api: false
 
+  - id: genentech_cell_line_screening_initiative_gcsi
+    name: "Genentech Cell Line Screening Initiative (gCSI)"
+    type: benchmark
+    url: https://zenodo.org/records/4742696
+    description: "Genentech drug sensitivity screen across 788 cancer cell lines and 44 drugs with RNA-seq, mutation, and copy-number profiles; harmonized PharmacoSet distributed via ORCESTRA/Zenodo under CC BY 4.0."
+    tags: [drug-response-and-perturbation]
+    tasks: []
+    modalities: []
+    organism: []
+    api: false
+
   - id: gondal_et_al_2025_icb_scrna_seq_collection
     name: "Gondal et al. 2025 ICB scRNA-seq collection"
     type: benchmark
@@ -565,6 +576,17 @@ resources:
     organism: []
     api: false
 
+  - id: novartis_pdx_encyclopedia_pdxe
+    name: "Novartis PDX Encyclopedia (PDXE)"
+    type: benchmark
+    url: https://doi.org/10.1038/nm.3954
+    description: "~1,000 patient-derived xenograft models screened in vivo against 62 treatments across six indications using a 1x1x1 design; response and molecular data available through the Gao et al. 2015 supplementary data and the Xeva Bioconductor package, while the models themselves are not distributed."
+    tags: [drug-response-and-perturbation]
+    tasks: []
+    modalities: []
+    organism: []
+    api: false
+
   - id: novartis_perturbation_dataset
     name: "Novartis Perturbation Dataset"
     type: benchmark
@@ -670,6 +692,17 @@ resources:
     url: https://www.ebi.ac.uk/perturbation-catalogue
     description: "EMBL-EBI/Open Targets harmonized catalogue of human genetic perturbation data spanning CRISPR screens, variant-effect assays, and Perturb-seq."
     tags: [genetic-perturbation-and-perturb-seq]
+    tasks: []
+    modalities: []
+    organism: []
+    api: false
+
+  - id: pharmacodb
+    name: "PharmacoDB"
+    type: benchmark
+    url: https://pharmacodb.ca/
+    description: "Integrative database harmonizing major cancer pharmacogenomic datasets (including GDSC, CTRP, CCLE, PRISM, gCSI, and NCI-60) for cross-study comparison of drug dose-response data."
+    tags: [drug-response-and-perturbation]
     tasks: []
     modalities: []
     organism: []
