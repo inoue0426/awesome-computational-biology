@@ -153,6 +153,7 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 - [PROTEIN DATA BANK (PDB)](https://www.rcsb.org/) — 3D structures of proteins, nucleic acids, complexes.
 - [UniProt](https://www.uniprot.org/) — Functional information on proteins.
 - [AlphaFold Protein Structure Database](https://alphafold.ebi.ac.uk/api-docs) — 3D protein structure predictions.
+- [ESM Atlas](https://esmatlas.com) — Predicted protein structures and sparse-autoencoder features for billions of protein sequences, including metagenomic proteins.
 - [RCSB Protein Data Bank](https://www.rcsb.org/) — Repository for structural data of biological molecules.
 - [Critical Assessment of Structure Prediction (CASP)](https://predictioncenter.org/) — Assessing methods for protein structure prediction.
 - [Uniclust](https://uniclust.mmseqs.com/) — Clustered protein sequence databases.
@@ -258,6 +259,7 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 
 - [BEAT AML](https://biodev.github.io/BeatAML2/) — Functional ex vivo drug sensitivity measurements paired with genomics for acute myeloid leukemia.
 - [Cancer Therapeutics Response Portal (CTRP)](https://portals.broadinstitute.org/ctrp/) — Drug sensitivity profiles across ~900 cancer cell lines for >400 compounds.
+- [Cell Painting Gallery](https://github.com/broadinstitute/cellpainting-gallery) — Open collection of Cell Painting image-based profiling datasets with images, extracted features, and harmonized metadata (CC0).
 - [Chem-PerturBridge](https://github.com/theislab/Chem-PerturBridge) — Harmonized compendium and processing pipelines for small-molecule perturbation transcriptomics across heterogeneous assays and gene panels.
 - [Dong et al. 2023 PBMC Cytokine Stimulation](https://datadryad.org/dataset/doi:10.5061/dryad.4xgxd25g1) — Single-cell RNA-seq of human PBMCs from multiple donors under acute and chronic single and combinatorial cytokine stimulations.
 - [EmeraldBay](https://huggingface.co/datasets/tahoebio/EmeraldBay) — Single-cell cancer drug perturbation dataset with more than 1.8 million profiles across 52 cell lines and 91 treatments, paired with five-day growth-rate measurements.
@@ -278,6 +280,7 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 - [PerturBase](http://www.perturbase.cn/) — Database of 122 single-cell perturbation datasets from 46 studies, spanning about 5 million cells and genetic, chemical, and multimodal perturbations.
 - [PharmGKB](https://www.pharmgkb.org/) — Curated pharmacogenomics dataset linking genetic variants to drug response phenotypes across thousands of drugs.
 - [PRISM](https://depmap.org/portal/prism/) — Cancer drug sensitivity profiling of >4,500 drugs across >900 cancer cell lines using pooled-cell-line barcoding.
+- [RxRx Datasets](https://github.com/recursionpharma/rxrx-datasets) — Recursion public Cell Painting datasets (RxRx1, RxRx2, RxRx3, and others) spanning siRNA, CRISPR knockout, and compound perturbations.
 - [sci-Plex](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139944) — sciPlex3 large single-cell chemical perturbation screen of about 650,000 transcriptomes across A549, MCF7, and K562 cells exposed to 188 compounds at four doses.
 - [sci-Plex 4 HDACi Phenocopy Rescue](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM4150379) — Combinatorial chemical perturbation screen testing whether HDAC inhibitor combinations phenocopy or rescue one another.
 - [scPerturb](https://github.com/sanderlab/scPerturb) — Curated and continuously updated single-cell perturbation data resource spanning CRISPR and drug perturbation studies.
@@ -292,6 +295,7 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 - [scPerturbBench (TianGzlab / PerturbArena)](https://github.com/TianGzlab/scPerturbBench) — Benchmark of single-cell genetic perturbation prediction covering unseen perturbations, combinations, cell-state transfer, and 24 evaluation metrics.
 - [scPerturBench (BM2 Lab)](https://github.com/bm2-lab/scPerturBench) — Benchmark comparing 27 single-cell perturbation-response prediction methods across 29 genetic and chemical perturbation datasets.
 
+- [Perturbation Catalogue](https://www.ebi.ac.uk/perturbation-catalogue) — EMBL-EBI/Open Targets harmonized catalogue of human genetic perturbation data spanning CRISPR screens, variant-effect assays, and Perturb-seq.
 - [Dixit et al. 2016 Perturb-seq](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90063) — Pooled CRISPR knockout with single-cell RNA-seq across K562 and dendritic-cell screens, including stimulated conditions and combinatorial perturbations.
 - [Adamson et al. 2016 Perturb-seq](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90546) — CRISPRi Perturb-seq in K562 cells for systematic dissection of the unfolded protein response.
 - [Datlinger et al. 2017 CROP-seq](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE92872) — Pooled CRISPR knockout screen with single-cell transcriptomic readout in Jurkat cells under T-cell receptor stimulation.
@@ -469,6 +473,7 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 - [CellOT](https://github.com/bunnech/cellot) — Neural optimal transport framework for predicting single-cell responses to drug and genetic perturbations.
 - [biolord](https://github.com/nitzanlab/biolord) — Deep generative model that disentangles known and unknown attributes for conditional generation of single-cell states.
 - [PerturbNet](https://github.com/welch-lab/PerturbNet) — Conditional generative model for predicting distributions of single-cell states under unseen chemical and genetic perturbations.
+- [PopPert](https://github.com/whd1125/PopPert) — Population-level joint-distribution model for single-cell perturbation prediction without cell-level correspondence.
 - [CellFlow](https://github.com/theislab/CellFlow) — Conditional flow-matching framework for modeling and predicting cellular phenotypes under chemical, genetic, and other perturbations.
 - [Prophet](https://github.com/theislab/prophet) — Transformer model for predicting cellular phenotypes under unseen chemical or genetic perturbations across heterogeneous assays and contexts.
 - [TxPert](https://github.com/valence-labs/TxPert) — Knowledge-graph-informed latent-transfer model for transcriptomic perturbation prediction across unseen single perturbations, combinations, and cross-context settings.
@@ -497,6 +502,9 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 - [THERAPI](https://github.com/Sunginyoung/THERAPI) — Cell-line-to-patient transfer framework that aligns tumor transcriptomes with cancer cell lines and integrates perturbation and gene-level representations for patient drug response prediction.
 - [EXPRESSO](https://doi.org/10.1158/0008-5472.CAN-25-5220) — Supervised treatment-response framework using pretreatment tumor transcriptomics, drug targets, and context-specific biomarkers across multiple cancer types and therapies.
 - [PerturbRx](https://arxiv.org/abs/2608.21349) — Treatment-conditioned representation learning framework that transfers drug-induced latent transitions learned from single-cell perturbation data to patient-level cancer treatment-response prediction.
+- [PREDIKTOR](https://arxiv.org/abs/2607.04557) — Patient drug-response framework aligning personalized gene-regulatory-network views with LINCS-pretrained transcriptomic perturbation representations.
+- [Dr.VAE](https://github.com/rampasek/DrVAE) — Variational autoencoder jointly modeling drug viability response and transcriptomic perturbation effects.
+- [GANDALF](https://github.com/ajayago/GANDALF) — Generative attention-based data augmentation framework that synthesizes labeled patient-like samples from cell-line data for drug-response prediction.
 
 #### Drug Repurposing
 
@@ -676,6 +684,7 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 - [Uni-Mol](https://github.com/deepmodeling/Uni-Mol) — 3D molecular pretraining framework for universal representation learning on molecules and protein pockets.
 - [Uni-Mol2](https://github.com/deepmodeling/Uni-Mol/tree/main/unimol2) — Scaled molecular pretraining model using atomic, graph, and 3D geometry features, with models up to 1.1B parameters pretrained on 800M conformations.
 - [ChemFM](https://github.com/TheLuoFengLab/ChemFM) — 1B/3B-parameter chemical language model pretrained on 178M molecules for molecular representation, property prediction, generation, and synthesis tasks.
+- [PRIMOL](https://doi.org/10.64898/2026.12.23.776306) — Prior-informed molecular representation learning that embeds medicinal-chemistry rules or offline LLM annotations via substructure-guided contrastive learning.
 
 #### Biomedical Language & Multimodal Models
 

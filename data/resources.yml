@@ -191,6 +191,17 @@ resources:
     organism: []
     api: false
 
+  - id: cell_painting_gallery
+    name: "Cell Painting Gallery"
+    type: benchmark
+    url: https://github.com/broadinstitute/cellpainting-gallery
+    description: "Open collection of Cell Painting image-based profiling datasets with images, extracted features, and harmonized metadata (CC0)."
+    tags: [drug-response-and-perturbation]
+    tasks: []
+    modalities: []
+    organism: []
+    api: false
+
   - id: cellbench_cellvoyager
     name: "CellBench (CellVoyager)"
     type: benchmark
@@ -653,6 +664,17 @@ resources:
     organism: []
     api: false
 
+  - id: perturbation_catalogue
+    name: "Perturbation Catalogue"
+    type: benchmark
+    url: https://www.ebi.ac.uk/perturbation-catalogue
+    description: "EMBL-EBI/Open Targets harmonized catalogue of human genetic perturbation data spanning CRISPR screens, variant-effect assays, and Perturb-seq."
+    tags: [genetic-perturbation-and-perturb-seq]
+    tasks: []
+    modalities: []
+    organism: []
+    api: false
+
   - id: pharmgkb
     name: "PharmGKB"
     type: benchmark
@@ -736,6 +758,17 @@ resources:
     url: https://plus.figshare.com/articles/dataset/_Mapping_information-rich_genotype-phenotype_landscapes_with_genome-scale_Perturb-seq_Replogle_et_al_2022_processed_Perturb-seq_datasets/20029387
     description: "CRISPRi Perturb-seq focused on essential genes in RPE1 cells."
     tags: [genetic-perturbation-and-perturb-seq]
+    tasks: []
+    modalities: []
+    organism: []
+    api: false
+
+  - id: rxrx_datasets
+    name: "RxRx Datasets"
+    type: benchmark
+    url: https://github.com/recursionpharma/rxrx-datasets
+    description: "Recursion public Cell Painting datasets (RxRx1, RxRx2, RxRx3, and others) spanning siRNA, CRISPR knockout, and compound perturbations."
+    tags: [drug-response-and-perturbation]
     tasks: []
     modalities: []
     organism: []
@@ -1398,6 +1431,17 @@ resources:
     tags: [genome]
     tasks: []
     modalities: [Genomics]
+    organism: []
+    api: false
+
+  - id: esm_atlas
+    name: "ESM Atlas"
+    type: database
+    url: https://esmatlas.com
+    description: "Predicted protein structures and sparse-autoencoder features for billions of protein sequences, including metagenomic proteins."
+    tags: [protein]
+    tasks: []
+    modalities: [Protein]
     organism: []
     api: false
 
@@ -2864,6 +2908,17 @@ resources:
     organism: []
     api: false
 
+  - id: dr_vae
+    name: "Dr.VAE"
+    type: model
+    url: https://github.com/rampasek/DrVAE
+    description: "Variational autoencoder jointly modeling drug viability response and transcriptomic perturbation effects."
+    tags: [drug-response-prediction, perturbation-and-treatment-response]
+    tasks: [Drug Response Prediction]
+    modalities: [Small Molecule]
+    organism: []
+    api: false
+
   - id: drgat
     name: "drGAT"
     type: model
@@ -3045,6 +3100,17 @@ resources:
     type: model
     url: https://doi.org/10.1158/0008-5472.CAN-25-5220
     description: "Supervised treatment-response framework using pretreatment tumor transcriptomics, drug targets, and context-specific biomarkers across multiple cancer types and therapies."
+    tags: [drug-response-prediction, perturbation-and-treatment-response]
+    tasks: [Drug Response Prediction]
+    modalities: [Small Molecule]
+    organism: []
+    api: false
+
+  - id: gandalf
+    name: "GANDALF"
+    type: model
+    url: https://github.com/ajayago/GANDALF
+    description: "Generative attention-based data augmentation framework that synthesizes labeled patient-like samples from cell-line data for drug-response prediction."
     tags: [drug-response-prediction, perturbation-and-treatment-response]
     tasks: [Drug Response Prediction]
     modalities: [Small Molecule]
@@ -3689,6 +3755,17 @@ resources:
     organism: []
     api: false
 
+  - id: poppert
+    name: "PopPert"
+    type: model
+    url: https://github.com/whd1125/PopPert
+    description: "Population-level joint-distribution model for single-cell perturbation prediction without cell-level correspondence."
+    tags: [general-and-combinatorial-perturbation-prediction, perturbation-and-treatment-response]
+    tasks: [Perturbation Prediction]
+    modalities: [Single Cell]
+    organism: []
+    api: false
+
   - id: porpoise
     name: "PORPOISE"
     type: model
@@ -3700,6 +3777,17 @@ resources:
     organism: []
     api: false
 
+  - id: prediktor
+    name: "PREDIKTOR"
+    type: model
+    url: https://arxiv.org/abs/2607.04557
+    description: "Patient drug-response framework aligning personalized gene-regulatory-network views with LINCS-pretrained transcriptomic perturbation representations."
+    tags: [drug-response-prediction, perturbation-and-treatment-response]
+    tasks: [Drug Response Prediction]
+    modalities: [Small Molecule]
+    organism: []
+    api: false
+
   - id: prepr_ct
     name: "PrePR-CT"
     type: model
@@ -3708,6 +3796,17 @@ resources:
     tags: [chemical-perturbation-prediction, perturbation-and-treatment-response]
     tasks: [Chemical Perturbation Prediction]
     modalities: [Single Cell, Small Molecule]
+    organism: []
+    api: false
+
+  - id: primol
+    name: "PRIMOL"
+    type: model
+    url: https://doi.org/10.64898/2026.12.23.776306
+    description: "Prior-informed molecular representation learning that embeds medicinal-chemistry rules or offline LLM annotations via substructure-guided contrastive learning."
+    tags: [compound-foundation-models, foundation-models]
+    tasks: [Foundation Model]
+    modalities: [Small Molecule]
     organism: []
     api: false
 

@@ -1,0 +1,106 @@
+# Candidate resources verified against primary sources, December 2026 curation update.
+resources:
+  perturbation_catalogue:
+    entities: [gene, variant, cell]
+    modalities: [genomics, transcriptomics]
+    github: https://github.com/EMBL-EBI-ABC/PerturbationCatalogue
+    license: Apache-2.0
+    year: 2025
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://www.ebi.ac.uk/about/news/updates-from-data-resources/new-platform-integrates-gene-perturbation-data/
+      - https://github.com/EMBL-EBI-ABC/PerturbationCatalogue
+
+  cell_painting_gallery:
+    entities: [cell, compound, gene]
+    modalities: [cell-painting, imaging]
+    tasks: [perturbation-prediction]
+    github: https://github.com/broadinstitute/cellpainting-gallery
+    license: CC0-1.0
+    paper: https://doi.org/10.1038/s41592-024-02399-z
+    year: 2024
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://github.com/broadinstitute/cellpainting-gallery
+      - https://doi.org/10.1038/s41592-024-02399-z
+
+  rxrx_datasets:
+    entities: [cell, compound, gene]
+    modalities: [cell-painting, imaging]
+    tasks: [perturbation-prediction]
+    github: https://github.com/recursionpharma/rxrx-datasets
+    year: 2019
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://github.com/recursionpharma/rxrx-datasets
+      - https://www.recursion.com/news/accelerating-ai-drug-discovery-with-open-source-datasets
+
+  esm_atlas:
+    entities: [protein]
+    modalities: [protein-sequence, molecular-structure]
+    license: CC-BY-4.0
+    year: 2022
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://registry.opendata.aws/biohub-esm-atlas/
+      - https://github.com/facebookresearch/esm/blob/main/scripts/atlas/README.md
+
+  prediktor:
+    entities: [cell, drug, gene]
+    modalities: [transcriptomics, knowledge-graph]
+    tasks: [drug-response-prediction]
+    methods: [graph-neural-network, contrastive-learning]
+    paper: https://arxiv.org/abs/2607.04557
+    year: 2026
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://arxiv.org/abs/2607.04557
+
+  poppert:
+    entities: [cell, gene]
+    modalities: [single-cell-rna-seq]
+    tasks: [perturbation-prediction]
+    github: https://github.com/whd1125/PopPert
+    paper: https://arxiv.org/abs/2609.01357
+    year: 2026
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://arxiv.org/abs/2609.01357
+      - https://github.com/whd1125/PopPert
+
+  dr_vae:
+    entities: [cell, drug, gene]
+    modalities: [transcriptomics]
+    tasks: [drug-response-prediction, perturbation-prediction]
+    methods: [variational-autoencoder]
+    github: https://github.com/rampasek/DrVAE
+    license: GPL-3.0
+    paper: https://doi.org/10.1093/bioinformatics/btz158
+    year: 2019
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://doi.org/10.1093/bioinformatics/btz158
+      - https://github.com/rampasek/DrVAE
+
+  gandalf:
+    entities: [cell, drug, gene]
+    modalities: [genomics, clinical]
+    tasks: [drug-response-prediction]
+    methods: [diffusion, transformer]
+    github: https://github.com/ajayago/GANDALF
+    paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/67159f1c0cab15dd34c76a5dd830a389-Abstract-Conference.html
+    year: 2025
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://proceedings.iclr.cc/paper_files/paper/2025/hash/67159f1c0cab15dd34c76a5dd830a389-Abstract-Conference.html
+      - https://github.com/ajayago/GANDALF
+
+  primol:
+    entities: [molecule, compound]
+    modalities: [chemical-structure]
+    methods: [contrastive-learning]
+    paper: https://doi.org/10.64898/2026.12.23.776306
+    year: 2026
+    last_checked: 2026-12-30
+    metadata_sources:
+      - https://doi.org/10.64898/2026.12.23.776306
