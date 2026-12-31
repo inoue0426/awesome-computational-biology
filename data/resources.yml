@@ -4580,6 +4580,17 @@ resources:
     organism: []
     api: false
 
+  - id: celldancer
+    name: "cellDancer"
+    type: toolkit
+    url: https://github.com/GuangyuWangLab2021/cellDancer
+    description: "Deep neural network relay velocity model that infers cell-specific transcription, splicing, and degradation rates for single-cell-resolution RNA velocity."
+    tags: [single-cell-analysis]
+    tasks: [Single-Cell Analysis]
+    modalities: [Single Cell]
+    organism: []
+    api: false
+
   - id: celltypist
     name: "CellTypist"
     type: toolkit
@@ -4651,6 +4662,17 @@ resources:
     type: toolkit
     url: https://github.com/chris-mcginnis-ucsf/DoubletFinder
     description: "Machine learning approach for detecting multiplet (doublet) artifacts in single-cell RNA-seq data."
+    tags: [single-cell-analysis]
+    tasks: [Single-Cell Analysis]
+    modalities: [Single Cell]
+    organism: []
+    api: false
+
+  - id: dynamo
+    name: "dynamo"
+    type: toolkit
+    url: https://github.com/aristoteleo/dynamo-release
+    description: "Analytical framework that infers absolute RNA velocity from conventional or metabolic-labeling scRNA-seq and reconstructs continuous transcriptomic vector fields for cell-fate prediction, differential geometry analysis, and in silico perturbation."
     tags: [single-cell-analysis]
     tasks: [Single-Cell Analysis]
     modalities: [Single Cell]
@@ -4739,6 +4761,17 @@ resources:
     type: toolkit
     url: https://cole-trapnell-lab.github.io/monocle3/
     description: "Single-cell trajectory analysis tool for learning developmental trajectories and ordering cells in pseudotime."
+    tags: [single-cell-analysis]
+    tasks: [Single-Cell Analysis]
+    modalities: [Single Cell]
+    organism: []
+    api: false
+
+  - id: multivelo
+    name: "MultiVelo"
+    type: toolkit
+    url: https://github.com/welch-lab/MultiVelo
+    description: "Multi-omic velocity model that extends RNA velocity with chromatin accessibility to estimate epigenome–transcriptome switch times, rate parameters, and time lags."
     tags: [single-cell-analysis]
     tasks: [Single-Cell Analysis]
     modalities: [Single Cell]
@@ -4855,6 +4888,17 @@ resources:
     organism: []
     api: false
 
+  - id: sctour
+    name: "scTour"
+    type: toolkit
+    url: https://github.com/LiQian-XC/sctour
+    description: "Deep learning architecture that jointly infers developmental pseudotime, transcriptomic vector field, and latent space from single-cell genomics without spliced/unspliced discrimination."
+    tags: [single-cell-analysis]
+    tasks: [Single-Cell Analysis]
+    modalities: [Single Cell]
+    organism: []
+    api: false
+
   - id: scvelo
     name: "scVelo"
     type: toolkit
@@ -4948,6 +4992,17 @@ resources:
     type: toolkit
     url: https://github.com/yutongo/TIGON
     description: "Neural optimal transport method for reconstructing growth and dynamic trajectories from single-cell transcriptomics."
+    tags: [single-cell-analysis]
+    tasks: [Single-Cell Analysis]
+    modalities: [Single Cell]
+    organism: []
+    api: false
+
+  - id: velovae
+    name: "VeloVAE"
+    type: toolkit
+    url: https://github.com/welch-lab/VeloVAE
+    description: "Bayesian deep generative model (variational mixture of ODEs) that jointly infers latent cell time, cell state, and kinetic rate parameters for RNA velocity from scRNA-seq count data."
     tags: [single-cell-analysis]
     tasks: [Single-Cell Analysis]
     modalities: [Single Cell]
