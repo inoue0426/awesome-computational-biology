@@ -4646,6 +4646,17 @@ resources:
     organism: []
     api: false
 
+  - id: paretomol
+    name: "ParetoMol"
+    type: toolkit
+    url: https://paretomol.com
+    description: "Browser-based tool for multi-objective molecular property analysis and Pareto ranking, with optional ADMET predictions."
+    tags: [core-libraries-and-workflow-tools]
+    tasks: [Toolkit]
+    modalities: []
+    organism: []
+    api: false
+
   - id: pertpy
     name: "pertpy"
     type: toolkit
